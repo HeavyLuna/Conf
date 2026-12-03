@@ -1,0 +1,8 @@
+# Native inline rulesets; policies are assigned in rule.conf.
+
+[Ruleset US]
+DOMAIN-SUFFIX,marvel.com
+DOMAIN-SUFFIX,dcuniverseinfinite.com
+DOMAIN-SUFFIX,cloudfunctions.com
+DOMAIN-SUFFIX,panels.app
+DOMAIN-SUFFIX,mzstatic.com

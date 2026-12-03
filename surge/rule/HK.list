@@ -1,0 +1,5 @@
+# Native inline rulesets; policies are assigned in rule.conf.
+
+[Ruleset HK]
+DOMAIN-SUFFIX,snipo.io
+DOMAIN-SUFFIX,gvt2.com
