@@ -40,19 +40,19 @@
 
 ```ini
 [General]
-#!include https://ghproxy.com/https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/head.conf
+#!include https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/head.conf
 
 # 此处配置自己的 [Proxy] 节点（如有）
 
 [Proxy Group]
 # 在此定义带真实订阅的 Plan A 与 Plan B 两个源组
-#!include https://ghproxy.com/https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/group.conf
+#!include https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/group.conf
 
 [Ruleset *]
-#!include https://ghproxy.com/https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/rule.conf
+#!include https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/rule.conf
 
 [Rule]
-#!include https://ghproxy.com/https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/rule.conf
+#!include https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/rule.conf
 ```
 
 两个导入各有用途：`[Ruleset *]` 导入具名规则集定义，`[Rule]` 导入带策略的匹配规则。**不能只导入 `[Rule]`**，也不要再重复声明已导入的同名规则集。
@@ -80,7 +80,7 @@ RULE-SET,https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Pr
 
 ```ini
 [Ruleset AI Suite]
-#!include https://ghproxy.com/https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/rule/AISuite.list
+#!include https://raw.githubusercontent.com/HeavyLuna/Conf/master/surge/rule/AISuite.list
 
 [Rule]
 RULE-SET,AI Suite,"🤖 AI Suite",extended-matching
@@ -142,7 +142,7 @@ python3 -B tools/test_rules.py
 
 ## 规则来源
 
-- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)：主要规则来源，使用 master 分支和 GHProxy 地址。
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)：主要规则来源，使用 master 分支的 GitHub Raw 直连地址。
 - [dler-io/Rules](https://github.com/dler-io/Rules)：分类结构参考及 AI Suite 来源；AI Suite 使用 jsDelivr 地址。
 
 本仓库不托管远程规则正文。远程内容随上游更新，代理与 CDN 的可用性取决于第三方服务。

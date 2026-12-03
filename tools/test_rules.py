@@ -6,9 +6,9 @@ import unittest
 
 ROOT = Path(__file__).resolve().parent.parent
 SURGE = ROOT / 'surge'
-BASE = 'https://ghproxy.com/https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/'
+BASE = 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/'
 AI_URL = 'https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/AI%20Suite.list'
-REPO_RAW = 'https://ghproxy.com/https://raw.githubusercontent.com/HeavyLuna/Conf/master/'
+REPO_RAW = 'https://raw.githubusercontent.com/HeavyLuna/Conf/master/'
 REPO_WEB = 'https://github.com/HeavyLuna/Conf/blob/master/'
 
 
