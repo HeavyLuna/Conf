@@ -6,10 +6,10 @@ import unittest
 
 ROOT = Path(__file__).resolve().parent.parent
 SURGE = ROOT / 'surge'
-BASE = 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/'
-AI_URL = 'https://testingcf.jsdelivr.net/gh/dler-io/Rules@main/Surge/Surge%203/Provider/AI%20Suite.list'
-REPO_RAW = 'https://raw.githubusercontent.com/HeavyLuna/Conf/master/'
-REPO_WEB = 'https://github.com/HeavyLuna/Conf/blob/master/'
+BASE = 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/'
+AI_URL = 'https://raw.githubusercontent.com/dler-io/Rules/refs/heads/main/Surge/Surge%203/Provider/AI%20Suite.list'
+REPO_RAW = 'https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/'
+REPO_WEB = 'https://github.com/HeavyLuna/Conf/blob/refs/heads/master/'
 
 
 def sections(path):
@@ -289,8 +289,8 @@ class RuleTests(unittest.TestCase):
         for target in re.findall(r'\]\(<([^>]+)>\)', text):
             if target.startswith(REPO_WEB):
                 target = target[len(REPO_WEB):]
-            elif target.startswith('https://github.com/HeavyLuna/Conf/tree/master/'):
-                target = target[len('https://github.com/HeavyLuna/Conf/tree/master/'):]
+            elif target.startswith('https://github.com/HeavyLuna/Conf/tree/refs/heads/master/'):
+                target = target[len('https://github.com/HeavyLuna/Conf/tree/refs/heads/master/'):]
             elif target.startswith('https://'):
                 continue
             self.assertTrue((ROOT / target.split('#')[0]).exists(), target)
