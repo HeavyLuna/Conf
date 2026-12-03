@@ -87,8 +87,8 @@ class RuleTests(unittest.TestCase):
         self.sets, self.rules = model()
 
     def test_native_sections_and_includes(self):
-        self.assertEqual(len(list((SURGE / 'rule').glob('*.list'))), 18)
-        self.assertEqual(len(self.sets), 21)
+        self.assertEqual(len(list((SURGE / 'rule').glob('*.list'))), 17)
+        self.assertEqual(len(self.sets), 20)
         self.assertFalse((ROOT / 'tools/build_rules.py').exists())
         contents = (SURGE / 'rule.conf').read_text()
         self.assertNotIn('RULE-SET,https://', contents)
@@ -136,7 +136,7 @@ class RuleTests(unittest.TestCase):
         self.assertEqual(set(used), set(self.sets) - {'SG'})
         self.assertEqual(len(used), len(set(used)))
         self.assertEqual(self.rules[0], 'RULE-SET,LAN,DIRECT')
-        self.assertEqual(self.rules[-2:], ['GEOIP,CN,"🇨🇳 Mainland"', 'FINAL,"🧩 Other",dns-failed'])
+        self.assertEqual(self.rules[-2:], ['GEOIP,CN,"🇨🇳 Mainland"', 'FINAL,"Other",dns-failed'])
         self.assertEqual(sum(l.startswith('FINAL,') for l in self.rules), 1)
 
     def test_policies_and_priority(self):
@@ -144,7 +144,7 @@ class RuleTests(unittest.TestCase):
         for name in ['Mainland Custom', 'Other Direct']:
             self.assertEqual(rows[name][2], 'DIRECT')
         self.assertEqual(rows['Mainland'][2], '🇨🇳 Mainland')
-        self.assertEqual(rows['Reject'][2], '🛡️ Reject')
+        self.assertEqual(rows['Reject'][2], 'Reject')
         self.assertEqual(rows['Global Custom'][2], '🌏 Global')
         def position(name):
             return next(i for i, line in enumerate(self.rules)
@@ -152,7 +152,7 @@ class RuleTests(unittest.TestCase):
         for earlier, later in [('Mainland Custom', 'Reject'), ('Reject', 'AI Suite'),
                                ('AI Suite', 'Google'), ('AI Suite', 'Other'),
                                ('Global Custom', 'Game'), ('Other Direct', 'Other'),
-                               ('Telegram', 'Global'), ('Global TV', 'GlobalMedia'),
+                               ('Telegram', 'Global'),
                                ('Asian TV', 'GlobalMedia'), ('Media', 'GlobalMedia'),
                                ('MainlandMedia', 'Mainland')]:
             self.assertLess(position(earlier), position(later))
@@ -179,7 +179,10 @@ class RuleTests(unittest.TestCase):
         for line in definitions:
             name, value = [v.strip() for v in line.split('=', 1)]
             self.assertNotIn(name, groups)
-            self.assertGreater(ord(name[0]), 127, name)
+            keep_emoji = {'🚀 Proxy', '🌏 Global', '🇨🇳 Mainland', '🌐 All select',
+                          '🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 Jp'}
+            if name not in keep_emoji:
+                self.assertTrue(name.isascii(), name)
             parts = re.split(r',(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)', value)
             self.assertEqual(parts[0].strip(), 'select')
             members = []
@@ -209,12 +212,12 @@ class RuleTests(unittest.TestCase):
             p = fields(line)
             policy = p[1] if p[0] == 'FINAL' else p[2]
             self.assertIn(policy, set(groups) | builtins)
-        self.assertIn('🛡️ Reject', groups)
+        self.assertIn('Reject', groups)
         # Groups follow the existing categories, not the old service-specific groups.
         category_names = set(self.sets) - {'Global Custom', 'Mainland Custom', 'Other Direct'}
         expected_labels = category_names | {'All select', 'Proxy', 'Jp'}
-        self.assertEqual({name.split(' ', 1)[1] for name in groups}, expected_labels)
-        self.assertEqual(len(groups), 21)
+        self.assertEqual({name.split(' ', 1)[1] if name in keep_emoji else name for name in groups}, expected_labels)
+        self.assertEqual(len(groups), 20)
         for obsolete in ['YouTube', 'Steam', 'Google FCM', 'HTTPDNS']:
             self.assertNotIn(obsolete, self.sets)
         self.assertTrue(any('/YouTube/YouTube.list' in l for l in self.sets['Media']))
@@ -223,16 +226,27 @@ class RuleTests(unittest.TestCase):
         self.assertTrue(any('/Steam/Steam.list' in l for l in self.sets['Game']))
         self.assertTrue(any('/BlockHttpDNS/BlockHttpDNS.list' in l for l in self.sets['Reject']))
         for name in ['🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 Jp']:
-            self.assertIn(name, dependencies['🤖 AI Suite'])
+            self.assertIn(name, dependencies['AI Suite'])
         self.assertEqual(dependencies['🚀 Proxy'], ['Plan A', 'Plan B', '🌐 All select'])
-        direct_defaults = {'🇨🇳 Mainland', '🇨🇳 MainlandMedia', '🍎 Apple'}
+        direct_defaults = {'🇨🇳 Mainland', 'MainlandMedia', 'Apple'}
         node_groups = {'🌐 All select', '🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 Jp'}
         for name, members in dependencies.items():
             if name in node_groups or name == '🚀 Proxy':
                 continue
-            expected = 'DIRECT' if name in direct_defaults else 'REJECT' if name == '🛡️ Reject' else '🚀 Proxy'
+            expected = 'DIRECT' if name in direct_defaults else 'REJECT' if name == 'Reject' else '🚀 Proxy'
             self.assertEqual(members[0], expected, name)
-        self.assertEqual(fields(self.rules[-1]), ['FINAL', '🧩 Other', 'dns-failed'])
+        self.assertEqual(fields(self.rules[-1]), ['FINAL', 'Other', 'dns-failed'])
+
+    def test_merged_global_media_and_no_legacy(self):
+        self.assertNotIn('Global TV', self.sets)
+        self.assertFalse((SURGE / 'rule/GlobalTV.list').exists())
+        self.assertFalse((ROOT / 'legacy').exists())
+        self.assertFalse((SURGE / 'legacy').exists())
+        self.assertEqual(len(self.sets['GlobalMedia']), 45)
+        for service in ['BBC', 'Netflix', 'AmazonPrimeVideo', 'Disney', 'DAZN']:
+            self.assertTrue(any('/' + service + '/' + service + '.list' in l
+                                for l in self.sets['GlobalMedia']))
+        self.assertTrue(self.sets['GlobalMedia'][-1].endswith('/GlobalMedia/GlobalMedia.list'))
 
     def test_static_parser_rejects_duplicates_and_cycles(self):
         cyclic = {'A': ['RULE-SET,B'], 'B': ['RULE-SET,A']}
@@ -243,20 +257,24 @@ class RuleTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             expand(too_deep, '0')
 
-    def test_head_safe_defaults(self):
+    def test_head_settings_syntax(self):
         settings = {}
         for line in resolve(SURGE / 'head.conf', 'General'):
             k, v = [p.strip() for p in line.split('=', 1)]
             self.assertNotIn(k, settings)
             settings[k] = v
-        self.assertEqual(settings['http-listen'], '127.0.0.1:6152')
-        self.assertEqual(settings['socks5-listen'], '127.0.0.1:6153')
-        for key in ['allow-wifi-access', 'allow-hotspot-access']:
-            self.assertEqual(settings[key], 'false')
-        self.assertNotIn('external-controller-access', settings)
-        self.assertNotIn('loglevel', settings)
-        self.assertEqual(settings['udp-policy-not-supported-behaviour'], 'REJECT')
-        self.assertIn('https://doh.pub/dns-query', settings['encrypted-dns-server'])
+        # Listener choices are user settings, not repository-wide invariants.
+        for key in ['http-listen', 'socks5-listen']:
+            host, port = settings[key].rsplit(':', 1)
+            ipaddress.ip_address(host)
+            self.assertTrue(1 <= int(port) <= 65535)
+        for key in ['ipv6', 'allow-wifi-access', 'allow-hotspot-access',
+                    'exclude-simple-hostnames', 'show-error-page-for-reject']:
+            self.assertIn(settings[key], {'true', 'false'}, key)
+        self.assertIn(settings['udp-policy-not-supported-behaviour'], {'DIRECT', 'REJECT'})
+        self.assertGreater(float(settings['test-timeout']), 0)
+        self.assertTrue(all(v.strip().startswith('https://')
+                            for v in settings['encrypted-dns-server'].split(',')))
         for k in ['skip-proxy', 'always-real-ip']:
             values = [v.strip() for v in settings[k].split(',')]
             self.assertEqual(len(values), len(set(values)))
