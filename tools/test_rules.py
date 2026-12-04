@@ -62,9 +62,9 @@ def fields(line):
 
 
 def model():
-    path = SURGE / 'rule.conf'
-    names = [n for n in sections(path) if n.startswith('Ruleset ')]
-    return {n[len('Ruleset '):]: resolve(path, n) for n in names}, resolve(path, 'Rule')
+    published = sections(SURGE / 'rule.conf')
+    return {n[len('Ruleset '):]: lines for n, lines in published.items()
+            if n.startswith('Ruleset ')}, published['Rule']
 
 
 def expand(sets, name, stack=()):
@@ -86,21 +86,23 @@ class RuleTests(unittest.TestCase):
     def setUp(self):
         self.sets, self.rules = model()
 
-    def test_native_sections_and_includes(self):
-        self.assertEqual(len(list((SURGE / 'rule').glob('*.list'))), 17)
+    def test_published_rulesets_match_maintenance_files(self):
+        sources = sorted((SURGE / 'rule').glob('*.list'))
+        self.assertEqual(len(sources), 17)
         self.assertEqual(len(self.sets), 20)
         self.assertFalse((ROOT / 'tools/build_rules.py').exists())
         contents = (SURGE / 'rule.conf').read_text()
-        self.assertNotIn('RULE-SET,https://', contents)
-        self.assertLess(len(contents.splitlines()), 140)
-        source_names = []
-        for p in (SURGE / 'rule').glob('*.list'):
-            source_names.extend(sections(p))
-        expected = ['Ruleset ' + n for n in self.sets]
-        self.assertCountEqual(source_names, expected)
-        # Every declaration loads exactly its corresponding named section.
-        for name in expected:
-            self.assertTrue(resolve(SURGE / 'rule.conf', name), name)
+        self.assertNotIn('#!include', contents)
+        self.assertNotIn(REPO_RAW + 'surge/rule/', contents)
+        expected = {}
+        for p in sources:
+            for name, lines in sections(p).items():
+                self.assertTrue(name.startswith('Ruleset '), name)
+                name = name.removeprefix('Ruleset ')
+                self.assertNotIn(name, expected)
+                self.assertTrue(lines, name)
+                expected[name] = lines
+        self.assertEqual(self.sets, expected)
 
     def test_policy_free_payloads_and_no_duplicate_urls(self):
         urls = []

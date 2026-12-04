@@ -8,8 +8,8 @@
 
 - [head.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/head.conf>)：`[General]` 通用设置，包括 DNS、兼容性、监听与连接测试。
 - [group.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/group.conf>)：策略组、代理入口、国家节点筛选与服务选择。
-- [rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>)：加载具名规则集，在 `[Rule]` 中统一管理策略和匹配顺序。
-- [rule](<https://github.com/HeavyLuna/Conf/tree/refs/heads/master/surge/rule/>)：17 个分类文件，维护不带策略的规则与远程订阅引用。
+- [rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>)：直接定义具名内联规则集，在 `[Rule]` 中统一管理策略和匹配顺序。
+- [rule](<https://github.com/HeavyLuna/Conf/tree/refs/heads/master/surge/rule/>)：17 个分类维护文件，供编辑整理，Surge 不直接引用。
 
 **版本要求：Surge iOS 5.22.0+ / Mac 6.9.0+**，使用内联规则集嵌套与具名配置段导入功能。
 
@@ -70,26 +70,19 @@ US 与 SG 当前匹配目标相同。默认启用 US；改用 SG 时，在 [rule
 
 ### 规则结构与维护
 
-分类文件定义无策略的内联规则集，例如 [AI Suite](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/AISuite.list>)：
+[rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>) 直接包含各个无策略的 `[Ruleset 名称]` 段，再在 `[Rule]` 中绑定策略。例如：
 
 ```ini
 [Ruleset AI Suite]
 RULE-SET,https://raw.githubusercontent.com/dler-io/Rules/refs/heads/main/Surge/Surge%203/Provider/AI%20Suite.list
-```
-
-[rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>) 通过同名配置段引用分类文件，并在主规则段绑定策略：
-
-```ini
-[Ruleset AI Suite]
-#!include https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/AISuite.list
 
 [Rule]
 RULE-SET,AI Suite,"AI Suite",extended-matching
 ```
 
-这是**具名内联规则集嵌套远程规则集**，不是普通外部 `.list` 文件互相嵌套。分类文件虽然使用 `.list` 扩展名，实际包含配置段，应通过 `#!include` 加载。参数 `extended-matching` 统一放在外层带策略的规则上。
+内联规则集直接引用上游规则 URL，不下载或复制上游正文，也不再通过 `#!include` 引用分类文件。`extended-matching` 仍放在外层带策略的规则上。
 
-维护时直接修改分类文件，调整策略或优先级则修改主规则段；提交并推送到 master 后，在 Surge 中更新远程配置。远程导入的配置段通常为只读，尚未推送的本地修改不会通过这些 URL 生效。参考官方[规则集](https://manual.nssurge.com/rules/ruleset.html)与[分离配置段](https://manual.nssurge.com/profile/format.html)文档。
+修改分类后，把对应的 `[Ruleset 名称]` 段同步到 [rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>)；调整策略或优先级只需改 `[Rule]`。离线检查会核对分类维护文件和发布配置的规则内容及顺序是否一致。参考官方[规则集](https://manual.nssurge.com/rules/ruleset.html)与[分离配置段](https://manual.nssurge.com/profile/format.html)文档。
 
 ### 优先级与去重
 
