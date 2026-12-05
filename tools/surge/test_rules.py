@@ -117,11 +117,11 @@ class RuleTests(unittest.TestCase):
                                ('AI Suite', 'Google'), ('AI Suite', 'Other'),
                                ('Global Custom', 'Game'), ('Other Direct', 'Other'),
                                ('Telegram', 'Global'),
-                               ('Asian TV', 'GlobalMedia'), ('Media', 'GlobalMedia'),
-                               ('MainlandMedia', 'Mainland')]:
+                               ('Asian Media', 'Global Media'), ('Other Media', 'Global Media'),
+                               ('Mainland Media', 'Mainland')]:
             self.assertLess(position(earlier), position(later))
         # The broad GlobalMedia set must not be nested in the earlier Media set.
-        self.assertFalse(any('/GlobalMedia/GlobalMedia.list' in l for l in self.sets['Media']))
+        self.assertFalse(any('/GlobalMedia/GlobalMedia.list' in l for l in self.sets['Other Media']))
 
     def test_custom_rules_and_optional_sg(self):
         for name, count in [('Global Custom', 24), ('Mainland Custom', 7),
@@ -138,13 +138,13 @@ class RuleTests(unittest.TestCase):
         definitions = resolve(SURGE / 'group.conf', 'Proxy Group')
         groups = {}
         dependencies = {}
-        external = {'Plan A', 'Plan B'}
+        external = {'🛰️ Plan A', '🛰️ Plan B'}
         builtins = {'DIRECT', 'REJECT'}
         for line in definitions:
             name, value = [v.strip() for v in line.split('=', 1)]
             self.assertNotIn(name, groups)
-            keep_emoji = {'🚀 Proxy', '🌏 Global', '🇨🇳 Mainland', '🌐 All select',
-                          '🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 Jp'}
+            keep_emoji = {'🚀 Proxy', '🌏 Global', '🇨🇳 Mainland', '🌐 Nodes',
+                          '🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 JP'}
             if name not in keep_emoji:
                 self.assertTrue(name.isascii(), name)
             parts = re.split(r',(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)', value)
@@ -169,8 +169,8 @@ class RuleTests(unittest.TestCase):
         for name in groups:
             visit(name)
         for name, regex in [('🇭🇰 HK', '香港'), ('🇺🇸 US', '美国'),
-                            ('🇸🇬 SG', '新加坡|狮城'), ('🇯🇵 Jp', '日本')]:
-            self.assertIn('include-other-group="Plan A, Plan B"', groups[name])
+                            ('🇸🇬 SG', '新加坡|狮城'), ('🇯🇵 JP', '日本')]:
+            self.assertIn('include-other-group="🛰️ Plan A, 🛰️ Plan B"', groups[name])
             self.assertIn('policy-regex-filter=' + regex, groups[name])
         for line in self.rules:
             p = fields(line)
@@ -179,21 +179,32 @@ class RuleTests(unittest.TestCase):
         self.assertIn('Reject', groups)
         # Groups follow the existing categories, not the old service-specific groups.
         category_names = set(self.sets) - {'Global Custom', 'Mainland Custom', 'Other Direct'}
-        expected_labels = category_names | {'All select', 'Proxy', 'Jp'}
+        expected_labels = category_names | {'Nodes', 'Proxy', 'JP'}
         self.assertEqual({name.split(' ', 1)[1] if name in keep_emoji else name for name in groups}, expected_labels)
         self.assertEqual(len(groups), 20)
         for obsolete in ['YouTube', 'Steam', 'Google FCM', 'HTTPDNS']:
             self.assertNotIn(obsolete, self.sets)
-        self.assertTrue(any('/YouTube/YouTube.list' in l for l in self.sets['Media']))
+        self.assertTrue(any('/YouTube/YouTube.list' in l for l in self.sets['Other Media']))
         self.assertTrue(any('/YouTubeMusic/YouTubeMusic.list' in l for l in self.sets['Google']))
         self.assertTrue(any('/GoogleFCM/GoogleFCM.list' in l for l in self.sets['Google']))
         self.assertTrue(any('/Steam/Steam.list' in l for l in self.sets['Game']))
         self.assertTrue(any('/BlockHttpDNS/BlockHttpDNS.list' in l for l in self.sets['Reject']))
-        for name in ['🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 Jp']:
+        for name in ['🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 JP']:
             self.assertIn(name, dependencies['AI Suite'])
-        self.assertEqual(dependencies['🚀 Proxy'], ['Plan A', 'Plan B', '🌐 All select'])
-        direct_defaults = {'🇨🇳 Mainland', 'MainlandMedia', 'Apple'}
-        node_groups = {'🌐 All select', '🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 Jp'}
+        self.assertEqual(dependencies['🚀 Proxy'], ['🛰️ Plan A', '🛰️ Plan B', '🌐 Nodes'])
+        self.assertEqual(list(groups)[:2], ['🚀 Proxy', '🌐 Nodes'])
+        for name, members in dependencies.items():
+            self.assertEqual('🌐 Nodes' in members, name != '🌐 Nodes', name)
+        self.assertEqual(dependencies['Asian Media'],
+                         ['🚀 Proxy', 'DIRECT', '🇭🇰 HK', '🇸🇬 SG', '🇯🇵 JP', '🌐 Nodes'])
+        lite = sections(SURGE / 'rule_lite.conf')
+        lite_groups = dict([v.strip() for v in line.split('=', 1)] for line in lite['Proxy Group'])
+        self.assertEqual(lite_groups, {n: v for n, v in groups.items() if n != 'Other Media'})
+        for line in lite['Rule']:
+            p = fields(line)
+            self.assertIn(p[1] if p[0] == 'FINAL' else p[2], set(lite_groups) | builtins)
+        direct_defaults = {'🇨🇳 Mainland', 'Mainland Media', 'Apple'}
+        node_groups = {'🌐 Nodes', '🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 JP'}
         for name, members in dependencies.items():
             if name in node_groups or name == '🚀 Proxy':
                 continue
@@ -206,11 +217,11 @@ class RuleTests(unittest.TestCase):
         self.assertFalse((SURGE / 'rule/GlobalTV.list').exists())
         self.assertFalse((ROOT / 'legacy').exists())
         self.assertFalse((SURGE / 'legacy').exists())
-        self.assertEqual(len(self.sets['GlobalMedia']), 45)
+        self.assertEqual(len(self.sets['Global Media']), 45)
         for service in ['BBC', 'Netflix', 'AmazonPrimeVideo', 'Disney', 'DAZN']:
             self.assertTrue(any('/' + service + '/' + service + '.list' in l
-                                for l in self.sets['GlobalMedia']))
-        self.assertTrue(self.sets['GlobalMedia'][-1].endswith('/GlobalMedia/GlobalMedia.list'))
+                                for l in self.sets['Global Media']))
+        self.assertTrue(self.sets['Global Media'][-1].endswith('/GlobalMedia/GlobalMedia.list'))
 
     def test_static_parser_rejects_duplicates_and_cycles(self):
         cyclic = {'A': ['RULE-SET,B'], 'B': ['RULE-SET,A']}

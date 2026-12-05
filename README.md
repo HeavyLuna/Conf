@@ -17,10 +17,10 @@
 | --- | --- |
 | [Global](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Global.list>) | 海外网站、通用代理集合与自定义规则 |
 | [Mainland](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Mainland.list>) | 大陆网站、IP 集合与自定义直连规则 |
-| [GlobalMedia](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/GlobalMedia.list>) | 国际电视、视频、音乐与媒体集合 |
-| [MainlandMedia](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/MainlandMedia.list>) | 大陆视频、直播、音乐与 IPTV |
-| [Media](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Media.list>) | 其他媒体服务 |
-| [Asian TV](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/AsianTV.list>) | 亚洲地区电视与流媒体 |
+| [Global Media](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/GlobalMedia.list>) | 国际电视、视频、音乐与媒体集合 |
+| [Mainland Media](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/MainlandMedia.list>) | 大陆视频、直播、音乐与 IPTV |
+| [Other Media](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/OtherMedia.list>) | 其他媒体服务 |
+| [Asian Media](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/AsianMedia.list>) | 亚洲地区电视与流媒体 |
 | [Game](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Game.list>) | 游戏与下载服务 |
 | [Apple](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Apple.list>) · [Microsoft](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Microsoft.list>) · [Google](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Google.list>) | 对应生态服务 |
 | [Telegram](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Telegram.list>) | Telegram 及地区规则集 |
@@ -29,11 +29,11 @@
 | [Other](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Other.list>) | 开发、学术、网络与云计算等服务 |
 | [US](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/US.list>) · [HK](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/HK.list>) · [SG](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/SG.list>) | 地区自定义规则 |
 
-仓库文件名不含空格，具名规则集和策略名可包含空格，如 `Asian TV`、`AI Suite`。
+仓库文件名不含空格，具名规则集和策略名可包含空格，如 `Asian Media`、`AI Suite`。
 
 ### 配置方式
 
-这是一套配置组件，包含规则与策略组，**不包含真实节点或订阅地址，不是开箱即用的完整配置**。在自己的主配置中定义 `Plan A`、`Plan B` 两个订阅源组，再通过本仓库 master 分支的完整 URL 导入组件，无需保留本地目录结构：
+这是一套配置组件，包含规则与策略组，**不包含真实节点或订阅地址，不是开箱即用的完整配置**。在自己的主配置中定义 `🛰️ Plan A`、`🛰️ Plan B` 两个订阅源组，再通过本仓库 master 分支的完整 URL 导入组件，无需保留本地目录结构：
 
 ```ini
 [General]
@@ -42,7 +42,7 @@
 # 此处配置自己的 [Proxy] 节点（如有）
 
 [Proxy Group]
-# 在此定义带真实订阅的 Plan A 与 Plan B 两个源组
+# 在此定义带真实订阅的 🛰️ Plan A 与 🛰️ Plan B 两个源组
 #!include https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/group.conf
 
 [Ruleset *]
@@ -54,13 +54,15 @@
 
 完整版需要同时导入 `[Ruleset *]` 和 `[Rule]`，两段使用同一个固定 URL。使用 Lite 时不要导入 `[Ruleset *]`。
 
-[group.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/group.conf>) 与主规则的策略名已对应，仅 `🚀 Proxy`、`🌏 Global`、`🇨🇳 Mainland`、`🌐 All select` 和国家组保留 emoji。`🌐 All select` 汇集 `Plan A`、`Plan B` 的节点；`🇭🇰 HK`、`🇺🇸 US`、`🇸🇬 SG`、`🇯🇵 Jp` 保留原有国家筛选，其中 SG 匹配“新加坡”或“狮城”。订阅节点名称需要包含对应中文地区关键词；没有匹配节点时应先检查订阅和筛选条件。
+[group.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/group.conf>) 与主规则的策略名已对应，仅 `🚀 Proxy`、`🌏 Global`、`🇨🇳 Mainland`、`🌐 Nodes`、订阅源组和国家组保留 emoji。`🌐 Nodes` 汇集 `🛰️ Plan A`、`🛰️ Plan B` 的节点；`🇭🇰 HK`、`🇺🇸 US`、`🇸🇬 SG`、`🇯🇵 JP` 保留原有国家筛选，其中 SG 匹配“新加坡”或“狮城”。订阅节点名称需要包含对应中文地区关键词；没有匹配节点时应先检查订阅和筛选条件。
 
-策略组与 17 个分类对应，加上总选择器、日本地区组和代理总入口，共 20 组。`🚀 Proxy` 的成员依次为 `Plan A`、`Plan B`、`🌐 All select`，初始默认选择 Plan A；它是手动选择组，不是自动故障切换组。代理类分组（包括 `Other`、`🌏 Global`、`AI Suite`）默认选择 `🚀 Proxy`，统一切换代理源。
+策略组与 17 个分类对应，加上总选择器、日本地区组和代理总入口，共 20 组。`🚀 Proxy` 的成员依次为 `🛰️ Plan A`、`🛰️ Plan B`、`🌐 Nodes`，初始默认选择 🛰️ Plan A；它是手动选择组，不是自动故障切换组。代理类分组（包括 `Other`、`🌏 Global`、`AI Suite`）默认选择 `🚀 Proxy`，统一切换代理源。
 
-`🇨🇳 Mainland`、`MainlandMedia` 和 `Apple` 保持默认直连，`Reject` 保持默认拒绝。国家组仍直接筛选订阅节点，不经 Proxy 总入口。内置策略使用规范的 `DIRECT`、`REJECT`。已有配置可能保留界面中的历史选择，更新后需确认当前选项。
+`🇨🇳 Mainland`、`Mainland Media` 和 `Apple` 保持默认直连，`Reject` 保持默认拒绝。地区组不经 Proxy 总入口。内置策略使用规范的 `DIRECT`、`REJECT`。已有配置可能保留界面中的历史选择，更新后需确认当前选项。
 
-规则分类决定策略组的边界：国际电视与流媒体统一使用 `GlobalMedia`，汇集 45 个不重复的订阅地址，具体服务在前、GlobalMedia 总集合在后；亚洲电视仍单独使用 `Asian TV`。YouTube 保留在 Media，YouTubeMusic 与 Google FCM 保留在 Google，Steam 保留在 Game，HTTPDNS 拦截保留在 Reject。国家组可在 GlobalMedia、Asian TV、AI Suite 等服务组中选择，日本组不额外增加域名分类。
+四个媒体组按现有规则分类分流：`Asian Media` 是亚洲地区串流（如 Abema、巴哈姆特）；`Mainland Media` 是大陆影音（如哔哩哔哩、央视、网易云音乐）；`Global Media` 是国际媒体集合（如 Netflix、BBC、Disney+）；`Other Media` 则专门收录 YouTube、Spotify、Tencent 和 IPTVOther，并在 `Global Media` 之前匹配，不是媒体兜底。
+
+`Asian Media` 只提供 HK、SG、JP 地区组选项；`Global Media` 和 `AI Suite` 另提供 US。其他业务组不堆叠国家组选项。除 `🌐 Nodes` 自身之外，各组都可手动切到 `🌐 Nodes`；它汇集两路订阅，不代表自动选最快节点。地区组同时保留地区筛选节点；Surge 会把显式选项排在筛选节点前，因此新建地区组的首选项是 `🌐 Nodes`，需要锁定地区时请选择该组里的具体节点。
 
 `DIRECT`、`REJECT` 是无需声明的内置策略。主配置中的 `Direct = direct`、`Reject = reject` 别名可删除，但原来引用这些别名的位置应改为大写内置名称；`direct`、`reject` 是别名声明右侧的类型关键字，不建议混作策略引用。`Reject` 现在是可切换的拦截策略组，`REJECT` 才是立即拒绝的内置策略，两者用途不同；请移除同名的旧 `Reject = reject` 别名，避免与策略组重名。参见官方[内置策略](https://manual.nssurge.com/policies/built-in.html)。
 
@@ -68,11 +70,11 @@ US 与 SG 当前匹配目标相同。默认启用 US；改用 SG 时，在 [来�
 
 ### 精简版
 
-[rule_lite.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule_lite.conf>) 同时提供策略组和规则，只引用 12 个上游规则集，不使用内联嵌套。保留本地的 `Plan A`、`Plan B`，把原来的分组及规则导入替换为：
+[rule_lite.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule_lite.conf>) 同时提供策略组和规则，只引用 12 个上游规则集，不使用内联嵌套。保留本地的 `🛰️ Plan A`、`🛰️ Plan B`，把原来的分组及规则导入替换为：
 
 ```ini
 [Proxy Group]
-# 此处保留本地 Plan A、Plan B 的定义
+# 此处保留本地 🛰️ Plan A、🛰️ Plan B 的定义
 #!include https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule_lite.conf
 
 [Rule]
