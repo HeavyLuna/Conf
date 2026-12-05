@@ -60,7 +60,7 @@ class RuleTests(unittest.TestCase):
         self.sets, self.rules = model()
 
     def test_single_source_and_published_rule_directory(self):
-        self.assertEqual(len(self.sets), 20)
+        self.assertEqual(len(self.sets), 18)
         self.assertTrue(all(self.sets.values()))
         self.assertFalse((SURGE / 'aggregate').exists())
         self.assertFalse((SURGE / 'rule_aggregate.conf').exists())
@@ -117,11 +117,9 @@ class RuleTests(unittest.TestCase):
                                ('AI Suite', 'Google'), ('AI Suite', 'Other'),
                                ('Global Custom', 'Game'), ('Other Direct', 'Other'),
                                ('Telegram', 'Global'),
-                               ('Asian Media', 'Global Media'), ('Other Media', 'Global Media'),
+                               ('Mainland Media', 'Global Media'),
                                ('Mainland Media', 'Mainland')]:
             self.assertLess(position(earlier), position(later))
-        # The broad GlobalMedia set must not be nested in the earlier Media set.
-        self.assertFalse(any('/GlobalMedia/GlobalMedia.list' in l for l in self.sets['Other Media']))
 
     def test_custom_rules_and_optional_sg(self):
         for name, count in [('Global Custom', 24), ('Mainland Custom', 7),
@@ -181,10 +179,11 @@ class RuleTests(unittest.TestCase):
         category_names = set(self.sets) - {'Global Custom', 'Mainland Custom', 'Other Direct'}
         expected_labels = category_names | {'Nodes', 'Proxy', 'JP'}
         self.assertEqual({name.split(' ', 1)[1] if name in keep_emoji else name for name in groups}, expected_labels)
-        self.assertEqual(len(groups), 20)
+        self.assertEqual(len(groups), 18)
         for obsolete in ['YouTube', 'Steam', 'Google FCM', 'HTTPDNS']:
             self.assertNotIn(obsolete, self.sets)
-        self.assertTrue(any('/YouTube/YouTube.list' in l for l in self.sets['Other Media']))
+        # YouTube is matched by the Global Media aggregate, not a manual service list.
+        self.assertIn('youtube', (SURGE / 'rule' / 'GlobalMedia.list').read_text().lower())
         self.assertTrue(any('/YouTubeMusic/YouTubeMusic.list' in l for l in self.sets['Google']))
         self.assertTrue(any('/GoogleFCM/GoogleFCM.list' in l for l in self.sets['Google']))
         self.assertTrue(any('/Steam/Steam.list' in l for l in self.sets['Game']))
@@ -195,11 +194,13 @@ class RuleTests(unittest.TestCase):
         self.assertEqual(list(groups)[:2], ['🚀 Proxy', '🌐 Nodes'])
         for name, members in dependencies.items():
             self.assertEqual('🌐 Nodes' in members, name != '🌐 Nodes', name)
-        self.assertEqual(dependencies['Asian Media'],
-                         ['🚀 Proxy', 'DIRECT', '🇭🇰 HK', '🇸🇬 SG', '🇯🇵 JP', '🌐 Nodes'])
         lite = sections(SURGE / 'rule_lite.conf')
         lite_groups = dict([v.strip() for v in line.split('=', 1)] for line in lite['Proxy Group'])
-        self.assertEqual(lite_groups, {n: v for n, v in groups.items() if n != 'Other Media'})
+        # The full and lite builds expose the same group set.
+        self.assertEqual(lite_groups, groups)
+        upstream = [fields(line)[1] for line in lite['Rule']
+                    if line.startswith('RULE-SET,') and fields(line)[1].startswith('https://')]
+        self.assertEqual(len(upstream), 11)
         for line in lite['Rule']:
             p = fields(line)
             self.assertIn(p[1] if p[0] == 'FINAL' else p[2], set(lite_groups) | builtins)
@@ -212,16 +213,21 @@ class RuleTests(unittest.TestCase):
             self.assertEqual(members[0], expected, name)
         self.assertEqual(fields(self.rules[-1]), ['FINAL', 'Other', 'dns-failed'])
 
-    def test_merged_global_media_and_no_legacy(self):
+    def test_media_sources_exact_and_no_legacy(self):
         self.assertNotIn('Global TV', self.sets)
         self.assertFalse((SURGE / 'rule/GlobalTV.list').exists())
         self.assertFalse((ROOT / 'legacy').exists())
         self.assertFalse((SURGE / 'legacy').exists())
-        self.assertEqual(len(self.sets['Global Media']), 45)
-        for service in ['BBC', 'Netflix', 'AmazonPrimeVideo', 'Disney', 'DAZN']:
-            self.assertTrue(any('/' + service + '/' + service + '.list' in l
-                                for l in self.sets['Global Media']))
-        self.assertTrue(self.sets['Global Media'][-1].endswith('/GlobalMedia/GlobalMedia.list'))
+        # Each media category references exactly one blackmatrix7 aggregate list.
+        self.assertEqual(self.sets['Mainland Media'],
+                         ['RULE-SET,' + BASE + 'ChinaMedia/ChinaMedia.list'])
+        self.assertEqual(self.sets['Global Media'],
+                         ['RULE-SET,' + BASE + 'GlobalMedia/GlobalMedia.list'])
+        # The removed Asian/Other media categories leave no ruleset or published file.
+        for obsolete in ['Asian Media', 'Other Media']:
+            self.assertNotIn(obsolete, self.sets)
+        for filename in ['AsianMedia.list', 'OtherMedia.list']:
+            self.assertFalse((SURGE / 'rule' / filename).exists())
 
     def test_static_parser_rejects_duplicates_and_cycles(self):
         cyclic = {'A': ['RULE-SET,B'], 'B': ['RULE-SET,A']}

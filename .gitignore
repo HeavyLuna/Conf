@@ -1,3 +1,5 @@
 .idea/
 /.ios_rule_script/
 /.dler_rules/
+__pycache__/
+*.py[cod]
