@@ -39,6 +39,10 @@
 [General]
 #!include https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/head.conf
 
+# 可选：Host 例外模板默认全部注释，按实际需要启用条目；不需要时可省略整段。
+[Host]
+#!include https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/host.conf
+
 # 此处配置自己的 [Proxy] 节点（如有）
 
 [Proxy Group]
