@@ -4,34 +4,7 @@ from pathlib import Path
 import re
 import unittest
 
-ROOT = Path(__file__).resolve().parent.parent
-SURGE = ROOT / 'surge'
-BASE = 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/'
-AI_URL = 'https://raw.githubusercontent.com/dler-io/Rules/refs/heads/main/Surge/Surge%203/Provider/AI%20Suite.list'
-REPO_RAW = 'https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/'
-REPO_WEB = 'https://github.com/HeavyLuna/Conf/blob/refs/heads/master/'
-
-
-def sections(path):
-    """Parse the local project's limited INI structure, retaining include lines."""
-    result = {}
-    current = None
-    for number, raw in enumerate(path.read_text().splitlines(), 1):
-        line = raw.strip()
-        if line.startswith('[') and line.endswith(']'):
-            current = line[1:-1]
-            if current in result:
-                raise ValueError(f'{path}:{number}: duplicate section {current}')
-            result[current] = []
-        elif line.startswith('#!include '):
-            if current is None:
-                raise ValueError(f'{path}:{number}: include outside section')
-            result[current].append(line)
-        elif line and not line.startswith(('#', ';', '//')):
-            if current is None:
-                raise ValueError(f'{path}:{number}: content outside section')
-            result[current].append(line)
-    return result
+from .common import AI_URL, BASE, REPO_RAW, REPO_WEB, ROOT, SOURCE, SURGE, sections
 
 
 def resolve(path, name, stack=()):
@@ -62,7 +35,7 @@ def fields(line):
 
 
 def model():
-    published = sections(SURGE / 'rule.conf')
+    published = sections(SOURCE)
     return {n[len('Ruleset '):]: lines for n, lines in published.items()
             if n.startswith('Ruleset ')}, published['Rule']
 
@@ -86,23 +59,12 @@ class RuleTests(unittest.TestCase):
     def setUp(self):
         self.sets, self.rules = model()
 
-    def test_published_rulesets_match_maintenance_files(self):
-        sources = sorted((SURGE / 'rule').glob('*.list'))
-        self.assertEqual(len(sources), 17)
+    def test_single_source_and_published_rule_directory(self):
         self.assertEqual(len(self.sets), 20)
-        self.assertFalse((ROOT / 'tools/build_rules.py').exists())
-        contents = (SURGE / 'rule.conf').read_text()
-        self.assertNotIn('#!include', contents)
-        self.assertNotIn(REPO_RAW + 'surge/rule/', contents)
-        expected = {}
-        for p in sources:
-            for name, lines in sections(p).items():
-                self.assertTrue(name.startswith('Ruleset '), name)
-                name = name.removeprefix('Ruleset ')
-                self.assertNotIn(name, expected)
-                self.assertTrue(lines, name)
-                expected[name] = lines
-        self.assertEqual(self.sets, expected)
+        self.assertTrue(all(self.sets.values()))
+        self.assertFalse((SURGE / 'aggregate').exists())
+        self.assertFalse((SURGE / 'rule_aggregate.conf').exists())
+        self.assertNotIn('#!include', (SURGE / 'rule.conf').read_text())
 
     def test_policy_free_payloads_and_no_duplicate_urls(self):
         urls = []
@@ -170,7 +132,7 @@ class RuleTests(unittest.TestCase):
         self.assertIn('DOMAIN-SUFFIX,meijutt.tv', self.sets['Mainland Custom'])
         self.assertEqual(self.sets['US'], self.sets['SG'])
         self.assertNotIn('RULE-SET,SG,"🇸🇬 SG"', self.rules)
-        self.assertIn('# RULE-SET,SG,"🇸🇬 SG"', (SURGE / 'rule.conf').read_text())
+        self.assertIn('# RULE-SET,SG,"🇸🇬 SG"', SOURCE.read_text())
 
     def test_emoji_groups_dependencies_and_rule_policies(self):
         definitions = resolve(SURGE / 'group.conf', 'Proxy Group')
@@ -286,6 +248,22 @@ class RuleTests(unittest.TestCase):
                 self.assertGreaterEqual(net.prefixlen, 7)
                 self.assertTrue(net.is_private or net.is_link_local or net.is_loopback)
 
+    def test_aggregate_preserves_rule_order_and_policies(self):
+        config = sections(SURGE / 'rule.conf')
+        prefix = REPO_RAW + 'surge/rule/'
+        expected_files = {name: name.replace(' ', '') + '.list' for name in self.sets}
+        self.assertEqual(config.pop('Rule'), self.rules)
+        self.assertEqual(config, {'Ruleset ' + name: ['RULE-SET,' + prefix + filename]
+                                  for name, filename in expected_files.items()})
+        self.assertTrue((ROOT / 'LICENSE.blackmatrix7').is_file())
+        self.assertEqual({p.name for p in (SURGE / 'rule').iterdir()}, set(expected_files.values()))
+        for filename in expected_files.values():
+            text = (SURGE / 'rule' / filename).read_text()
+            rules = [line for line in text.splitlines() if line and not line.startswith('#')]
+            self.assertTrue(rules, filename)
+            self.assertEqual(len(rules), len(set(rules)), filename)
+            self.assertFalse(any(line.startswith(('[', 'RULE-SET,', 'FINAL,')) for line in rules), filename)
+
     def test_readme_local_links_and_native_import_example(self):
         text = (ROOT / 'README.md').read_text()
         for target in re.findall(r'\]\(<([^>]+)>\)', text):
@@ -296,8 +274,8 @@ class RuleTests(unittest.TestCase):
             elif target.startswith('https://'):
                 continue
             self.assertTrue((ROOT / target.split('#')[0]).exists(), target)
-        self.assertIn('[Ruleset *]\n#!include ' + REPO_RAW + 'surge/rule.conf', text)
-        self.assertIn('[Rule]\n#!include ' + REPO_RAW + 'surge/rule.conf', text)
+        for section in ('Ruleset *', 'Rule'):
+            self.assertIn(f'[{section}]\n#!include ' + REPO_RAW + 'surge/rule.conf', text)
         for line in text.splitlines():
             if line.startswith('#!include '):
                 self.assertTrue(line.startswith('#!include ' + REPO_RAW), line)

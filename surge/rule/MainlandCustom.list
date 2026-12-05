@@ -1,0 +1,12 @@
+# Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
+# Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
+# Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
+# Rules: 7
+
+DOMAIN-SUFFIX,meijutt.tv
+DOMAIN-SUFFIX,aptx.cn
+DOMAIN-SUFFIX,pokedex.app
+DOMAIN-SUFFIX,uapvql.xyz
+DOMAIN-SUFFIX,amytele.net
+DOMAIN-SUFFIX,amytele.com
+DOMAIN-SUFFIX,qbewux.xy

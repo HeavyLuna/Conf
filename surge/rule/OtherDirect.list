@@ -1,0 +1,1119 @@
+# Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
+# Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
+# Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
+# Rules: 988
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Lan/Lan.list
+# NAME: Lan
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-10-20 05:59:47
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 115
+# IP-CIDR: 14
+# IP-CIDR6: 4
+# TOTAL: 142
+DOMAIN,asusrouter.com
+DOMAIN,instant.arubanetworks.com
+DOMAIN,local.adguard.org
+DOMAIN,localhost.weixin.qq.com
+DOMAIN,localhost.work.weixin.qq.com
+DOMAIN,oasisauth.h3c.com
+DOMAIN,router.asus.com
+DOMAIN,setmeup.arubanetworks.com
+DOMAIN,www.asusrouter.com
+DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
+DOMAIN-SUFFIX,10.in-addr.arpa
+DOMAIN-SUFFIX,100.100.in-addr.arpa
+DOMAIN-SUFFIX,100.51.198.in-addr.arpa
+DOMAIN-SUFFIX,101.100.in-addr.arpa
+DOMAIN-SUFFIX,102.100.in-addr.arpa
+DOMAIN-SUFFIX,103.100.in-addr.arpa
+DOMAIN-SUFFIX,104.100.in-addr.arpa
+DOMAIN-SUFFIX,105.100.in-addr.arpa
+DOMAIN-SUFFIX,106.100.in-addr.arpa
+DOMAIN-SUFFIX,107.100.in-addr.arpa
+DOMAIN-SUFFIX,108.100.in-addr.arpa
+DOMAIN-SUFFIX,109.100.in-addr.arpa
+DOMAIN-SUFFIX,110.100.in-addr.arpa
+DOMAIN-SUFFIX,111.100.in-addr.arpa
+DOMAIN-SUFFIX,112.100.in-addr.arpa
+DOMAIN-SUFFIX,113.0.203.in-addr.arpa
+DOMAIN-SUFFIX,113.100.in-addr.arpa
+DOMAIN-SUFFIX,114.100.in-addr.arpa
+DOMAIN-SUFFIX,115.100.in-addr.arpa
+DOMAIN-SUFFIX,116.100.in-addr.arpa
+DOMAIN-SUFFIX,117.100.in-addr.arpa
+DOMAIN-SUFFIX,118.100.in-addr.arpa
+DOMAIN-SUFFIX,119.100.in-addr.arpa
+DOMAIN-SUFFIX,120.100.in-addr.arpa
+DOMAIN-SUFFIX,121.100.in-addr.arpa
+DOMAIN-SUFFIX,122.100.in-addr.arpa
+DOMAIN-SUFFIX,123.100.in-addr.arpa
+DOMAIN-SUFFIX,124.100.in-addr.arpa
+DOMAIN-SUFFIX,125.100.in-addr.arpa
+DOMAIN-SUFFIX,126.100.in-addr.arpa
+DOMAIN-SUFFIX,127.100.in-addr.arpa
+DOMAIN-SUFFIX,127.in-addr.arpa
+DOMAIN-SUFFIX,16.172.in-addr.arpa
+DOMAIN-SUFFIX,168.192.in-addr.arpa
+DOMAIN-SUFFIX,17.172.in-addr.arpa
+DOMAIN-SUFFIX,18.172.in-addr.arpa
+DOMAIN-SUFFIX,19.172.in-addr.arpa
+DOMAIN-SUFFIX,2.0.192.in-addr.arpa
+DOMAIN-SUFFIX,20.172.in-addr.arpa
+DOMAIN-SUFFIX,21.172.in-addr.arpa
+DOMAIN-SUFFIX,22.172.in-addr.arpa
+DOMAIN-SUFFIX,23.172.in-addr.arpa
+DOMAIN-SUFFIX,24.172.in-addr.arpa
+DOMAIN-SUFFIX,25.172.in-addr.arpa
+DOMAIN-SUFFIX,254.169.in-addr.arpa
+DOMAIN-SUFFIX,255.255.255.255.in-addr.arpa
+DOMAIN-SUFFIX,26.172.in-addr.arpa
+DOMAIN-SUFFIX,27.172.in-addr.arpa
+DOMAIN-SUFFIX,28.172.in-addr.arpa
+DOMAIN-SUFFIX,29.172.in-addr.arpa
+DOMAIN-SUFFIX,30.172.in-addr.arpa
+DOMAIN-SUFFIX,31.172.in-addr.arpa
+DOMAIN-SUFFIX,64.100.in-addr.arpa
+DOMAIN-SUFFIX,65.100.in-addr.arpa
+DOMAIN-SUFFIX,66.100.in-addr.arpa
+DOMAIN-SUFFIX,67.100.in-addr.arpa
+DOMAIN-SUFFIX,68.100.in-addr.arpa
+DOMAIN-SUFFIX,69.100.in-addr.arpa
+DOMAIN-SUFFIX,70.100.in-addr.arpa
+DOMAIN-SUFFIX,71.100.in-addr.arpa
+DOMAIN-SUFFIX,72.100.in-addr.arpa
+DOMAIN-SUFFIX,73.100.in-addr.arpa
+DOMAIN-SUFFIX,74.100.in-addr.arpa
+DOMAIN-SUFFIX,75.100.in-addr.arpa
+DOMAIN-SUFFIX,76.100.in-addr.arpa
+DOMAIN-SUFFIX,77.100.in-addr.arpa
+DOMAIN-SUFFIX,78.100.in-addr.arpa
+DOMAIN-SUFFIX,79.100.in-addr.arpa
+DOMAIN-SUFFIX,8.b.d.0.1.0.0.2.ip6.arpa
+DOMAIN-SUFFIX,8.e.f.ip6.arpa
+DOMAIN-SUFFIX,80.100.in-addr.arpa
+DOMAIN-SUFFIX,81.100.in-addr.arpa
+DOMAIN-SUFFIX,82.100.in-addr.arpa
+DOMAIN-SUFFIX,83.100.in-addr.arpa
+DOMAIN-SUFFIX,84.100.in-addr.arpa
+DOMAIN-SUFFIX,85.100.in-addr.arpa
+DOMAIN-SUFFIX,86.100.in-addr.arpa
+DOMAIN-SUFFIX,87.100.in-addr.arpa
+DOMAIN-SUFFIX,88.100.in-addr.arpa
+DOMAIN-SUFFIX,89.100.in-addr.arpa
+DOMAIN-SUFFIX,9.e.f.ip6.arpa
+DOMAIN-SUFFIX,90.100.in-addr.arpa
+DOMAIN-SUFFIX,91.100.in-addr.arpa
+DOMAIN-SUFFIX,92.100.in-addr.arpa
+DOMAIN-SUFFIX,93.100.in-addr.arpa
+DOMAIN-SUFFIX,94.100.in-addr.arpa
+DOMAIN-SUFFIX,95.100.in-addr.arpa
+DOMAIN-SUFFIX,96.100.in-addr.arpa
+DOMAIN-SUFFIX,97.100.in-addr.arpa
+DOMAIN-SUFFIX,98.100.in-addr.arpa
+DOMAIN-SUFFIX,99.100.in-addr.arpa
+DOMAIN-SUFFIX,a.e.f.ip6.arpa
+DOMAIN-SUFFIX,acl4.ssr
+DOMAIN-SUFFIX,b.e.f.ip6.arpa
+DOMAIN-SUFFIX,d.f.ip6.arpa
+DOMAIN-SUFFIX,hiwifi.com
+DOMAIN-SUFFIX,home.arpa
+DOMAIN-SUFFIX,kis.v2.scr.kaspersky-labs.com
+DOMAIN-SUFFIX,leike.cc
+DOMAIN-SUFFIX,localhost.ptlogin2.qq.com
+DOMAIN-SUFFIX,localhost.sec.qq.com
+DOMAIN-SUFFIX,my.router
+DOMAIN-SUFFIX,p.to
+DOMAIN-SUFFIX,peiluyou.com
+DOMAIN-SUFFIX,phicomm.me
+DOMAIN-SUFFIX,plex.direct
+DOMAIN-SUFFIX,router.ctc
+DOMAIN-SUFFIX,routerlogin.com
+DOMAIN-SUFFIX,tendawifi.com
+DOMAIN-SUFFIX,tplinkwifi.net
+DOMAIN-SUFFIX,tplogin.cn
+DOMAIN-SUFFIX,ts.net
+DOMAIN-SUFFIX,wifi.cmcc
+DOMAIN-SUFFIX,zte.home
+IP-CIDR,0.0.0.0/8,no-resolve
+IP-CIDR,10.0.0.0/8,no-resolve
+IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR,127.0.0.0/8,no-resolve
+IP-CIDR,169.254.0.0/16,no-resolve
+IP-CIDR,172.16.0.0/12,no-resolve
+IP-CIDR,192.0.0.0/24,no-resolve
+IP-CIDR,192.0.2.0/24,no-resolve
+IP-CIDR,192.168.0.0/16,no-resolve
+IP-CIDR,192.88.99.0/24,no-resolve
+IP-CIDR,198.18.0.0/15,no-resolve
+IP-CIDR,198.51.100.0/24,no-resolve
+IP-CIDR,203.0.113.0/24,no-resolve
+IP-CIDR,224.0.0.0/3,no-resolve
+IP-CIDR6,::/127,no-resolve
+IP-CIDR6,fc00::/7,no-resolve
+IP-CIDR6,fe80::/10,no-resolve
+IP-CIDR6,ff00::/8,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/AdGuardSDNSFilter/Direct/Direct.list
+# NAME: AdGuardSDNSFilterDirect
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:41
+# DOMAIN: 149
+# TOTAL: 149
+DOMAIN,5471782.fls.doubleclick.net
+DOMAIN,79423.analytics.edgekey.net
+DOMAIN,a.adwolf.ru
+DOMAIN,a.sellpoint.net
+DOMAIN,ac.ebis.ne.jp
+DOMAIN,acs-m.daraz.com.bd
+DOMAIN,acs-m.daraz.pk
+DOMAIN,action.metaffiliation.com
+DOMAIN,ad.10010.com
+DOMAIN,ad.abchina.com
+DOMAIN,ad.kazakinfo.com
+DOMAIN,ad.ourgame.com
+DOMAIN,adcdn.pingan.com
+DOMAIN,admin.dable.io
+DOMAIN,ads.tdbank.com
+DOMAIN,advert.kf5.com
+DOMAIN,afi-b.com
+DOMAIN,analytics.amplitude.com
+DOMAIN,anwb.webpower.eu
+DOMAIN,ap01.records.in.treasuredata.com
+DOMAIN,api.ads.tvb.com
+DOMAIN,api.docodoco.jp
+DOMAIN,api.karte.io
+DOMAIN,app-advertise.zhihuishu.com
+DOMAIN,app.adjust.com
+DOMAIN,app.appsflyer.com
+DOMAIN,artifactory.appodeal.com
+DOMAIN,awin1.com
+DOMAIN,buyad.bi-xenon.cn
+DOMAIN,c.office.com
+DOMAIN,captcha.su.baidu.com
+DOMAIN,catchup.thisisdax.com
+DOMAIN,cdn.duurzaam.greenchoice.nl
+DOMAIN,cdn.rozetka.com.ua
+DOMAIN,cindyholbrook.lpages.co
+DOMAIN,citiintl.122.2o7.net
+DOMAIN,cj.dotomi.com
+DOMAIN,cl.link-ag.net
+DOMAIN,classliving.lpages.co
+DOMAIN,click.appcast.io
+DOMAIN,click.avs.io
+DOMAIN,click.cptrack.de
+DOMAIN,click.simba.taobao.com
+DOMAIN,click.trafficguard.ai
+DOMAIN,click.virt.exacttarget.com
+DOMAIN,clickattr.wayup.com
+DOMAIN,cloud.notification-naviextras.com
+DOMAIN,cm-beacon.nakanohito.jp
+DOMAIN,cm-widget.nakanohito.jp
+DOMAIN,cmp.inmobi.com
+DOMAIN,crm-cdn.peek-cloppenburg.com
+DOMAIN,cs.silverpop.com
+DOMAIN,cutcaptcha.com
+DOMAIN,daikoku.ebis.ne.jp
+DOMAIN,data.digital.costco.ca
+DOMAIN,data.digital.costco.com
+DOMAIN,e.customeriomail.com
+DOMAIN,email.awscloud.com
+DOMAIN,email.elitedangerous.com
+DOMAIN,email.procook.co.uk
+DOMAIN,envato.market
+DOMAIN,f-gear.ec-optimizer.com
+DOMAIN,feed.adrelayer.com
+DOMAIN,forum.notebookreview.com
+DOMAIN,gate.first-id.fr
+DOMAIN,get.neofinancial.com
+DOMAIN,go.adjust.com
+DOMAIN,go.scorptec.com.au
+DOMAIN,goto.target.com
+DOMAIN,goto.walmart.com
+DOMAIN,grp07.ias.rakuten.co.jp
+DOMAIN,gs.statcounter.com
+DOMAIN,guce.advertising.com
+DOMAIN,hb.afl.rakuten.co.jp
+DOMAIN,health.halodoc.com
+DOMAIN,hidive.com
+DOMAIN,home.focusatwill.com
+DOMAIN,href.li
+DOMAIN,ia.hit.interia.pl
+DOMAIN,id.i2i.jp
+DOMAIN,img.ads.tvb.com
+DOMAIN,infra-api.newrelic.com
+DOMAIN,intersport.peerius.com
+DOMAIN,js.monitor.azure.com
+DOMAIN,learn.khanacademy.org
+DOMAIN,leechers-paradise.org
+DOMAIN,link.morningbrew.com
+DOMAIN,link.sylikes.com
+DOMAIN,linka.page
+DOMAIN,links.e.theatlantic.com
+DOMAIN,links.getblueshift.com
+DOMAIN,log.mmstat.com
+DOMAIN,logentries.com
+DOMAIN,login.sendpulse.com
+DOMAIN,ma135-r.analytics.edgekey.net
+DOMAIN,marketing.net.idealo-partner.com
+DOMAIN,media-consumer365.desigual.com
+DOMAIN,my.tealiumiq.com
+DOMAIN,netatmo.commander1.com
+DOMAIN,nineto5mac-d.openx.net
+DOMAIN,oa.tr.line.me
+DOMAIN,obituaries.therecord.com
+DOMAIN,official.paymaya.com
+DOMAIN,omniture.walmart.com
+DOMAIN,omsc.kpn.com
+DOMAIN,oneline.nextday.media
+DOMAIN,pagead.l.doubleclick.net
+DOMAIN,partner.everydays.de
+DOMAIN,promo.gramedia.com
+DOMAIN,proto2ad.durasite.net
+DOMAIN,pt.afl.rakuten.co.jp
+DOMAIN,public-cis.exponea.com
+DOMAIN,px.a8.net
+DOMAIN,radiofrance.targetspot.com
+DOMAIN,rd.bizrate.com
+DOMAIN,recommender.scarabresearch.com
+DOMAIN,redir.ownpage.fr
+DOMAIN,redir.tradedoubler.com
+DOMAIN,redirect.appmetrica.yandex.com
+DOMAIN,refer.discover.com
+DOMAIN,remembering.ca
+DOMAIN,res.ads.nicovideo.jp
+DOMAIN,sax.sina.com.cn
+DOMAIN,sbs.demdex.net
+DOMAIN,secureimage.securedataimages.com
+DOMAIN,smtp.focusgroupresearch.com
+DOMAIN,sponsor.nitropay.com
+DOMAIN,stash.roistat.com
+DOMAIN,str.hit.gemius.pl
+DOMAIN,support-beacon.nakanohito.jp
+DOMAIN,support-widget.nakanohito.jp
+DOMAIN,surveymyopinion.researchnow.com
+DOMAIN,tags.crwdcntrl.net
+DOMAIN,taiga.maven.io
+DOMAIN,thumbnail.thench.net
+DOMAIN,tlaol.com
+DOMAIN,tlh.gedidigital.it
+DOMAIN,tms.capitalone.com
+DOMAIN,torimochi.line-apps.com
+DOMAIN,tr.rdrtr.com
+DOMAIN,track.rutarget.ru
+DOMAIN,track.webgains.com
+DOMAIN,validate.perfdrive.com
+DOMAIN,vcentry2.valuecommerce.ne.jp
+DOMAIN,vcentry3.valuecommerce.ne.jp
+DOMAIN,www.dogpile.com
+DOMAIN,www.googleadservices.com
+DOMAIN,www.jdoqocy.com
+DOMAIN,www.statcounter.com
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/DNS/DNS.list
+# NAME: DNS
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:50
+# DOMAIN: 93
+# IP-CIDR: 26
+# TOTAL: 119
+DOMAIN,1dot1dot1dot1.cloudflare-dns.com
+DOMAIN,8888.google
+DOMAIN,adblock.mydns.network
+DOMAIN,applied-privacy.net
+DOMAIN,cdn-doh.ssnm.xyz
+DOMAIN,chrome.cloudflare-dns.com
+DOMAIN,cloudflare-dns.com
+DOMAIN,dns-family.adguard.com
+DOMAIN,dns-nyc.aaflalo.me
+DOMAIN,dns-tls.qis.io
+DOMAIN,dns-unfiltered.adguard.com
+DOMAIN,dns.aa.net.uk
+DOMAIN,dns.aaflalo.me
+DOMAIN,dns.adguard.com
+DOMAIN,dns.alidns.com
+DOMAIN,dns.cfiec.net
+DOMAIN,dns.cloudflare.com
+DOMAIN,dns.containerpi.com
+DOMAIN,dns.dns-over-https.com
+DOMAIN,dns.dnsoverhttps.net
+DOMAIN,dns.flatuslifir.is
+DOMAIN,dns.google
+DOMAIN,dns.google.com
+DOMAIN,dns.hostux.net
+DOMAIN,dns.ipv6dns.com
+DOMAIN,dns.keweon.center
+DOMAIN,dns.nextdns.io
+DOMAIN,dns.quad9.net
+DOMAIN,dns.rubyfish.cn
+DOMAIN,dns.sb
+DOMAIN,dns.surfshark.com
+DOMAIN,dns.twnic.tw
+DOMAIN,dns10.quad9.net
+DOMAIN,dns11.quad9.net
+DOMAIN,dns9.quad9.net
+DOMAIN,doh-de.blahdns.com
+DOMAIN,doh-fi.blahdns.com
+DOMAIN,doh-jp.blahdns.com
+DOMAIN,doh-pure.onedns.net
+DOMAIN,doh.42l.fr
+DOMAIN,doh.armadillodns.net
+DOMAIN,doh.centraleu.pi-dns.com
+DOMAIN,doh.cleanbrowsing.org
+DOMAIN,doh.crypto.sx
+DOMAIN,doh.dns.sb
+DOMAIN,doh.dnslify.com
+DOMAIN,doh.eastus.pi-dns.com
+DOMAIN,doh.familyshield.opendns.com
+DOMAIN,doh.ffmuc.net
+DOMAIN,doh.li
+DOMAIN,doh.libredns.gr
+DOMAIN,doh.mullvad.net
+DOMAIN,doh.northeu.pi-dns.com
+DOMAIN,doh.onedns.net
+DOMAIN,doh.opendns.com
+DOMAIN,doh.powerdns.com
+DOMAIN,doh.powerdns.org
+DOMAIN,doh.pub
+DOMAIN,doh.qis.io
+DOMAIN,doh.sb
+DOMAIN,doh.seby.io
+DOMAIN,doh.securedns.eu
+DOMAIN,doh.tiar.app
+DOMAIN,doh.tiarap.org
+DOMAIN,doh.westus.pi-dns.com
+DOMAIN,doh.xfinity.com
+DOMAIN,dohdot.coxlab.net
+DOMAIN,dot-pure.onedns.net
+DOMAIN,dot.onedns.net
+DOMAIN,edns.233py.com
+DOMAIN,example.doh.blockerdns.com
+DOMAIN,family.canadianshield.cira.ca
+DOMAIN,family.cloudflare-dns.com
+DOMAIN,i.233py.com
+DOMAIN,ibksturm.synology.me
+DOMAIN,ibuki.cgnat.net
+DOMAIN,jcdns.fun
+DOMAIN,jp.tiar.app
+DOMAIN,jp.tiarap.org
+DOMAIN,mozilla.cloudflare-dns.com
+DOMAIN,odvr.nic.cz
+DOMAIN,one.one.one.one
+DOMAIN,opera.cloudflare-dns.com
+DOMAIN,ordns.he.net
+DOMAIN,private.canadianshield.cira.ca
+DOMAIN,protected.canadianshield.cira.ca
+DOMAIN,rdns.faelix.net
+DOMAIN,rubyfish.cn
+DOMAIN,sdns.233py.com
+DOMAIN,security-filter-dns.cleanbrowsing.org
+DOMAIN,security.cloudflare-dns.com
+DOMAIN,sm2.doh.pub
+DOMAIN,unfiltered.adguard-dns.com
+IP-CIDR,1.0.0.2/31,no-resolve
+IP-CIDR,1.1.1.1/32,no-resolve
+IP-CIDR,1.1.1.2/31,no-resolve
+IP-CIDR,101.101.101.101/32,no-resolve
+IP-CIDR,114.114.114.114/32,no-resolve
+IP-CIDR,117.50.22.22/32,no-resolve
+IP-CIDR,118.89.110.78/32,no-resolve
+IP-CIDR,119.29.107.85/32,no-resolve
+IP-CIDR,119.29.29.29/32,no-resolve
+IP-CIDR,12.159.2.159/32,no-resolve
+IP-CIDR,136.243.69.38/32,no-resolve
+IP-CIDR,176.103.130.130/32,no-resolve
+IP-CIDR,176.9.62.58/32,no-resolve
+IP-CIDR,185.184.222.222/32,no-resolve
+IP-CIDR,185.222.222.222/32,no-resolve
+IP-CIDR,213.239.207.143/32,no-resolve
+IP-CIDR,220.248.179.9/32,no-resolve
+IP-CIDR,223.5.5.5/32,no-resolve
+IP-CIDR,223.6.6.6/32,no-resolve
+IP-CIDR,47.96.179.163/32,no-resolve
+IP-CIDR,52.80.66.66/32,no-resolve
+IP-CIDR,58.20.127.170/32,no-resolve
+IP-CIDR,58.20.127.238/32,no-resolve
+IP-CIDR,8.8.4.4/32,no-resolve
+IP-CIDR,8.8.8.8/32,no-resolve
+IP-CIDR,9.9.9.9/32,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/NTPService/NTPService.list
+# NAME: NTPService
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:50
+# DOMAIN-SUFFIX: 82
+# TOTAL: 82
+DOMAIN-SUFFIX,cn.ntp.org.cn
+DOMAIN-SUFFIX,de.ntp.org.cn
+DOMAIN-SUFFIX,edu.ntp.org.cn
+DOMAIN-SUFFIX,hk.ntp.org.cn
+DOMAIN-SUFFIX,ina.ntp.org.cn
+DOMAIN-SUFFIX,jp.ntp.org.cn
+DOMAIN-SUFFIX,kr.ntp.org.cn
+DOMAIN-SUFFIX,ntp.aliyun.com
+DOMAIN-SUFFIX,ntp.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp.sjtu.edu.cn
+DOMAIN-SUFFIX,ntp.tencent.com
+DOMAIN-SUFFIX,ntp1.aliyun.com
+DOMAIN-SUFFIX,ntp1.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp10.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp11.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp12.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp2.aliyun.com
+DOMAIN-SUFFIX,ntp2.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp3.aliyun.com
+DOMAIN-SUFFIX,ntp3.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp4.aliyun.com
+DOMAIN-SUFFIX,ntp4.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp5.aliyun.com
+DOMAIN-SUFFIX,ntp5.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp6.aliyun.com
+DOMAIN-SUFFIX,ntp6.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp7.aliyun.com
+DOMAIN-SUFFIX,ntp7.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp8.cloud.aliyuncs.com
+DOMAIN-SUFFIX,ntp9.cloud.aliyuncs.com
+DOMAIN-SUFFIX,pool.ntp.org
+DOMAIN-SUFFIX,s1a.time.edu.cn
+DOMAIN-SUFFIX,s1b.time.edu.cn
+DOMAIN-SUFFIX,s1c.time.edu.cn
+DOMAIN-SUFFIX,s1d.time.edu.cn
+DOMAIN-SUFFIX,s1e.time.edu.cn
+DOMAIN-SUFFIX,s2a.time.edu.cn
+DOMAIN-SUFFIX,s2b.time.edu.cn
+DOMAIN-SUFFIX,s2c.time.edu.cn
+DOMAIN-SUFFIX,s2d.time.edu.cn
+DOMAIN-SUFFIX,s2e.time.edu.cn
+DOMAIN-SUFFIX,s2f.time.edu.cn
+DOMAIN-SUFFIX,s2g.time.edu.cn
+DOMAIN-SUFFIX,s2h.time.edu.cn
+DOMAIN-SUFFIX,s2k.time.edu.cn
+DOMAIN-SUFFIX,s2m.time.edu.cn
+DOMAIN-SUFFIX,sgp.ntp.org.cn
+DOMAIN-SUFFIX,time.apple.com
+DOMAIN-SUFFIX,time.asia.apple.com
+DOMAIN-SUFFIX,time.nist.gov
+DOMAIN-SUFFIX,time.pool.aliyun.com
+DOMAIN-SUFFIX,time.windows.com
+DOMAIN-SUFFIX,time1.aliyun.com
+DOMAIN-SUFFIX,time1.apple.com
+DOMAIN-SUFFIX,time1.cloud.tencent.com
+DOMAIN-SUFFIX,time1.google.com
+DOMAIN-SUFFIX,time1.tencentyun.com
+DOMAIN-SUFFIX,time2.aliyun.com
+DOMAIN-SUFFIX,time2.apple.com
+DOMAIN-SUFFIX,time2.cloud.tencent.com
+DOMAIN-SUFFIX,time2.google.com
+DOMAIN-SUFFIX,time2.tencentyun.com
+DOMAIN-SUFFIX,time3.aliyun.com
+DOMAIN-SUFFIX,time3.apple.com
+DOMAIN-SUFFIX,time3.cloud.tencent.com
+DOMAIN-SUFFIX,time3.google.com
+DOMAIN-SUFFIX,time3.tencentyun.com
+DOMAIN-SUFFIX,time4.aliyun.com
+DOMAIN-SUFFIX,time4.apple.com
+DOMAIN-SUFFIX,time4.cloud.tencent.com
+DOMAIN-SUFFIX,time4.google.com
+DOMAIN-SUFFIX,time4.tencentyun.com
+DOMAIN-SUFFIX,time5.aliyun.com
+DOMAIN-SUFFIX,time5.apple.com
+DOMAIN-SUFFIX,time5.cloud.tencent.com
+DOMAIN-SUFFIX,time5.tencentyun.com
+DOMAIN-SUFFIX,time6.aliyun.com
+DOMAIN-SUFFIX,time6.apple.com
+DOMAIN-SUFFIX,time7.aliyun.com
+DOMAIN-SUFFIX,time7.apple.com
+DOMAIN-SUFFIX,tw.ntp.org.cn
+DOMAIN-SUFFIX,us.ntp.org.cn
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/360Cloud/360Cloud.list
+# NAME: 360Cloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 7
+# IP-CIDR6: 2
+# TOTAL: 9
+IP-CIDR,101.197.0.0/16,no-resolve
+IP-CIDR,101.198.0.0/17,no-resolve
+IP-CIDR,101.198.128.0/18,no-resolve
+IP-CIDR,101.198.192.0/19,no-resolve
+IP-CIDR,101.199.32.0/19,no-resolve
+IP-CIDR,104.192.108.0/23,no-resolve
+IP-CIDR,104.192.110.0/24,no-resolve
+IP-CIDR6,2405:a900:ffee::/48,no-resolve
+IP-CIDR6,2405:a900:fffe::/48,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/BaiduCloud/BaiduCloud.list
+# NAME: BaiduCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 34
+# IP-CIDR6: 4
+# TOTAL: 38
+IP-CIDR,104.193.88.0/23,no-resolve
+IP-CIDR,104.193.90.0/24,no-resolve
+IP-CIDR,106.12.0.0/17,no-resolve
+IP-CIDR,106.12.128.0/18,no-resolve
+IP-CIDR,106.12.192.0/19,no-resolve
+IP-CIDR,106.12.224.0/20,no-resolve
+IP-CIDR,106.12.240.0/21,no-resolve
+IP-CIDR,106.13.0.0/17,no-resolve
+IP-CIDR,106.13.128.0/18,no-resolve
+IP-CIDR,106.13.192.0/19,no-resolve
+IP-CIDR,106.13.224.0/20,no-resolve
+IP-CIDR,106.13.240.0/22,no-resolve
+IP-CIDR,106.13.252.0/22,no-resolve
+IP-CIDR,119.75.208.0/20,no-resolve
+IP-CIDR,120.48.0.0/17,no-resolve
+IP-CIDR,150.242.120.0/24,no-resolve
+IP-CIDR,150.242.122.0/23,no-resolve
+IP-CIDR,154.85.32.0/19,no-resolve
+IP-CIDR,180.76.0.0/18,no-resolve
+IP-CIDR,180.76.112.0/21,no-resolve
+IP-CIDR,180.76.120.0/23,no-resolve
+IP-CIDR,180.76.124.0/22,no-resolve
+IP-CIDR,180.76.128.0/18,no-resolve
+IP-CIDR,180.76.192.0/22,no-resolve
+IP-CIDR,180.76.196.0/23,no-resolve
+IP-CIDR,180.76.200.0/21,no-resolve
+IP-CIDR,180.76.208.0/20,no-resolve
+IP-CIDR,180.76.224.0/19,no-resolve
+IP-CIDR,180.76.76.0/24,no-resolve
+IP-CIDR,182.61.160.0/19,no-resolve
+IP-CIDR,182.61.64.0/18,no-resolve
+IP-CIDR,185.10.104.0/24,no-resolve
+IP-CIDR,45.113.192.0/22,no-resolve
+IP-CIDR,63.243.252.0/24,no-resolve
+IP-CIDR6,2400:da00::/32,no-resolve
+IP-CIDR6,2402:2b40:8000::/36,no-resolve
+IP-CIDR6,2402:2b40:a000::/36,no-resolve
+IP-CIDR6,240c:4000::/22,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/HuaweiCloud/HuaweiCloud.list
+# NAME: HuaweiCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 29
+# IP-CIDR6: 2
+# TOTAL: 31
+IP-CIDR,103.31.200.0/22,no-resolve
+IP-CIDR,114.116.224.0/19,no-resolve
+IP-CIDR,117.78.0.0/18,no-resolve
+IP-CIDR,119.3.0.0/16,no-resolve
+IP-CIDR,121.36.0.0/15,no-resolve
+IP-CIDR,122.112.128.0/18,no-resolve
+IP-CIDR,122.112.196.0/22,no-resolve
+IP-CIDR,122.112.200.0/21,no-resolve
+IP-CIDR,122.112.208.0/20,no-resolve
+IP-CIDR,122.112.224.0/19,no-resolve
+IP-CIDR,124.70.128.0/18,no-resolve
+IP-CIDR,124.70.240.0/20,no-resolve
+IP-CIDR,139.159.128.0/19,no-resolve
+IP-CIDR,139.159.160.0/22,no-resolve
+IP-CIDR,139.159.168.0/22,no-resolve
+IP-CIDR,139.159.176.0/20,no-resolve
+IP-CIDR,139.159.192.0/18,no-resolve
+IP-CIDR,139.9.0.0/17,no-resolve
+IP-CIDR,139.9.128.0/20,no-resolve
+IP-CIDR,139.9.160.0/19,no-resolve
+IP-CIDR,139.9.192.0/19,no-resolve
+IP-CIDR,43.254.0.0/22,no-resolve
+IP-CIDR,49.4.0.0/19,no-resolve
+IP-CIDR,49.4.112.0/21,no-resolve
+IP-CIDR,49.4.120.0/22,no-resolve
+IP-CIDR,49.4.124.0/23,no-resolve
+IP-CIDR,49.4.126.0/24,no-resolve
+IP-CIDR,49.4.48.0/20,no-resolve
+IP-CIDR,49.4.64.0/19,no-resolve
+IP-CIDR6,2407:c080:1000::/37,no-resolve
+IP-CIDR6,2407:c080::/36,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/JingDongCloud/JingDongCloud.list
+# NAME: JingDongCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:50
+# IP-CIDR: 4
+# IP-CIDR6: 4
+# TOTAL: 8
+IP-CIDR,101.124.0.0/16,no-resolve
+IP-CIDR,103.224.220.0/22,no-resolve
+IP-CIDR,114.67.128.0/17,no-resolve
+IP-CIDR,117.72.248.0/22,no-resolve
+IP-CIDR6,2402:db40::/33,no-resolve
+IP-CIDR6,2402:dfc0:50::/44,no-resolve
+IP-CIDR6,2402:dfc0::/44,no-resolve
+IP-CIDR6,2403:1ec0:1200::/48,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/KingsoftCloud/KingsoftCloud.list
+# NAME: KingsoftCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 11
+# IP-CIDR6: 1
+# TOTAL: 12
+IP-CIDR,103.26.66.0/23,no-resolve
+IP-CIDR,110.43.0.0/22,no-resolve
+IP-CIDR,110.43.32.0/19,no-resolve
+IP-CIDR,120.131.0.0/20,no-resolve
+IP-CIDR,120.92.0.0/21,no-resolve
+IP-CIDR,120.92.10.0/23,no-resolve
+IP-CIDR,120.92.12.0/22,no-resolve
+IP-CIDR,120.92.16.0/20,no-resolve
+IP-CIDR,120.92.216.0/22,no-resolve
+IP-CIDR,120.92.32.0/19,no-resolve
+IP-CIDR,120.92.64.0/18,no-resolve
+IP-CIDR6,2401:1d40::/32,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/NeteaseCloud/NeteaseCloud.list
+# NAME: NeteaseCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 29
+# TOTAL: 29
+IP-CIDR,103.196.64.0/22,no-resolve
+IP-CIDR,103.71.120.0/21,no-resolve
+IP-CIDR,103.71.128.0/22,no-resolve
+IP-CIDR,103.71.196.0/22,no-resolve
+IP-CIDR,103.71.200.0/22,no-resolve
+IP-CIDR,103.72.12.0/22,no-resolve
+IP-CIDR,103.72.128.0/21,no-resolve
+IP-CIDR,103.72.16.0/20,no-resolve
+IP-CIDR,103.72.32.0/20,no-resolve
+IP-CIDR,103.72.48.0/21,no-resolve
+IP-CIDR,103.74.32.0/20,no-resolve
+IP-CIDR,106.2.32.0/19,no-resolve
+IP-CIDR,106.2.64.0/18,no-resolve
+IP-CIDR,114.113.196.0/22,no-resolve
+IP-CIDR,114.113.200.0/22,no-resolve
+IP-CIDR,123.58.160.0/19,no-resolve
+IP-CIDR,223.252.192.0/19,no-resolve
+IP-CIDR,42.186.0.0/16,no-resolve
+IP-CIDR,45.127.128.0/22,no-resolve
+IP-CIDR,45.253.112.0/21,no-resolve
+IP-CIDR,45.253.132.0/22,no-resolve
+IP-CIDR,45.253.136.0/21,no-resolve
+IP-CIDR,45.253.144.0/20,no-resolve
+IP-CIDR,45.253.160.0/19,no-resolve
+IP-CIDR,45.253.192.0/19,no-resolve
+IP-CIDR,45.253.224.0/20,no-resolve
+IP-CIDR,45.253.240.0/22,no-resolve
+IP-CIDR,45.253.96.0/20,no-resolve
+IP-CIDR,59.111.0.0/16,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/TencentCloud/TencentCloud.list
+# NAME: TencentCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 102
+# IP-CIDR6: 2
+# TOTAL: 104
+IP-CIDR,1.116.116.0/22,no-resolve
+IP-CIDR,1.116.216.0/23,no-resolve
+IP-CIDR,1.117.118.0/23,no-resolve
+IP-CIDR,1.117.218.0/23,no-resolve
+IP-CIDR,1.12.102.0/23,no-resolve
+IP-CIDR,1.12.116.0/22,no-resolve
+IP-CIDR,1.12.212.0/23,no-resolve
+IP-CIDR,1.13.116.0/22,no-resolve
+IP-CIDR,1.14.104.0/23,no-resolve
+IP-CIDR,1.14.206.0/23,no-resolve
+IP-CIDR,1.15.102.0/23,no-resolve
+IP-CIDR,1.15.208.0/23,no-resolve
+IP-CIDR,103.238.16.0/22,no-resolve
+IP-CIDR,103.38.116.0/22,no-resolve
+IP-CIDR,103.7.28.0/22,no-resolve
+IP-CIDR,106.52.0.0/14,no-resolve
+IP-CIDR,109.244.0.0/16,no-resolve
+IP-CIDR,111.229.0.0/16,no-resolve
+IP-CIDR,111.230.0.0/15,no-resolve
+IP-CIDR,115.159.0.0/16,no-resolve
+IP-CIDR,118.126.64.0/18,no-resolve
+IP-CIDR,118.24.0.0/15,no-resolve
+IP-CIDR,118.89.0.0/16,no-resolve
+IP-CIDR,119.27.160.0/19,no-resolve
+IP-CIDR,119.28.0.0/15,no-resolve
+IP-CIDR,119.45.0.0/16,no-resolve
+IP-CIDR,120.88.56.0/23,no-resolve
+IP-CIDR,121.51.0.0/16,no-resolve
+IP-CIDR,122.152.192.0/18,no-resolve
+IP-CIDR,123.206.0.0/15,no-resolve
+IP-CIDR,128.108.0.0/16,no-resolve
+IP-CIDR,129.204.0.0/16,no-resolve
+IP-CIDR,129.211.0.0/16,no-resolve
+IP-CIDR,129.28.0.0/16,no-resolve
+IP-CIDR,132.232.0.0/16,no-resolve
+IP-CIDR,134.175.0.0/16,no-resolve
+IP-CIDR,139.155.0.0/16,no-resolve
+IP-CIDR,139.186.0.0/16,no-resolve
+IP-CIDR,139.199.0.0/16,no-resolve
+IP-CIDR,140.143.0.0/16,no-resolve
+IP-CIDR,146.56.192.0/18,no-resolve
+IP-CIDR,148.70.0.0/16,no-resolve
+IP-CIDR,150.158.0.0/16,no-resolve
+IP-CIDR,152.136.0.0/16,no-resolve
+IP-CIDR,154.8.128.0/17,no-resolve
+IP-CIDR,162.14.0.0/16,no-resolve
+IP-CIDR,172.81.192.0/18,no-resolve
+IP-CIDR,175.24.0.0/16,no-resolve
+IP-CIDR,182.254.0.0/16,no-resolve
+IP-CIDR,188.131.128.0/17,no-resolve
+IP-CIDR,192.144.128.0/17,no-resolve
+IP-CIDR,193.112.0.0/16,no-resolve
+IP-CIDR,203.195.128.0/17,no-resolve
+IP-CIDR,203.205.128.0/19,no-resolve
+IP-CIDR,203.205.176.0/22,no-resolve
+IP-CIDR,203.205.188.0/24,no-resolve
+IP-CIDR,203.205.191.0/24,no-resolve
+IP-CIDR,203.205.193.0/24,no-resolve
+IP-CIDR,203.205.194.0/23,no-resolve
+IP-CIDR,203.205.218.0/23,no-resolve
+IP-CIDR,203.205.220.0/22,no-resolve
+IP-CIDR,203.205.224.0/24,no-resolve
+IP-CIDR,203.205.232.0/21,no-resolve
+IP-CIDR,203.205.240.0/24,no-resolve
+IP-CIDR,203.205.242.0/24,no-resolve
+IP-CIDR,203.205.244.0/23,no-resolve
+IP-CIDR,203.205.248.0/21,no-resolve
+IP-CIDR,210.73.160.0/19,no-resolve
+IP-CIDR,211.152.128.0/22,no-resolve
+IP-CIDR,211.152.132.0/23,no-resolve
+IP-CIDR,211.152.136.0/23,no-resolve
+IP-CIDR,211.152.144.0/22,no-resolve
+IP-CIDR,211.152.148.0/23,no-resolve
+IP-CIDR,211.152.152.0/22,no-resolve
+IP-CIDR,211.152.156.0/24,no-resolve
+IP-CIDR,211.159.128.0/17,no-resolve
+IP-CIDR,212.129.128.0/17,no-resolve
+IP-CIDR,212.64.0.0/17,no-resolve
+IP-CIDR,42.187.128.0/17,no-resolve
+IP-CIDR,42.194.128.0/17,no-resolve
+IP-CIDR,43.242.252.0/22,no-resolve
+IP-CIDR,43.247.196.0/22,no-resolve
+IP-CIDR,45.40.192.0/18,no-resolve
+IP-CIDR,49.232.0.0/14,no-resolve
+IP-CIDR,49.51.0.0/19,no-resolve
+IP-CIDR,49.51.104.0/22,no-resolve
+IP-CIDR,49.51.108.0/23,no-resolve
+IP-CIDR,49.51.128.0/18,no-resolve
+IP-CIDR,49.51.192.0/20,no-resolve
+IP-CIDR,49.51.224.0/23,no-resolve
+IP-CIDR,49.51.228.0/22,no-resolve
+IP-CIDR,49.51.232.0/21,no-resolve
+IP-CIDR,49.51.240.0/20,no-resolve
+IP-CIDR,49.51.32.0/20,no-resolve
+IP-CIDR,49.51.48.0/21,no-resolve
+IP-CIDR,49.51.62.0/23,no-resolve
+IP-CIDR,49.51.64.0/19,no-resolve
+IP-CIDR,49.51.96.0/21,no-resolve
+IP-CIDR,58.87.64.0/18,no-resolve
+IP-CIDR,62.234.0.0/16,no-resolve
+IP-CIDR,81.68.0.0/14,no-resolve
+IP-CIDR,94.191.0.0/17,no-resolve
+IP-CIDR6,2001:df6:f400::/48,no-resolve
+IP-CIDR6,2402:4e00::/32,no-resolve
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/CloudCN/CloudCN.list
+# NAME: CloudCN
+# AUTHOR: LM-Firefly
+# REPO: https://github.com/LM-Firefly/Rules
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 216
+# IP-CIDR6: 15
+# TOTAL: 231
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/WeType/WeType.list
+# NAME: WeType
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:20:02
+# DOMAIN: 1
+# TOTAL: 1
+DOMAIN,wetype.weixin.qq.com
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Direct/Direct.list
+# NAME: Direct
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-08-12 02:08:14
+# DOMAIN: 56
+# DOMAIN-KEYWORD: 36
+# DOMAIN-SUFFIX: 139
+# PROCESS-NAME: 36
+# USER-AGENT: 1
+# TOTAL: 268
+DOMAIN,ad.12306.cn
+DOMAIN,ain.bgm.tv
+DOMAIN,alt1-mtalk.google.com
+DOMAIN,alt2-mtalk.google.com
+DOMAIN,alt3-mtalk.google.com
+DOMAIN,alt4-mtalk.google.com
+DOMAIN,alt5-mtalk.google.com
+DOMAIN,alt6-mtalk.google.com
+DOMAIN,alt7-mtalk.google.com
+DOMAIN,alt8-mtalk.google.com
+DOMAIN,analytics.95516.com
+DOMAIN,analytics.strava.com
+DOMAIN,bdtj.tagtic.cn
+DOMAIN,cdn.jsdelivr.net
+DOMAIN,clientservices.googleapis.com
+DOMAIN,deo.shopeemobile.com
+DOMAIN,dl.google.com
+DOMAIN,dl.l.google.com
+DOMAIN,eco-push-api-client.meiqia.com
+DOMAIN,errlog.umeng.com
+DOMAIN,fairplay.l.qq.com
+DOMAIN,image.maimn.com
+DOMAIN,img.bfzypic.com
+DOMAIN,img.ffzypic.com
+DOMAIN,img.kuaikanzy.net
+DOMAIN,img.liangzipic.com
+DOMAIN,init.ess.apple.com
+DOMAIN,itunes.apple.com
+DOMAIN,lain.bgm.tv
+DOMAIN,livew.l.qq.com
+DOMAIN,m3u8.255tv.tk
+DOMAIN,m3u8.mstopq.com
+DOMAIN,msg.umeng.com
+DOMAIN,msg.umengcloud.com
+DOMAIN,mtalk.google.com
+DOMAIN,new-api.meiqia.com
+DOMAIN,ok.zuidapic.com
+DOMAIN,origin-a.akamaihd.net
+DOMAIN,rewards.hypixel.net
+DOMAIN,sdk.alibaba.com.ailbaba.me
+DOMAIN,smp-device-content.apple.com
+DOMAIN,static.jssp.tv
+DOMAIN,sycm.mmstat.com
+DOMAIN,tiao.cjkypo.com
+DOMAIN,time.apple.com
+DOMAIN,tracking.miui.com
+DOMAIN,ts.thefilehosting.com
+DOMAIN,update.googleapis.com
+DOMAIN,vd.l.qq.com
+DOMAIN,vi.l.qq.com
+DOMAIN,vip.ffzyread.com
+DOMAIN,vip.imgffzy.com
+DOMAIN-SUFFIX,52pt.site
+DOMAIN-SUFFIX,acg.rip
+DOMAIN-SUFFIX,acm.org
+DOMAIN-SUFFIX,aidoru-online.me
+DOMAIN-SUFFIX,alpharatio.cc
+DOMAIN-SUFFIX,animebytes.tv
+DOMAIN-SUFFIX,anthelion.me
+DOMAIN-SUFFIX,asiancinema.me
+DOMAIN-SUFFIX,avgv.cc
+DOMAIN-SUFFIX,avistaz.to
+DOMAIN-SUFFIX,awesome-hd.me
+DOMAIN-SUFFIX,baomitu.com
+DOMAIN-SUFFIX,beitai.pt
+DOMAIN-SUFFIX,beyond-hd.me
+DOMAIN-SUFFIX,bibliotik.me
+DOMAIN-SUFFIX,blackwell-synergy.com
+DOMAIN-SUFFIX,blog.google
+DOMAIN-SUFFIX,blutopia.xyz
+DOMAIN-SUFFIX,bootcss.com
+DOMAIN-SUFFIX,broadcasthe.net
+DOMAIN-SUFFIX,bt.byr.cn
+DOMAIN-SUFFIX,bt.neu6.edu.cn
+DOMAIN-SUFFIX,btschool.club
+DOMAIN-SUFFIX,cabdirect.org
+DOMAIN-SUFFIX,ccfbits.org
+DOMAIN-SUFFIX,cgpeers.com
+DOMAIN-SUFFIX,cinemageddon.net
+DOMAIN-SUFFIX,cinematik.net
+DOMAIN-SUFFIX,cinemaz.to
+DOMAIN-SUFFIX,classix-unlimited.co.uk
+DOMAIN-SUFFIX,comicat.org
+DOMAIN-SUFFIX,concertos.live
+DOMAIN-SUFFIX,dicmusic.club
+DOMAIN-SUFFIX,discfan.net
+DOMAIN-SUFFIX,diskstation.me
+DOMAIN-SUFFIX,dizhensubao.getui.com
+DOMAIN-SUFFIX,doi.org
+DOMAIN-SUFFIX,dscloud.biz
+DOMAIN-SUFFIX,dscloud.me
+DOMAIN-SUFFIX,dscloud.mobi
+DOMAIN-SUFFIX,dsmynas.com
+DOMAIN-SUFFIX,dsmynas.net
+DOMAIN-SUFFIX,dsmynas.org
+DOMAIN-SUFFIX,dxdhd.com
+DOMAIN-SUFFIX,eastgame.org
+DOMAIN-SUFFIX,empornium.me
+DOMAIN-SUFFIX,et8.org
+DOMAIN-SUFFIX,exoticaz.to
+DOMAIN-SUFFIX,f.video.weibocdn.com
+DOMAIN-SUFFIX,familyds.com
+DOMAIN-SUFFIX,familyds.net
+DOMAIN-SUFFIX,familyds.org
+DOMAIN-SUFFIX,filelist.io
+DOMAIN-SUFFIX,fus.cdn.krcom.cn
+DOMAIN-SUFFIX,gazellegames.net
+DOMAIN-SUFFIX,gfxpeers.net
+DOMAIN-SUFFIX,googletraveladservices.com
+DOMAIN-SUFFIX,hd-space.org
+DOMAIN-SUFFIX,hd4.xyz
+DOMAIN-SUFFIX,hd4fans.org
+DOMAIN-SUFFIX,hdarea.co
+DOMAIN-SUFFIX,hdatmos.club
+DOMAIN-SUFFIX,hdbd.us
+DOMAIN-SUFFIX,hdbits.org
+DOMAIN-SUFFIX,hdchina.org
+DOMAIN-SUFFIX,hdcity.city
+DOMAIN-SUFFIX,hddolby.com
+DOMAIN-SUFFIX,hdfans.org
+DOMAIN-SUFFIX,hdhome.org
+DOMAIN-SUFFIX,hdpost.top
+DOMAIN-SUFFIX,hdroute.org
+DOMAIN-SUFFIX,hdsky.me
+DOMAIN-SUFFIX,hdtime.org
+DOMAIN-SUFFIX,hdupt.com
+DOMAIN-SUFFIX,hdzone.me
+DOMAIN-SUFFIX,hitpt.com
+DOMAIN-SUFFIX,hudbt.hust.edu.cn
+DOMAIN-SUFFIX,i234.me
+DOMAIN-SUFFIX,icetorrent.org
+DOMAIN-SUFFIX,ieee.org
+DOMAIN-SUFFIX,j99.info
+DOMAIN-SUFFIX,jiasule.com
+DOMAIN-SUFFIX,joyhd.net
+DOMAIN-SUFFIX,jpopsuki.eu
+DOMAIN-SUFFIX,jstor.org
+DOMAIN-SUFFIX,karagarga.in
+DOMAIN-SUFFIX,keepfrds.com
+DOMAIN-SUFFIX,koodomobile.ca
+DOMAIN-SUFFIX,koodomobile.com
+DOMAIN-SUFFIX,leaguehd.com
+DOMAIN-SUFFIX,lztr.me
+DOMAIN-SUFFIX,m-team.cc
+DOMAIN-SUFFIX,madsrevolution.net
+DOMAIN-SUFFIX,moecat.best
+DOMAIN-SUFFIX,msg.vg
+DOMAIN-SUFFIX,myanonamouse.net
+DOMAIN-SUFFIX,myds.me
+DOMAIN-SUFFIX,nanyangpt.com
+DOMAIN-SUFFIX,nature.com
+DOMAIN-SUFFIX,ncore.cc
+DOMAIN-SUFFIX,nebulance.io
+DOMAIN-SUFFIX,nicept.net
+DOMAIN-SUFFIX,npupt.com
+DOMAIN-SUFFIX,ol.epicgames.com
+DOMAIN-SUFFIX,open.cd
+DOMAIN-SUFFIX,oppaiti.me
+DOMAIN-SUFFIX,orpheus.network
+DOMAIN-SUFFIX,osapublishing.org
+DOMAIN-SUFFIX,oup.com
+DOMAIN-SUFFIX,ourbits.club
+DOMAIN-SUFFIX,passthepopcorn.me
+DOMAIN-SUFFIX,pornbits.net
+DOMAIN-SUFFIX,privatehd.to
+DOMAIN-SUFFIX,pterclub.com
+DOMAIN-SUFFIX,pthome.net
+DOMAIN-SUFFIX,ptsbao.club
+DOMAIN-SUFFIX,redacted.ch
+DOMAIN-SUFFIX,researchgate.net
+DOMAIN-SUFFIX,sciencemag.org
+DOMAIN-SUFFIX,scopus.com
+DOMAIN-SUFFIX,sdbits.org
+DOMAIN-SUFFIX,skyey2.com
+DOMAIN-SUFFIX,soulvoice.club
+DOMAIN-SUFFIX,springer.com
+DOMAIN-SUFFIX,springernature.com
+DOMAIN-SUFFIX,springsunday.net
+DOMAIN-SUFFIX,staticfile.org
+DOMAIN-SUFFIX,synology.me
+DOMAIN-SUFFIX,tjupt.org
+DOMAIN-SUFFIX,totheglory.im
+DOMAIN-SUFFIX,tracking-protection.cdn.mozilla.net
+DOMAIN-SUFFIX,trontv.com
+DOMAIN-SUFFIX,uhdbits.org
+DOMAIN-SUFFIX,upaiyun.com
+DOMAIN-SUFFIX,weather-analytics-events.apple.com
+DOMAIN-SUFFIX,weather-data.apple.com
+DOMAIN-SUFFIX,weather-map.apple.com
+DOMAIN-SUFFIX,wiley.com
+DOMAIN-SUFFIX,xunlei.com
+DOMAIN-KEYWORD,amp-api.podcasts.apple.com
+DOMAIN-KEYWORD,anti-ad.net
+DOMAIN-KEYWORD,api-adservices.apple.com
+DOMAIN-KEYWORD,api.smoot.apple.cn
+DOMAIN-KEYWORD,api.smoot.apple.com
+DOMAIN-KEYWORD,aw-s.tripcdn.com
+DOMAIN-KEYWORD,ax1x.com
+DOMAIN-KEYWORD,bfzycdn.com
+DOMAIN-KEYWORD,buy.itunes.apple.com
+DOMAIN-KEYWORD,cnki.net
+DOMAIN-KEYWORD,ctc.qzs.qzone.qq.com
+DOMAIN-KEYWORD,deepdyve
+DOMAIN-KEYWORD,els-cdn
+DOMAIN-KEYWORD,elsevier
+DOMAIN-KEYWORD,ess.apple.com
+DOMAIN-KEYWORD,gsa.apple.com
+DOMAIN-KEYWORD,humb.apple.com
+DOMAIN-KEYWORD,icloud.com
+DOMAIN-KEYWORD,ls.apple.com
+DOMAIN-KEYWORD,o.lencr.org
+DOMAIN-KEYWORD,pkulaw
+DOMAIN-KEYWORD,push.apple.com
+DOMAIN-KEYWORD,readcube
+DOMAIN-KEYWORD,sciencedirect
+DOMAIN-KEYWORD,ssl.apple.com
+DOMAIN-KEYWORD,trip.com
+DOMAIN-KEYWORD,ttcdn-tos.kkimg.cc
+DOMAIN-KEYWORD,vip.ffzy-online
+DOMAIN-KEYWORD,vip.ffzy-play
+DOMAIN-KEYWORD,vip.kuaikan-cdn
+DOMAIN-KEYWORD,vip.lz-cdn
+DOMAIN-KEYWORD,wanfangdata
+DOMAIN-KEYWORD,wb_ad
+DOMAIN-KEYWORD,weather-adge.apple.com
+DOMAIN-KEYWORD,weather-edge.apple.com
+DOMAIN-KEYWORD,westlawchina
+USER-AGENT,%E8%BF%85%E9%9B%B7
+PROCESS-NAME,BaiduNetdisk_mac
+PROCESS-NAME,BitComet
+PROCESS-NAME,ClashX
+PROCESS-NAME,DownloadService
+PROCESS-NAME,Folx
+PROCESS-NAME,LocalSend
+PROCESS-NAME,LogiOptions
+PROCESS-NAME,LogiOptionsDaemon
+PROCESS-NAME,NetTransport
+PROCESS-NAME,SunloginClient_Desktop
+PROCESS-NAME,SunloginClient_Helper
+PROCESS-NAME,Thunder
+PROCESS-NAME,ThunderVIP
+PROCESS-NAME,Transmission
+PROCESS-NAME,UUBooster
+PROCESS-NAME,WebTorrent
+PROCESS-NAME,WebTorrentHelper
+PROCESS-NAME,amuled
+PROCESS-NAME,aria2c
+PROCESS-NAME,clash
+PROCESS-NAME,cloudflared
+PROCESS-NAME,fdm
+PROCESS-NAME,parsecd
+PROCESS-NAME,privoxy
+PROCESS-NAME,qBittorrent
+PROCESS-NAME,qbittorrent*
+PROCESS-NAME,qbittorrent-nox
+PROCESS-NAME,ss-local
+PROCESS-NAME,tailscaled
+PROCESS-NAME,transmission-daemon
+PROCESS-NAME,transmission-qt
+PROCESS-NAME,trojan
+PROCESS-NAME,trojan-go
+PROCESS-NAME,uTorrent
+PROCESS-NAME,v2ray
+PROCESS-NAME,xray

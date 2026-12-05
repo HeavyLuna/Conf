@@ -4,14 +4,12 @@
 
 ## Surge
 
-采用 **Inline Rule Sets（内联规则集）** 与分离配置段组织规则，无需生成步骤。
+完整版使用具名内联规则集，每类引用一个预先合并的普通 `.list`。需 Surge Mac 6.9.0+ 或 iOS 5.22.0+。
 
 - [head.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/head.conf>)：`[General]` 通用设置，包括 DNS、兼容性、监听与连接测试。
 - [group.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/group.conf>)：策略组、代理入口、国家节点筛选与服务选择。
-- [rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>)：直接定义具名内联规则集，在 `[Rule]` 中统一管理策略和匹配顺序。
-- [rule](<https://github.com/HeavyLuna/Conf/tree/refs/heads/master/surge/rule/>)：17 个分类维护文件，供编辑整理，Surge 不直接引用。
-
-**版本要求：Surge iOS 5.22.0+ / Mac 6.9.0+**，使用内联规则集嵌套与具名配置段导入功能。
+- [rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>)：完整版的 `[Rule]` 入口，统一指定规则集、策略和匹配顺序。
+- [rule](<https://github.com/HeavyLuna/Conf/tree/refs/heads/master/surge/rule/>)：合并后的普通 `.list`，供 Surge 直接下载。
 
 ### 规则分类
 
@@ -26,7 +24,7 @@
 | [Game](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Game.list>) | 游戏与下载服务 |
 | [Apple](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Apple.list>) · [Microsoft](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Microsoft.list>) · [Google](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Google.list>) | 对应生态服务 |
 | [Telegram](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Telegram.list>) | Telegram 及地区规则集 |
-| [AI Suite](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/AISuite.list>) | AI 服务集合 |
+| AI Suite | AI 服务集合 |
 | [Reject](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Reject.list>) | 广告、隐私保护与反劫持 |
 | [Other](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/Other.list>) | 开发、学术、网络与云计算等服务 |
 | [US](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/US.list>) · [HK](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/HK.list>) · [SG](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule/SG.list>) | 地区自定义规则 |
@@ -54,7 +52,7 @@
 #!include https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule.conf
 ```
 
-两个导入各有用途：`[Ruleset *]` 导入具名规则集定义，`[Rule]` 导入带策略的匹配规则。**不能只导入 `[Rule]`**，也不要再重复声明已导入的同名规则集。
+完整版需要同时导入 `[Ruleset *]` 和 `[Rule]`，两段使用同一个固定 URL。使用 Lite 时不要导入 `[Ruleset *]`。
 
 [group.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/group.conf>) 与主规则的策略名已对应，仅 `🚀 Proxy`、`🌏 Global`、`🇨🇳 Mainland`、`🌐 All select` 和国家组保留 emoji。`🌐 All select` 汇集 `Plan A`、`Plan B` 的节点；`🇭🇰 HK`、`🇺🇸 US`、`🇸🇬 SG`、`🇯🇵 Jp` 保留原有国家筛选，其中 SG 匹配“新加坡”或“狮城”。订阅节点名称需要包含对应中文地区关键词；没有匹配节点时应先检查订阅和筛选条件。
 
@@ -66,23 +64,36 @@
 
 `DIRECT`、`REJECT` 是无需声明的内置策略。主配置中的 `Direct = direct`、`Reject = reject` 别名可删除，但原来引用这些别名的位置应改为大写内置名称；`direct`、`reject` 是别名声明右侧的类型关键字，不建议混作策略引用。`Reject` 现在是可切换的拦截策略组，`REJECT` 才是立即拒绝的内置策略，两者用途不同；请移除同名的旧 `Reject = reject` 别名，避免与策略组重名。参见官方[内置策略](https://manual.nssurge.com/policies/built-in.html)。
 
-US 与 SG 当前匹配目标相同。默认启用 US；改用 SG 时，在 [rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>) 中停用 US 行、启用 SG 行。`🇸🇬 SG` 策略组始终保留，不受此开关影响。
+US 与 SG 当前匹配目标相同。默认启用 US；改用 SG 时，在 [来源清单](<tools/surge/sources.conf>) 的 `[Rule]` 中停用 US 行、启用 SG 行，再重新生成。`🇸🇬 SG` 策略组始终保留，不受此开关影响。
 
-### 规则结构与维护
+### 精简版
 
-[rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>) 直接包含各个无策略的 `[Ruleset 名称]` 段，再在 `[Rule]` 中绑定策略。例如：
+[rule_lite.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule_lite.conf>) 同时提供策略组和规则，只引用 12 个上游规则集，不使用内联嵌套。保留本地的 `Plan A`、`Plan B`，把原来的分组及规则导入替换为：
 
 ```ini
-[Ruleset AI Suite]
-RULE-SET,https://raw.githubusercontent.com/dler-io/Rules/refs/heads/main/Surge/Surge%203/Provider/AI%20Suite.list
+[Proxy Group]
+# 此处保留本地 Plan A、Plan B 的定义
+#!include https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule_lite.conf
 
 [Rule]
-RULE-SET,AI Suite,"AI Suite",extended-matching
+#!include https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule_lite.conf
 ```
 
-内联规则集直接引用上游规则 URL，不下载或复制上游正文，也不再通过 `#!include` 引用分类文件。`extended-matching` 仍放在外层带策略的规则上。
+不要同时导入完整版的策略组或规则。精简版不单独按 US、HK、SG 分类匹配；国家组仍可手动选择。
 
-修改分类后，把对应的 `[Ruleset 名称]` 段同步到 [rule.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/rule.conf>)；调整策略或优先级只需改 `[Rule]`。离线检查会核对分类维护文件和发布配置的规则内容及顺序是否一致。参考官方[规则集](https://manual.nssurge.com/rules/ruleset.html)与[分离配置段](https://manual.nssurge.com/profile/format.html)文档。
+### 初始化与维护
+
+```sh
+./init.sh --init    # 缺少副本时完整克隆；已有副本时离线生成
+./init.sh --update --platform surge  # 只更新 Surge
+./init.sh --check --platform surge   # 只检查，不拉取、不生成
+```
+
+[初始化和更新脚本](<init.sh>) 需要 Git 和 Python 3.9+。上游副本分别存放在 `.ios_rule_script/` 和 `.dler_rules/`，不提交到 Conf。不带参数等同于 `--init`。脚本不修改个人配置，也不推送。`--platform` 默认 `all`，只执行已实现的平台；当前只有 Surge，Clash 与 Quantumult X 尚未接入。
+
+[来源清单](<tools/surge/sources.conf>) 是人工维护入口，记录分类来源、自定义规则和策略顺序；不是给客户端导入的配置。[Surge 生成器](<tools/surge/sync.py>) 从两个本地副本提取规则，将分类生成到 `surge/rule/`，并更新 [rule.conf](<surge/rule.conf>)。包括 [AISuite.list](<surge/rule/AISuite.list>) 在内，目录内都只保留普通规则正文，没有内联配置段或下一级引用。默认启用 19 个合并后的规则集。
+
+blackmatrix7 附有 [GPL-2.0 许可](<LICENSE.blackmatrix7>) 与[转载声明](https://github.com/blackmatrix7/ios_rule_script#特别声明)；dler-io/Rules 的本地副本未见许可证。确认两个来源的公开再分发条件后，再推送规则正文。
 
 ### 优先级与去重
 
@@ -99,7 +110,7 @@ LAN 在前，GEOIP 与 FINAL 在最后，各保留一条。LAN 不加 `no-resolv
 
 `dns-failed` 是 FINAL 的选项，不是与 DIRECT、Proxy 并列的出口。它允许在求值 IP 规则遇到 DNS 失败时使用 FINAL 策略，由代理尝试远端解析；不保证所有解析失败都能恢复。这里采用 **Other → Proxy + dns-failed**：比直连更适合海外兜底，比直接绑定 Proxy 多一层独立控制。若将 Other 切成 DIRECT，DNS 失败时直连通常仍不能工作。参见官方 [FINAL 文档](https://manual.nssurge.com/rules/final.html)。
 
-为保留不同策略和匹配位置，以下辅助集合与对应分类存放在同一个文件中，不新增分类文件：
+以下辅助集合分别生成独立规则集，以保留不同策略和匹配位置：
 
 - `Mainland Custom`：自定义直连规则，先于拦截与通用集合匹配。
 - `Global Custom`：自定义代理规则，先于通用服务集合匹配。
@@ -126,10 +137,10 @@ Clash 的 [custom.list](<https://github.com/HeavyLuna/Conf/blob/refs/heads/maste
 
 ## 检查工具
 
-[离线检查工具](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/tools/test_rules.py>) 只读检查本地配置段引用、规则集结构、重复地址、匹配顺序及 Header 基本语法，不生成配置、不下载规则，也不依赖代理节点：
+[离线检查工具](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/tools/surge/test_rules.py>) 只读检查本地配置段引用、规则集结构、重复地址、匹配顺序及 Header 基本语法，不生成配置、不下载规则，也不依赖代理节点：
 
 ```sh
-python3 -B tools/test_rules.py
+./init.sh --check --platform surge
 ```
 
 检查通过不等于 Surge 引擎验证通过；完整配置仍需在对应版本 Surge 中加载，确认节点、策略组与远程订阅可用。
@@ -139,4 +150,4 @@ python3 -B tools/test_rules.py
 - [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)：主要规则来源，使用 master 分支的 GitHub Raw 直连地址。
 - [dler-io/Rules](https://github.com/dler-io/Rules)：分类结构参考及 AI Suite 来源。
 
-本仓库不托管远程规则正文。远程内容随上游更新，代理与 CDN 的可用性取决于第三方服务。
+完整版发布按分类合并后的规则；精简版直接引用少量上游规则集。
