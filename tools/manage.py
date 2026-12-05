@@ -25,6 +25,8 @@ def main():
             flags = ['--refresh'] if args.update else []
             subprocess.run([sys.executable, '-B', '-m', generator, *flags], cwd=ROOT, check=True)
         subprocess.run([sys.executable, '-B', '-m', validator], cwd=ROOT, check=True)
+        if name == 'surge':
+            subprocess.run([sys.executable, '-B', '-m', 'tools.surge.modules'], cwd=ROOT, check=True)
 
 
 if __name__ == '__main__':

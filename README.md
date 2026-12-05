@@ -122,6 +122,20 @@ LAN 在前，GEOIP 与 FINAL 在最后，各保留一条。LAN 不加 `no-resolv
 
 同一远程 URL 只在一个集合中维护，归属沿用有效匹配优先级；不同远程规则集内部仍可能有域名或 IP 重叠。宽泛媒体集合位于专用服务之后，避免抢先匹配。
 
+### 去广告模块
+
+基础域名拦截仍由 Reject 负责；额外的 URL 去广告放在 [AdBlock.sgmodule](<surge/modules/AdBlock.sgmodule>)。它同步自本地 blackmatrix7 的 Advertising，保留作者声明、740 条 URL 拦截、MITM 主机范围及必要的 HTTP 引擎设置。没有合并 AllInOne、AdvertisingLite 或 dler 的重复域名拦截模块。
+
+初始化、更新与检查命令同时处理规则和模块，不会自动安装或启用模块。推送后，在 Surge **模块管理**中通过以下固定 URL 安装（不要使用 `#!include`）：
+
+```text
+https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/modules/AdBlock.sgmodule
+```
+
+HTTPS 路径拦截需要本地安装并信任 MITM 证书、开启相应功能；证书和私钥不可上传。模块的 `%APPEND%` 会追加解密域名，范围较广，不代表无风险或适配所有应用。先单独开启这一个模块，检查登录、支付、视频播放；异常时关闭模块即可回退，Reject 仍保留。浏览器可配合浏览器内容拦截器，不能保证 Surge 清除所有 YouTube 广告。
+
+[模块清单](<tools/surge/modules.json>) 的 `enabled` 只控制是否生成仓库文件，不控制 Surge 中的启停。[同步器](<tools/surge/modules.py>) 从两个本地上游读取模块，不下载任意脚本。当前只允许无脚本的拦截模块；应用专用的 Script/Map Local 模块必须先审查依赖、适用平台与误拦截，再扩展支持，不能直接加入就绕过检查。未指定应用前不预装 iOS 专用模块。禁用已有清单项后，需要明确移除对应旧产物，否则检查会报告残留。
+
 ### 通用设置
 
 [head.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/head.conf>) 采用兼容性与安全性兼顾的默认值：

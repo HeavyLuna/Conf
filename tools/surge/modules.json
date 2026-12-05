@@ -1,0 +1,10 @@
+{
+  "modules": [
+    {
+      "name": "AdBlock",
+      "upstream": "blackmatrix7",
+      "source": "rewrite/Surge/Advertising/Advertising.sgmodule",
+      "enabled": true
+    }
+  ]
+}

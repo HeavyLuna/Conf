@@ -126,15 +126,24 @@ def main():
     args = parser.parse_args()
     outputs, config = build(checkout(CACHE, UPSTREAM, 'master', args.refresh),
                             checkout(DLER_CACHE, DLER_REMOTE, 'main', args.refresh))
+    from .modules import build as build_modules, OUTPUT as MODULE_OUTPUT
+    module_outputs = build_modules()
     if args.check:
         return
     DEST.mkdir(exist_ok=True)
+    MODULE_OUTPUT.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=SURGE) as temp:
         stage = Path(temp)
         for name, text in {**outputs, 'rule.conf': config, LICENSE.name: (CACHE / 'LICENSE').read_text(encoding='utf-8')}.items():
             (stage / name).write_text(text, encoding='utf-8')
+        module_stage = stage / 'modules'
+        module_stage.mkdir()
+        for name, text in module_outputs.items():
+            (module_stage / name).write_text(text, encoding='utf-8')
         for name in outputs:
             (stage / name).replace(DEST / name)
+        for name in module_outputs:
+            (module_stage / name).replace(MODULE_OUTPUT / name)
         (stage / LICENSE.name).replace(LICENSE)
         (stage / 'rule.conf').replace(SURGE / 'rule.conf')
 
