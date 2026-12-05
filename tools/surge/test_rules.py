@@ -193,24 +193,29 @@ class RuleTests(unittest.TestCase):
         self.assertEqual(dependencies['🚀 Proxy'], ['🛰️ Plan A', '🛰️ Plan B', '🌐 Nodes'])
         self.assertEqual(list(groups)[:2], ['🚀 Proxy', '🌐 Nodes'])
         for name, members in dependencies.items():
-            self.assertEqual('🌐 Nodes' in members, name != '🌐 Nodes', name)
+            country_groups = {'🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 JP'}
+            self.assertEqual('🌐 Nodes' in members, name not in country_groups | {'🌐 Nodes'}, name)
+            if name in country_groups:
+                self.assertEqual(members, ['🛰️ Plan A', '🛰️ Plan B'], name)
         lite = sections(SURGE / 'rule_lite.conf')
         lite_groups = dict([v.strip() for v in line.split('=', 1)] for line in lite['Proxy Group'])
-        # The full and lite builds expose the same group set.
-        self.assertEqual(lite_groups, groups)
+        # Both expose the same groups; business options may differ by edition.
+        self.assertEqual(set(lite_groups), set(groups))
+        for country in ('🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 JP'):
+            self.assertEqual(lite_groups[country], groups[country])
         upstream = [fields(line)[1] for line in lite['Rule']
                     if line.startswith('RULE-SET,') and fields(line)[1].startswith('https://')]
         self.assertEqual(len(upstream), 11)
         for line in lite['Rule']:
             p = fields(line)
             self.assertIn(p[1] if p[0] == 'FINAL' else p[2], set(lite_groups) | builtins)
-        direct_defaults = {'🇨🇳 Mainland', 'Mainland Media', 'Apple'}
+        choice_order = ['DIRECT', '🚀 Proxy', '🌐 Nodes', '🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 JP', 'REJECT']
         node_groups = {'🌐 Nodes', '🇭🇰 HK', '🇺🇸 US', '🇸🇬 SG', '🇯🇵 JP'}
         for name, members in dependencies.items():
             if name in node_groups or name == '🚀 Proxy':
                 continue
-            expected = 'DIRECT' if name in direct_defaults else 'REJECT' if name == 'Reject' else '🚀 Proxy'
-            self.assertEqual(members[0], expected, name)
+            self.assertEqual(members, sorted(members, key=choice_order.index), name)
+            self.assertEqual(members[0], 'DIRECT', name)
         self.assertEqual(fields(self.rules[-1]), ['FINAL', 'Other', 'dns-failed'])
 
     def test_media_sources_exact_and_no_legacy(self):

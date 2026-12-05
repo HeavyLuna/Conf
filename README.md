@@ -58,13 +58,13 @@
 
 [group.conf](<https://github.com/HeavyLuna/Conf/blob/refs/heads/master/surge/group.conf>) 与主规则的策略名已对应，仅 `🚀 Proxy`、`🌏 Global`、`🇨🇳 Mainland`、`🌐 Nodes`、订阅源组和国家组保留 emoji。`🌐 Nodes` 汇集 `🛰️ Plan A`、`🛰️ Plan B` 的节点；`🇭🇰 HK`、`🇺🇸 US`、`🇸🇬 SG`、`🇯🇵 JP` 保留原有国家筛选，其中 SG 匹配“新加坡”或“狮城”。订阅节点名称需要包含对应中文地区关键词；没有匹配节点时应先检查订阅和筛选条件。
 
-策略组与 15 个分类对应，加上总选择器、日本地区组和代理总入口，共 18 组。`🚀 Proxy` 的成员依次为 `🛰️ Plan A`、`🛰️ Plan B`、`🌐 Nodes`，初始默认选择 🛰️ Plan A；它是手动选择组，不是自动故障切换组。代理类分组（包括 `Other`、`🌏 Global`、`AI Suite`）默认选择 `🚀 Proxy`，统一切换代理源。
+策略组与 15 个分类对应，加上总选择器、日本地区组和代理总入口，共 18 组。`🚀 Proxy` 的成员依次为 `🛰️ Plan A`、`🛰️ Plan B`、`🌐 Nodes`，初始默认选择 🛰️ Plan A；它是手动选择组，不是自动故障切换组。业务组已有选项统一按 `DIRECT`、`🚀 Proxy`、`🌐 Nodes`、国家组、`REJECT` 排序，不额外添加选项。
 
-`🇨🇳 Mainland`、`Mainland Media` 和 `Apple` 保持默认直连，`Reject` 保持默认拒绝。地区组不经 Proxy 总入口。内置策略使用规范的 `DIRECT`、`REJECT`。已有配置可能保留界面中的历史选择，更新后需确认当前选项。
+业务组首项现为 `DIRECT`，包括 `Reject`；新建配置时请手动将 `Reject` 选为 `REJECT`，将需要代理的业务组切到代理选项。地区组不经 Proxy 总入口。内置策略使用规范的 `DIRECT`、`REJECT`。已有配置可能保留界面中的历史选择，更新后需确认当前选项。
 
 媒体只分两组，分别直接引用 blackmatrix7 的聚合规则集，不再手工汇总各服务：`Mainland Media` 只引用 `ChinaMedia/ChinaMedia.list`，收录大陆影音（如哔哩哔哩、央视、网易云音乐、IPTV），保持直连并在 `Global Media` 之前匹配；`Global Media` 只引用 `GlobalMedia/GlobalMedia.list`，收录国际与亚洲媒体集合（如 Netflix、BBC、Disney+、Abema、巴哈姆特、YouTube、Spotify），在大陆通用集合之前匹配。
 
-`Global Media` 和 `AI Suite` 提供 HK、US、SG、JP 地区组选项；`Mainland Media` 与其他业务组不堆叠国家组选项。除 `🌐 Nodes` 自身之外，各组都可手动切到 `🌐 Nodes`；它汇集两路订阅，不代表自动选最快节点。地区组同时保留地区筛选节点；Surge 会把显式选项排在筛选节点前，因此新建地区组的首选项是 `🌐 Nodes`，需要锁定地区时请选择该组里的具体节点。
+`Global Media` 和 `AI Suite` 提供 HK、US、SG、JP 地区组选项；`Mainland Media` 与其他业务组不堆叠国家组选项。业务组和 Proxy 可切到 `🌐 Nodes`，它汇集两路订阅，不代表自动选最快节点。HK、US、SG、JP 地区组只提供按地区筛选的订阅节点，不加入 `🌐 Nodes` 或其他跨地区选项。
 
 `DIRECT`、`REJECT` 是无需声明的内置策略。主配置中的 `Direct = direct`、`Reject = reject` 别名可删除，但原来引用这些别名的位置应改为大写内置名称；`direct`、`reject` 是别名声明右侧的类型关键字，不建议混作策略引用。`Reject` 现在是可切换的拦截策略组，`REJECT` 才是立即拒绝的内置策略，两者用途不同；请移除同名的旧 `Reject = reject` 别名，避免与策略组重名。参见官方[内置策略](https://manual.nssurge.com/policies/built-in.html)。
 
@@ -110,7 +110,7 @@ GEOIP,CN,"🇨🇳 Mainland"
 FINAL,"Other",dns-failed
 ```
 
-LAN 在前，GEOIP 与 FINAL 在最后，各保留一条。LAN 不加 `no-resolve`，匹配时可能触发 DNS 查询。`Other` 默认选择 `🚀 Proxy`，因此未匹配流量默认代理，并可独立调整兜底策略。
+LAN 在前，GEOIP 与 FINAL 在最后，各保留一条。LAN 不加 `no-resolve`，匹配时可能触发 DNS 查询。`Other` 首项为 `DIRECT`；如果希望未匹配流量走代理，需要在界面将它选为 `🚀 Proxy`。
 
 `dns-failed` 是 FINAL 的选项，不是与 DIRECT、Proxy 并列的出口。它允许在求值 IP 规则遇到 DNS 失败时使用 FINAL 策略，由代理尝试远端解析；不保证所有解析失败都能恢复。这里采用 **Other → Proxy + dns-failed**：比直连更适合海外兜底，比直接绑定 Proxy 多一层独立控制。若将 Other 切成 DIRECT，DNS 失败时直连通常仍不能工作。参见官方 [FINAL 文档](https://manual.nssurge.com/rules/final.html)。
 
