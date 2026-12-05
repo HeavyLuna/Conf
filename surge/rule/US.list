@@ -8,3 +8,26 @@ DOMAIN-SUFFIX,dcuniverseinfinite.com
 DOMAIN-SUFFIX,cloudfunctions.com
 DOMAIN-SUFFIX,panels.app
 DOMAIN-SUFFIX,mzstatic.com
+
+# DIA 相关规则
+DOMAIN-KEYWORD,diabrowser
+DOMAIN-SUFFIX,diabrowser.engineering
+DOMAIN-SUFFIX,diabrowserusercontent.com
+# Dia 复用 Chromium sync 引擎，端点不在 diabrowser 域下
+# 缺这组：同步开关能开，但数据只进本地队列推不出去，卡在 Starting up
+DOMAIN,clients4.google.com
+DOMAIN-KEYWORD,chromesync
+# launchdarkly：缺了会导致登录异常、启动页卡住（社区实证，最隐蔽）
+# hcaptcha：登录时的人机验证，直连加载不出验证框，按钮点了没反应
+DOMAIN-KEYWORD,launchdarkly
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+# ---------- Arc 遗留资源 ----------
+DOMAIN-SUFFIX,arc.net
+# ---------- 可选：Notion 托管页 ----------
+# 与 Dia 无关，browserinc.notion.site 按出口 IP 地区判定，需美国节点
+# 已有 Notion 规则可整段删除
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion-static.com
