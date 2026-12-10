@@ -1,7 +1,7 @@
 # Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
 # Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
 # Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
-# Rules: 4339
+# Rules: 4142
 
 # Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Developer/Developer.list
 # NAME: Developer
@@ -10,46 +10,6 @@
 # UPDATED: 2025-06-06 09:16:56
 # DOMAIN-SUFFIX: 70
 # TOTAL: 70
-DOMAIN-SUFFIX,apple-cloudkit.com
-DOMAIN-SUFFIX,apple-mapkit.com
-DOMAIN-SUFFIX,apple.com.akadns.net
-DOMAIN-SUFFIX,appleswift.com
-DOMAIN-SUFFIX,appleworldwidedeveloper.hb-api.omtrdc.net
-DOMAIN-SUFFIX,appleworldwidedeveloper.sc.omtrdc.net
-DOMAIN-SUFFIX,calendarserver.org
-DOMAIN-SUFFIX,carekit.org
-DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
-DOMAIN-SUFFIX,cups.org
-DOMAIN-SUFFIX,developer.apple.com
-DOMAIN-SUFFIX,developerservices2.apple.com
-DOMAIN-SUFFIX,devimages-cdn.apple.com
-DOMAIN-SUFFIX,devstreaming-cdn.apple.com
-DOMAIN-SUFFIX,foundationdb.org
-DOMAIN-SUFFIX,macosforge.org
-DOMAIN-SUFFIX,macruby.com
-DOMAIN-SUFFIX,macruby.net
-DOMAIN-SUFFIX,macruby.org
-DOMAIN-SUFFIX,notary-submissions-prod.s3-accelerate.amazonaws.com
-DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com
-DOMAIN-SUFFIX,p-events-delivery.akamaized.net
-DOMAIN-SUFFIX,playgrounds-cdn.apple.com
-DOMAIN-SUFFIX,push-apple.com.akadns.net
-DOMAIN-SUFFIX,researchandcare.org
-DOMAIN-SUFFIX,researchkit.cn
-DOMAIN-SUFFIX,researchkit.com.cn
-DOMAIN-SUFFIX,researchkit.hk
-DOMAIN-SUFFIX,researchkit.net
-DOMAIN-SUFFIX,researchkit.org
-DOMAIN-SUFFIX,researchkit.tv
-DOMAIN-SUFFIX,servicetalk.io
-DOMAIN-SUFFIX,swift.org
-DOMAIN-SUFFIX,swiftui.cn
-DOMAIN-SUFFIX,swiftui.com.cn
-DOMAIN-SUFFIX,timestamp.apple.com
-DOMAIN-SUFFIX,webkit.org
-DOMAIN-SUFFIX,webkitgtk.org
-DOMAIN-SUFFIX,webobjects.com
-DOMAIN-SUFFIX,wpewebkit.org
 DOMAIN-SUFFIX,apache.org
 DOMAIN-SUFFIX,atlassian.com
 DOMAIN-SUFFIX,debian.com
@@ -58,7 +18,6 @@ DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,elastic.co
 DOMAIN-SUFFIX,elastic.com
 DOMAIN-SUFFIX,fontawesome.com
-DOMAIN-SUFFIX,gcr.io
 DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,gitlab.io
 DOMAIN-SUFFIX,jetbra.in
@@ -67,12 +26,10 @@ DOMAIN-SUFFIX,macosicons.com
 DOMAIN-SUFFIX,maven.org
 DOMAIN-SUFFIX,medium.com
 DOMAIN-SUFFIX,mvnrepository.com
-DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,postman-echo.com
 DOMAIN-SUFFIX,python.org
 DOMAIN-SUFFIX,pythonhosted.org
 DOMAIN-SUFFIX,quay.io
-DOMAIN-SUFFIX,reddit.com
 DOMAIN-SUFFIX,redhat.com
 DOMAIN-SUFFIX,sonatype.org
 DOMAIN-SUFFIX,sourcegraph.com
@@ -101,7 +58,6 @@ DOMAIN-SUFFIX,1lib.tw
 DOMAIN-SUFFIX,2lib.org
 DOMAIN-SUFFIX,3lib.net
 DOMAIN-SUFFIX,aclweb.org
-DOMAIN-SUFFIX,acm.org
 DOMAIN-SUFFIX,acs.org
 DOMAIN-SUFFIX,aiaa.org
 DOMAIN-SUFFIX,aip.org
@@ -130,7 +86,6 @@ DOMAIN-SUFFIX,berkeley.edu
 DOMAIN-SUFFIX,biomedcentral.com
 DOMAIN-SUFFIX,biorxiv.org
 DOMAIN-SUFFIX,blackstonespoliceservice.com
-DOMAIN-SUFFIX,blackwell-synergy.com
 DOMAIN-SUFFIX,bmj.com
 DOMAIN-SUFFIX,book4you.org
 DOMAIN-SUFFIX,bookfi.net
@@ -142,7 +97,6 @@ DOMAIN-SUFFIX,bookshome.info
 DOMAIN-SUFFIX,bookshome.net
 DOMAIN-SUFFIX,bookshome.world
 DOMAIN-SUFFIX,brill.com
-DOMAIN-SUFFIX,cabdirect.org
 DOMAIN-SUFFIX,cambridge.org
 DOMAIN-SUFFIX,cambridgedigital.net
 DOMAIN-SUFFIX,cambridgemaths.org
@@ -161,7 +115,6 @@ DOMAIN-SUFFIX,deepdyve.com
 DOMAIN-SUFFIX,degruyter.com
 DOMAIN-SUFFIX,dentalhypotheses.com
 DOMAIN-SUFFIX,doi.info
-DOMAIN-SUFFIX,doi.org
 DOMAIN-SUFFIX,ebscohost.com
 DOMAIN-SUFFIX,elifesciences.org
 DOMAIN-SUFFIX,els-cdn.com
@@ -183,7 +136,6 @@ DOMAIN-SUFFIX,hindawi.com
 DOMAIN-SUFFIX,hk1lib.org
 DOMAIN-SUFFIX,ic.ac.uk
 DOMAIN-SUFFIX,icevirtuallibrary.com
-DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,ieeecomputer.org
 DOMAIN-SUFFIX,ieeecomputersociety.org
 DOMAIN-SUFFIX,imf.org
@@ -201,7 +153,6 @@ DOMAIN-SUFFIX,jbe-platform.com
 DOMAIN-SUFFIX,jhu.edu
 DOMAIN-SUFFIX,jmlr.org
 DOMAIN-SUFFIX,jneurosci.org
-DOMAIN-SUFFIX,jstor.org
 DOMAIN-SUFFIX,karger.com
 DOMAIN-SUFFIX,knovel.com
 DOMAIN-SUFFIX,kuke.com
@@ -213,7 +164,6 @@ DOMAIN-SUFFIX,libsolutions.net
 DOMAIN-SUFFIX,liebertpub.com
 DOMAIN-SUFFIX,literatumonline.com
 DOMAIN-SUFFIX,ma1lib.org
-DOMAIN-SUFFIX,madsrevolution.net
 DOMAIN-SUFFIX,mdpi.com
 DOMAIN-SUFFIX,mit
 DOMAIN-SUFFIX,mit.edu
@@ -221,7 +171,6 @@ DOMAIN-SUFFIX,mit.net
 DOMAIN-SUFFIX,mitpressjournals.org
 DOMAIN-SUFFIX,mpg.de
 DOMAIN-SUFFIX,myilibrary.com
-DOMAIN-SUFFIX,nature.com
 DOMAIN-SUFFIX,ncbi.nlm.nih.gov
 DOMAIN-SUFFIX,nejm.org
 DOMAIN-SUFFIX,neurology.org
@@ -230,8 +179,6 @@ DOMAIN-SUFFIX,oecd-ilibrary.org
 DOMAIN-SUFFIX,oed.com
 DOMAIN-SUFFIX,omscr.com
 DOMAIN-SUFFIX,optica.org
-DOMAIN-SUFFIX,osapublishing.org
-DOMAIN-SUFFIX,oup.com
 DOMAIN-SUFFIX,ouplaw.com
 DOMAIN-SUFFIX,ovid.com
 DOMAIN-SUFFIX,ox.ac.uk
@@ -260,7 +207,6 @@ DOMAIN-SUFFIX,princeton.edu
 DOMAIN-SUFFIX,proquest.com
 DOMAIN-SUFFIX,psyccareers.com
 DOMAIN-SUFFIX,readcube.com
-DOMAIN-SUFFIX,researchgate.net
 DOMAIN-SUFFIX,routledgehandbooks.com
 DOMAIN-SUFFIX,royalsocietypublishing.org
 DOMAIN-SUFFIX,rsc.org
@@ -270,11 +216,9 @@ DOMAIN-SUFFIX,sci-hub.tw
 DOMAIN-SUFFIX,science.org
 DOMAIN-SUFFIX,sciencedirect.com
 DOMAIN-SUFFIX,sciencedirectassets.com
-DOMAIN-SUFFIX,sciencemag.org
 DOMAIN-SUFFIX,sciencenets.com
 DOMAIN-SUFFIX,scientificamerican.com
 DOMAIN-SUFFIX,scitation.org
-DOMAIN-SUFFIX,scopus.com
 DOMAIN-SUFFIX,semanticscholar.org
 DOMAIN-SUFFIX,serialssolutions.com
 DOMAIN-SUFFIX,sg1lib.org
@@ -284,9 +228,7 @@ DOMAIN-SUFFIX,singlelogin.app
 DOMAIN-SUFFIX,singlelogin.me
 DOMAIN-SUFFIX,sipriyearbook.org
 DOMAIN-SUFFIX,spiedigitallibrary.org
-DOMAIN-SUFFIX,springer.com
 DOMAIN-SUFFIX,springerlink.com
-DOMAIN-SUFFIX,springernature.com
 DOMAIN-SUFFIX,statsmakemecry.com
 DOMAIN-SUFFIX,tandf.co.uk
 DOMAIN-SUFFIX,tandfonline.com
@@ -310,7 +252,6 @@ DOMAIN-SUFFIX,webofknowledge.com
 DOMAIN-SUFFIX,webofscience.com
 DOMAIN-SUFFIX,westlaw.com
 DOMAIN-SUFFIX,westlawchina.com
-DOMAIN-SUFFIX,wiley.com
 DOMAIN-SUFFIX,wkap.nl
 DOMAIN-SUFFIX,worldbank.org
 DOMAIN-SUFFIX,worldscientific.com
@@ -339,19 +280,8 @@ DOMAIN-KEYWORD,xlliveud
 DOMAIN-KEYWORD,xunlei
 DOMAIN-KEYWORD,yunpan
 URL-REGEX,assets\d+\.xboxlive\.(com|cn)
-PROCESS-NAME,BitComet
-PROCESS-NAME,DownloadService
-PROCESS-NAME,Folx
-PROCESS-NAME,NetTransport
-PROCESS-NAME,Thunder
-PROCESS-NAME,Transmission
-PROCESS-NAME,WebTorrent
-PROCESS-NAME,WebTorrentHelper
 PROCESS-NAME,Weiyun
-PROCESS-NAME,aria2c
-PROCESS-NAME,fdm
 PROCESS-NAME,qbittorrent
-PROCESS-NAME,uTorrent
 
 # Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/PrivateTracker/PrivateTracker.list
 # NAME: PrivateTracker
@@ -483,125 +413,36 @@ DOMAIN,yuptracker-eu.gaijinent.com
 DOMAIN,zer0day.ch
 DOMAIN-SUFFIX,1ptba.com
 DOMAIN-SUFFIX,2xfree.org
-DOMAIN-SUFFIX,52pt.site
-DOMAIN-SUFFIX,aidoru-online.me
-DOMAIN-SUFFIX,alpharatio.cc
-DOMAIN-SUFFIX,animebytes.tv
 DOMAIN-SUFFIX,animetorrents.me
-DOMAIN-SUFFIX,anthelion.me
-DOMAIN-SUFFIX,asiancinema.me
 DOMAIN-SUFFIX,audiences.me
-DOMAIN-SUFFIX,avgv.cc
-DOMAIN-SUFFIX,avistaz.to
-DOMAIN-SUFFIX,awesome-hd.me
-DOMAIN-SUFFIX,beitai.pt
-DOMAIN-SUFFIX,beyond-hd.me
-DOMAIN-SUFFIX,bibliotik.me
 DOMAIN-SUFFIX,bittorrent.com
 DOMAIN-SUFFIX,blutopia.cc
-DOMAIN-SUFFIX,broadcasthe.net
-DOMAIN-SUFFIX,bt.byr.cn
-DOMAIN-SUFFIX,bt.neu6.edu.cn
-DOMAIN-SUFFIX,btschool.club
 DOMAIN-SUFFIX,bwtorrents.tv
 DOMAIN-SUFFIX,byr.pt
-DOMAIN-SUFFIX,ccfbits.org
-DOMAIN-SUFFIX,cgpeers.com
 DOMAIN-SUFFIX,chdbits.co
-DOMAIN-SUFFIX,cinemageddon.net
-DOMAIN-SUFFIX,cinematik.net
-DOMAIN-SUFFIX,cinemaz.to
-DOMAIN-SUFFIX,classix-unlimited.co.uk
-DOMAIN-SUFFIX,concertos.live
 DOMAIN-SUFFIX,creditracker.net
-DOMAIN-SUFFIX,dicmusic.club
-DOMAIN-SUFFIX,discfan.net
-DOMAIN-SUFFIX,dxdhd.com
-DOMAIN-SUFFIX,eastgame.org
-DOMAIN-SUFFIX,empornium.me
-DOMAIN-SUFFIX,et8.org
-DOMAIN-SUFFIX,exoticaz.to
 DOMAIN-SUFFIX,extremlymtorrents.ws
-DOMAIN-SUFFIX,filelist.io
 DOMAIN-SUFFIX,gainbound.net
-DOMAIN-SUFFIX,gazellegames.net
-DOMAIN-SUFFIX,gfxpeers.net
-DOMAIN-SUFFIX,hd-space.org
 DOMAIN-SUFFIX,hd-torrents.org
-DOMAIN-SUFFIX,hd4.xyz
-DOMAIN-SUFFIX,hd4fans.org
-DOMAIN-SUFFIX,hdarea.co
-DOMAIN-SUFFIX,hdatmos.club
-DOMAIN-SUFFIX,hdbd.us
-DOMAIN-SUFFIX,hdbits.org
-DOMAIN-SUFFIX,hdchina.org
-DOMAIN-SUFFIX,hdcity.city
-DOMAIN-SUFFIX,hddolby.com
-DOMAIN-SUFFIX,hdfans.org
-DOMAIN-SUFFIX,hdhome.org
-DOMAIN-SUFFIX,hdpost.top
-DOMAIN-SUFFIX,hdroute.org
-DOMAIN-SUFFIX,hdsky.me
 DOMAIN-SUFFIX,hdstreet.club
-DOMAIN-SUFFIX,hdtime.org
-DOMAIN-SUFFIX,hdupt.com
-DOMAIN-SUFFIX,hdzone.me
 DOMAIN-SUFFIX,hhanclub.top
-DOMAIN-SUFFIX,hitpt.com
 DOMAIN-SUFFIX,hitpt.org
-DOMAIN-SUFFIX,hudbt.hust.edu.cn
-DOMAIN-SUFFIX,icetorrent.org
 DOMAIN-SUFFIX,iptorrents.com
-DOMAIN-SUFFIX,j99.info
-DOMAIN-SUFFIX,joyhd.net
-DOMAIN-SUFFIX,jpopsuki.eu
 DOMAIN-SUFFIX,kamept.com
-DOMAIN-SUFFIX,karagarga.in
-DOMAIN-SUFFIX,keepfrds.com
 DOMAIN-SUFFIX,landof.tv
-DOMAIN-SUFFIX,leaguehd.com
 DOMAIN-SUFFIX,lemonhd.org
-DOMAIN-SUFFIX,lztr.me
-DOMAIN-SUFFIX,m-team.cc
-DOMAIN-SUFFIX,moecat.best
 DOMAIN-SUFFIX,morethan.tv
-DOMAIN-SUFFIX,msg.vg
-DOMAIN-SUFFIX,myanonamouse.net
-DOMAIN-SUFFIX,nanyangpt.com
-DOMAIN-SUFFIX,ncore.cc
-DOMAIN-SUFFIX,nebulance.io
-DOMAIN-SUFFIX,nicept.net
-DOMAIN-SUFFIX,npupt.com
 DOMAIN-SUFFIX,nwsuaf6.edu.cn
-DOMAIN-SUFFIX,open.cd
-DOMAIN-SUFFIX,oppaiti.me
-DOMAIN-SUFFIX,orpheus.network
-DOMAIN-SUFFIX,ourbits.club
-DOMAIN-SUFFIX,passthepopcorn.me
-DOMAIN-SUFFIX,pornbits.net
-DOMAIN-SUFFIX,privatehd.to
-DOMAIN-SUFFIX,pterclub.com
-DOMAIN-SUFFIX,pthome.net
-DOMAIN-SUFFIX,ptsbao.club
 DOMAIN-SUFFIX,pttime.org
 DOMAIN-SUFFIX,pussytorrents.org
 DOMAIN-SUFFIX,qingwa.pro
-DOMAIN-SUFFIX,redacted.ch
-DOMAIN-SUFFIX,sdbits.org
 DOMAIN-SUFFIX,sharkpt.net
 DOMAIN-SUFFIX,sjtu.edu.cn
-DOMAIN-SUFFIX,skyey2.com
-DOMAIN-SUFFIX,soulvoice.club
-DOMAIN-SUFFIX,springsunday.net
 DOMAIN-SUFFIX,tju.pt
-DOMAIN-SUFFIX,tjupt.org
 DOMAIN-SUFFIX,torrentday.com
 DOMAIN-SUFFIX,torrentleech.org
 DOMAIN-SUFFIX,torrentseeds.org
-DOMAIN-SUFFIX,totheglory.im
-DOMAIN-SUFFIX,trontv.com
 DOMAIN-SUFFIX,u2.dmhy.org
-DOMAIN-SUFFIX,uhdbits.org
 DOMAIN-SUFFIX,xauat6.edu.cn
 DOMAIN-KEYWORD,announce
 DOMAIN-KEYWORD,chdbits
@@ -704,14 +545,11 @@ DOMAIN-SUFFIX,gounlimited.to
 DOMAIN-SUFFIX,megapornfreehd.com
 DOMAIN-SUFFIX,openload.co
 DOMAIN-SUFFIX,playercdn.net
-DOMAIN-SUFFIX,propvideo.net
 DOMAIN-SUFFIX,rapidvideo.com
 DOMAIN-SUFFIX,signal.netu.tv
-DOMAIN-SUFFIX,speedcurve.com
 DOMAIN-SUFFIX,streamango.com
 DOMAIN-SUFFIX,streamcherry.com
 DOMAIN-SUFFIX,thumb.oloadcdn.net
-DOMAIN-SUFFIX,vidcpm.com
 DOMAIN-SUFFIX,vkcache.com
 IP-CIDR,100.20.0.0/14,no-resolve
 IP-CIDR,100.24.0.0/13,no-resolve
@@ -4187,7 +4025,6 @@ DOMAIN-SUFFIX,pypl.tv
 DOMAIN-SUFFIX,s-xoom.com
 DOMAIN-SUFFIX,secure-paypal.info
 DOMAIN-SUFFIX,securepaypal.info
-DOMAIN-SUFFIX,simility.com
 DOMAIN-SUFFIX,sslpaypal.org
 DOMAIN-SUFFIX,swiftbank.info
 DOMAIN-SUFFIX,swiftbank.us
@@ -4478,40 +4315,8 @@ DOMAIN-SUFFIX,saasexch.com
 # IP-ASN: 1
 # IP-CIDR: 2
 # TOTAL: 35
-DOMAIN,browser-intake-datadoghq.com
-DOMAIN,chat.openai.com.cdn.cloudflare.net
-DOMAIN,openai-api.arkoselabs.com
-DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-DOMAIN,openaicomproductionae4b.blob.core.windows.net
-DOMAIN,production-openaicom-storage.azureedge.net
-DOMAIN,static.cloudflareinsights.com
 DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,algolia.net
-DOMAIN-SUFFIX,api.statsig.com
-DOMAIN-SUFFIX,auth0.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,chatgpt.livekit.cloud
-DOMAIN-SUFFIX,client-api.arkoselabs.com
-DOMAIN-SUFFIX,events.statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,host.livekit.cloud
-DOMAIN-SUFFIX,identrust.com
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN-SUFFIX,launchdarkly.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,observeit.net
-DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-DOMAIN-SUFFIX,openaicom.imgix.net
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,sentry.io
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-KEYWORD,openai
-IP-CIDR,24.199.123.28/32,no-resolve
-IP-CIDR,64.23.132.171/32,no-resolve
-IP-ASN,20473,no-resolve
 
 # Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Claude/Claude.list
 # NAME: Claude
@@ -4522,8 +4327,6 @@ IP-ASN,20473,no-resolve
 # DOMAIN-SUFFIX: 2
 # TOTAL: 3
 DOMAIN,cdn.usefathom.com
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai
 
 # Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Anthropic/Anthropic.list
 # NAME: Anthropic

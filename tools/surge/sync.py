@@ -72,6 +72,34 @@ def sections_if_legacy_ai(path):
     return '[Ruleset AI Suite]\nRULE-SET,' + AI_URL in text and '# Rules:' not in text
 
 
+def deduplicate_other(outputs, mapping, rule_lines):
+    """Remove exact rules already evaluated earlier; retain later-category priority."""
+    prior = set()
+    for line in rule_lines:
+        if not line.startswith('RULE-SET,'):
+            continue
+        name = line.split(',')[1].strip()
+        if name == 'Other':
+            break
+        if name in mapping:
+            prior.update(row for row in outputs[mapping[name]].splitlines()
+                         if row and not row.startswith('#'))
+    else:
+        return
+    filename = mapping['Other']
+    text = outputs[filename]
+    header, _, body = text.partition('\n\n')
+    rows = body.splitlines()
+    kept = [row for row in rows if row not in prior]
+    removed = len(rows) - len(kept)
+    count = sum(bool(row) and not row.startswith('#') for row in kept)
+    if not count:
+        raise ValueError('Other became empty after deduplication')
+    header = re.sub(r'^# Rules: \d+$', f'# Rules: {count}', header, flags=re.M)
+    outputs[filename] = header + '\n\n' + '\n'.join(kept) + '\n'
+    print(f'Other: removed {removed} exact rules already covered by earlier categories')
+
+
 def build(revision, dler_revision):
     mapping = {}
     outputs = {}
@@ -111,6 +139,7 @@ def build(revision, dler_revision):
     _, marker, rules = SOURCE.read_text(encoding='utf-8').partition('\n[Rule]\n')
     if not marker:
         raise ValueError('Missing [Rule] section')
+    deduplicate_other(outputs, mapping, rules.splitlines())
     prefix = REPO_RAW + 'surge/rule/'
     inline = '\n\n'.join(f'[Ruleset {name}]\nRULE-SET,{prefix}{filename}'
                          for name, filename in mapping.items())

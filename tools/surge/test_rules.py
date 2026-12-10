@@ -59,6 +59,19 @@ class RuleTests(unittest.TestCase):
     def setUp(self):
         self.sets, self.rules = model()
 
+    def test_other_dedup_keeps_later_priority_and_options(self):
+        from .sync import deduplicate_other
+        outputs = {'Early.list': '# Rules: 1\n\nDOMAIN,duplicate.test\n',
+                   'Other.list': '# Rules: 4\n\nDOMAIN,duplicate.test\nDOMAIN,later.test\nIP-CIDR,1.2.3.0/24,no-resolve\nDOMAIN,keep.test\n',
+                   'Later.list': '# Rules: 2\n\nDOMAIN,later.test\nIP-CIDR,1.2.3.0/24\n'}
+        mapping = {'Early': 'Early.list', 'Other': 'Other.list', 'Later': 'Later.list'}
+        deduplicate_other(outputs, mapping, ['RULE-SET,Early,DIRECT', 'RULE-SET,Other,Other',
+                                           'RULE-SET,Later,Global'])
+        self.assertNotIn('DOMAIN,duplicate.test', outputs['Other.list'])
+        for rule in ('DOMAIN,later.test', 'IP-CIDR,1.2.3.0/24,no-resolve', 'DOMAIN,keep.test'):
+            self.assertIn(rule, outputs['Other.list'])
+        self.assertTrue(outputs['Other.list'].startswith('# Rules: 3\n'))
+
     def test_remote_components_have_update_headers(self):
         for path in SURGE.glob('*.conf'):
             expected = f'#!MANAGED-CONFIG {REPO_RAW}surge/{path.name} interval=86400'
