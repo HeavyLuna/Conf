@@ -114,7 +114,8 @@ def build(revision, dler_revision):
     prefix = REPO_RAW + 'surge/rule/'
     inline = '\n\n'.join(f'[Ruleset {name}]\nRULE-SET,{prefix}{filename}'
                          for name, filename in mapping.items())
-    return outputs, ('# Import both [Ruleset *] and [Rule].\n\n'
+    return outputs, (f'#!MANAGED-CONFIG {REPO_RAW}surge/rule.conf interval=86400\n'
+                     '# Import both [Ruleset *] and [Rule].\n\n'
                      + inline + '\n\n[Rule]\n' + rules)
 
 

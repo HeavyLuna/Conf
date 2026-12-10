@@ -59,6 +59,13 @@ class RuleTests(unittest.TestCase):
     def setUp(self):
         self.sets, self.rules = model()
 
+    def test_remote_components_have_update_headers(self):
+        for path in SURGE.glob('*.conf'):
+            expected = f'#!MANAGED-CONFIG {REPO_RAW}surge/{path.name} interval=86400'
+            self.assertEqual(path.read_text().splitlines()[0], expected, path.name)
+            self.assertEqual(sum(line.startswith('#!MANAGED-CONFIG')
+                                 for line in path.read_text().splitlines()), 1, path.name)
+
     def test_single_source_and_published_rule_directory(self):
         self.assertEqual(len(self.sets), 18)
         self.assertTrue(all(self.sets.values()))
