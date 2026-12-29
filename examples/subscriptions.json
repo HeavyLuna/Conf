@@ -1,0 +1,17 @@
+{
+  "source-a": [
+    {"name":"🇭🇰 香港 HK 01","type":"ss","server":"hk1.example.invalid","port":443,"cipher":"aes-128-gcm","password":"demo-a1"},
+    {"name":"🇭🇰 香港 HK 01","type":"ss","server":"hk2.example.invalid","port":443,"cipher":"aes-128-gcm","password":"demo-a2"},
+    {"name":"Plan A 🇺🇸 美国 US 02","type":"trojan","server":"us.example.invalid","port":443,"password":"demo-a3"},
+    {"name":"到期 2099-01-01","type":"ss","server":"notice.example.invalid","port":443,"cipher":"aes-128-gcm","password":"demo-info"},
+    {"name":"重置 01","type":"ss","server":"notice.example.invalid","port":443,"cipher":"aes-128-gcm","password":"demo-info"},
+    {"name":"获取帮助","type":"ss","server":"notice.example.invalid","port":443,"cipher":"aes-128-gcm","password":"demo-info"},
+    {"name":"流量 10 GB","type":"ss","server":"notice.example.invalid","port":443,"cipher":"aes-128-gcm","password":"demo-info"}
+  ],
+  "source-b": [
+    {"name":"🇭🇰 香港 HK Backup","type":"ss","server":"backup.example.invalid","port":443,"cipher":"aes-128-gcm","password":"demo-b"}
+  ],
+  "alternate-only": [
+    {"name":"🇯🇵 日本 JP 01","type":"ss","server":"alternate.example.invalid","port":443,"cipher":"aes-128-gcm","password":"demo-alternate"}
+  ]
+}

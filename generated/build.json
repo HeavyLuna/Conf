@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "inputs": {
+    "tools/data.py": "420883a2380f8e6fe723fe5995678e0f2467d9dbd1d339f144e46af83b1b2183",
+    "tools/convert.py": "db14737fe528e851ec62dabc1fd05f13777731d37b420294b6b1eb7c44f1856b",
+    "tools/features.py": "123fbf073dec1ccb8d39c2fe3b9a962871b5306466bbe5b77e5cf95cbd5c59e4",
+    "tools/policy.py": "47fb240c344d9d87c254b71c79431ab71d485a7288e7bc034119b8afaa19fc72",
+    "tools/profiles.py": "bae493aeae8050cffaf5261a515646bc21aa55c8a180fa0ce0f6a57337ce9b47",
+    "tools/pipeline.py": "68614cdc028bc688ec5dcf854a223b542f1db3fbfed739b18976ccd66e439195",
+    "tools/surge/common.py": "f67e8a8ef33954e865c6e3c08a2d5ab6033bdb43859344f4ba4547154db96e76",
+    "tools/surge/modules.py": "b5878fc78dc5e65967cfe5f4dc4336b20f20855e8c9387e55ac855a4500c13f3",
+    "tools/surge/sync.py": "f5e9a1d913333c2e4f2627277643f6e3c2b7cb8171c87a0dea4f894818a4cae4",
+    "tools/surge/sources.conf": "7ac8fd7dc040b881514ddab5b89d05a5266d9b31c4bbb99b7e93ac62dd9448dc",
+    "config/general.yaml": "f7d377600e411996039d5dc96020e6966666c01e85615d2e51856bb6f31100d8",
+    "config/groups.yaml": "a306009ee6a05f2c955469a69ebb50fb898305c1e59ee85cd7b48aaab754191b",
+    "config/mitm.yaml": "5ebea9b4b84afd9a943d0c0f368722d91c1b0b460ddd25cae4cf857226649226",
+    "config/modules.yaml": "ddd2c11d47fbbff17508d8d29ade95be7e7d0ae868118ee80125d0e1700404b2",
+    "config/redistribution.yaml": "1934a2f63ef8bef4fda6dd35a0abd9919d3b8d84ed6d87b53f43803473558ea1",
+    "config/rewrite.yaml": "ec3d22cf0c0e53b72cefe05f151a24fb7727fd0512776e7fe469c2c95a077883",
+    "config/rules.yaml": "965633df4723b13be1bcd66e2c475cf5902c4726d88f26b44c579ca1d5e44de0"
+  },
+  "counts": {
+    "AISuite.list": {
+      "mihomo": 193,
+      "flclash": 193,
+      "quanx": 193
+    },
+    "Apple.list": {
+      "mihomo": 1384,
+      "flclash": 1371,
+      "quanx": 1371
+    },
+    "Game.list": {
+      "mihomo": 851,
+      "flclash": 851,
+      "quanx": 851
+    },
+    "Global.list": {
+      "mihomo": 7268,
+      "flclash": 7261,
+      "quanx": 7261
+    },
+    "GlobalCustom.list": {
+      "mihomo": 24,
+      "flclash": 24,
+      "quanx": 24
+    },
+    "GlobalMedia.list": {
+      "mihomo": 954,
+      "flclash": 951,
+      "quanx": 951
+    },
+    "Google.list": {
+      "mihomo": 777,
+      "flclash": 772,
+      "quanx": 772
+    },
+    "HK.list": {
+      "mihomo": 2,
+      "flclash": 2,
+      "quanx": 2
+    },
+    "Mainland.list": {
+      "mihomo": 31856,
+      "flclash": 30835,
+      "quanx": 30835
+    },
+    "MainlandCustom.list": {
+      "mihomo": 7,
+      "flclash": 7,
+      "quanx": 7
+    },
+    "MainlandMedia.list": {
+      "mihomo": 411,
+      "flclash": 405,
+      "quanx": 405
+    },
+    "Microsoft.list": {
+      "mihomo": 766,
+      "flclash": 762,
+      "quanx": 762
+    },
+    "Other.list": {
+      "mihomo": 4139,
+      "flclash": 4137,
+      "quanx": 4137
+    },
+    "OtherDirect.list": {
+      "mihomo": 987,
+      "flclash": 951,
+      "quanx": 951
+    },
+    "Reject.list": {
+      "mihomo": 122900,
+      "flclash": 122900,
+      "quanx": 122900
+    },
+    "SG.list": {
+      "mihomo": 5,
+      "flclash": 5,
+      "quanx": 5
+    },
+    "Telegram.list": {
+      "mihomo": 53,
+      "flclash": 42,
+      "quanx": 42
+    },
+    "US.list": {
+      "mihomo": 18,
+      "flclash": 18,
+      "quanx": 18
+    }
+  },
+  "outputs": {
+    "examples/surge-local.conf": "3955fa582f510cbbc48e681467f5df5a211c89faf9034e0dbf80cff017c222f7",
+    "surge/head.conf": "e0a0bac1a097dbe7b5f97a41e33242dd487d63795dd68077df69113c9701ce24",
+    "surge/rewrite.conf": "fa8212fced8d84ad9ad272a51e168a20ead0fdbe07f01bd2fc4b17bec5b7a608",
+    "surge/modules/AdBlock.sgmodule": "fcc14be12b2d2901b6d001713408e3fe78af06d0c48ae8eba17af68c712faae5",
+    "surge/modules/README.md": "e0e111dd5b9b55a0f3b9a3a56a515e9a0ee529f86edfbf625f1fd1a7ea553d99",
+    "surge/group.conf": "039780a6e32adf50d5043d4930c849cc0426eb82e4ab7d6148abdedd9f6c5427",
+    "surge/rule.conf": "373d474487b2be19981e08772853636984362bec6c9c40f7780d4ef8d71cc8f0",
+    "LICENSE.blackmatrix7": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "surge/rule/Reject.list": "07829d6f45778742ba713fa3d4d4548129f209b5da59f1b21e3b21bc7c984fbb",
+    "surge/rule/AISuite.list": "6b5e27da43c04e228eda3168e795cadc85d0c0529a539d69f14aab07a254e9c6",
+    "surge/rule/HK.list": "9a482faad5f7a8851aafbc8db49d223b4a70e5f3024c7ce69b536c749d31d50b",
+    "surge/rule/US.list": "b5b55f316fdb2d23ea19505d2f620eb2c05d646d8f66a82a96da2d09d533358f",
+    "surge/rule/SG.list": "7a4fe1381d6567a12459d52ee174fa00121756c56dab42360e2b995a2fc90d5f",
+    "surge/rule/GlobalCustom.list": "12baee03ada6652af11e61306b80a7334d4b5a11a51cab883303948ef71f2adc",
+    "surge/rule/MainlandCustom.list": "98ce05733208ef6ad0e6edb55f0d3d10d782c1bcca5b6bc8e6a0472125d00f70",
+    "surge/rule/Telegram.list": "09acd1954ef9822c17bc7b91178e7f570f924120b3d77d9ac2973adcb8967e1d",
+    "surge/rule/MainlandMedia.list": "7a068398e2010da67d7a8bca6fd7eb9faa51889792cc1d950d68d10d0ee02973",
+    "surge/rule/Game.list": "a9dc4f9c78b3851711fd7ec01be6f49f1caf6f85e74440fbcabca3e1e49e314b",
+    "surge/rule/Apple.list": "2ef5bc7c382cf99073dea2911641e4c2a6b4776e65cf285f8dcf27c15600f7f7",
+    "surge/rule/Google.list": "15c94228f1ed6d552eba1ec3f4e8e90f3c336cde1215b0a3af41e0e258fdee4e",
+    "surge/rule/Microsoft.list": "999b82da211cbfc19f4d67360a2e939fb76a7af27f17cfaa114fee3c526004c2",
+    "surge/rule/OtherDirect.list": "dcacd13750c55cdf12da50ff38a36ef154a9b8412577f7494342d0ddf740cdfa",
+    "surge/rule/Other.list": "3ba6bee9cae92ae3bcd3aded37e826d0e835b77e47efde05b7bc729a1538bb94",
+    "surge/rule/GlobalMedia.list": "2026aa365dc1363d8f9940cde8c97635b5437b3d90ad7d7c92e2dfc3ad5ba0be",
+    "surge/rule/Mainland.list": "59db3e271d91fcbd30cd0a0e3a36061852654c957bc8fadd30571ea8e3016f6c",
+    "surge/rule/Global.list": "ca54e86d5307e7be5975f140958fb2beb9eaed5b375b3ccc0bf3be8cf3cd3819",
+    "generated/mihomo/rules/Reject.list": "ca60dbc4495150624068754a703e4b2067bbaebb6fb2f1650f04dd7f99ab65a4",
+    "generated/flclash/rules/Reject.list": "ca60dbc4495150624068754a703e4b2067bbaebb6fb2f1650f04dd7f99ab65a4",
+    "generated/quanx/rules/Reject.list": "2637814c99b7399588a7d0d1f02c74d96f38f43f16de3732435e8f7791c5e9ff",
+    "generated/mihomo/rules/AISuite.list": "da3c19adb9e88fd414fc34dfb36524205de1b9eca8baf824597eb6183b724ae3",
+    "generated/flclash/rules/AISuite.list": "da3c19adb9e88fd414fc34dfb36524205de1b9eca8baf824597eb6183b724ae3",
+    "generated/quanx/rules/AISuite.list": "ba85e202b4b737b6a3da7bb50c5ae7731e9fd61df76c9a841f3b518363cb5894",
+    "generated/mihomo/rules/HK.list": "c7bc71320649cf322497da5054f13a36881e0653ea0955b100c4b8c29321902e",
+    "generated/flclash/rules/HK.list": "c7bc71320649cf322497da5054f13a36881e0653ea0955b100c4b8c29321902e",
+    "generated/quanx/rules/HK.list": "5fdde8684ea32bd8e4e95f7727ea14863b6d2cf754ed9088da9350a484a743f6",
+    "generated/mihomo/rules/US.list": "c0b3070616ed78fbdb23f553e6a060d2782d5b5e78659ec64348f100fbb00f0a",
+    "generated/flclash/rules/US.list": "c0b3070616ed78fbdb23f553e6a060d2782d5b5e78659ec64348f100fbb00f0a",
+    "generated/quanx/rules/US.list": "6833eadb1892ed03ffca917005037af35eeb933c263082c85a2bc0d9d69df669",
+    "generated/mihomo/rules/SG.list": "2fd1be979d32666bfe23b2b54a326bc2cf9307d3dd97f47a4a36796e5f7101c6",
+    "generated/flclash/rules/SG.list": "2fd1be979d32666bfe23b2b54a326bc2cf9307d3dd97f47a4a36796e5f7101c6",
+    "generated/quanx/rules/SG.list": "454dc0cfe2d2bf3248a9c4c23a831a4f0aa7ada27bca88202aaa9348d7a1bff2",
+    "generated/mihomo/rules/GlobalCustom.list": "19427f8ae0e010291a951d535afe5448906ca0935d9bee4aad0881790d407299",
+    "generated/flclash/rules/GlobalCustom.list": "19427f8ae0e010291a951d535afe5448906ca0935d9bee4aad0881790d407299",
+    "generated/quanx/rules/GlobalCustom.list": "bd47ed8b977525dca3a90791b7d331018e56248c12b55457b63c88e050f860a9",
+    "generated/mihomo/rules/MainlandCustom.list": "cf8af9977a672d9fde742333daba93497a16b70d22d84453a42e19e8f2c3d9ca",
+    "generated/flclash/rules/MainlandCustom.list": "cf8af9977a672d9fde742333daba93497a16b70d22d84453a42e19e8f2c3d9ca",
+    "generated/quanx/rules/MainlandCustom.list": "fa4b24bf59a37e61f4648e1c1421c547bfd319fa330255a42bc49ecc0cd2f7e7",
+    "generated/mihomo/rules/Telegram.list": "40a4f269c9a3cd848cbcfdb121e4795ed4fe6bcf306bb5c52bb9d42b5ff4575a",
+    "generated/flclash/rules/Telegram.list": "8ed5bf6ca390b8e39d708f92d8794a860578ac8d437fa008e8698bededacc928",
+    "generated/quanx/rules/Telegram.list": "8d54f49e4508405fd582b5c64fff1e10091eab5bfc43ab5990cbbbd02d5688f3",
+    "generated/mihomo/rules/MainlandMedia.list": "53181749898674c5593cbac26155fd3e9ff5165b920dbde68c79fd8e1ea2174c",
+    "generated/flclash/rules/MainlandMedia.list": "81c1b107dea648733f7562e20e3973ce83c4d652dde962d464c93190932da00d",
+    "generated/quanx/rules/MainlandMedia.list": "8c7f61c5f97e76f30d595d26e9c4bbe88a9507544d38cba38b1dd5623878a564",
+    "generated/mihomo/rules/Game.list": "fe7f75c8abae87f8e7b00cac6a10cc9ce1c452e22f1c0ee5c734e8bad45b265d",
+    "generated/flclash/rules/Game.list": "fe7f75c8abae87f8e7b00cac6a10cc9ce1c452e22f1c0ee5c734e8bad45b265d",
+    "generated/quanx/rules/Game.list": "a25773877bef54670b48b55eb19896a2532f6028c1ffa143ac5bd95b60985385",
+    "generated/mihomo/rules/Apple.list": "96792cc5aafba47ea75255c4fbe97b33cd296512217fe925569dac1b79896790",
+    "generated/flclash/rules/Apple.list": "bed3906b1cfec64fa74cfcd8b8e1f8dd67ee4f4ec09a6adaf2f35f73dfee1e4c",
+    "generated/quanx/rules/Apple.list": "666c2b9d42bd683fa1473ac5c0530324d4253dc0c4556be06f2dd1242d0fb5b8",
+    "generated/mihomo/rules/Google.list": "1891b3ffb7a73ed2afa71b91c33fd245a4fc6b736a373c6183141da1c99cef52",
+    "generated/flclash/rules/Google.list": "4c7c1774a3fd8ab9d3e18ee4edaeffff2f72a94afb125a3a8bced618e93ade77",
+    "generated/quanx/rules/Google.list": "356fa502afb314fc5e8b684dcf3b57caa10621fdc01297c753c2c19e91a174d7",
+    "generated/mihomo/rules/Microsoft.list": "506173014b96f589dc2c634de152628c812b7e2df802fc161915a5aaf87be527",
+    "generated/flclash/rules/Microsoft.list": "e4c55b96f953e1a36895bc37f72e40ca68c4c944ddb36a1dd4f53b950c34aedd",
+    "generated/quanx/rules/Microsoft.list": "d3c697c6dab871bd1e5106a00baa09a37081391381295ac0d6cfecc142674d13",
+    "generated/mihomo/rules/OtherDirect.list": "7d09f233035d22499591cc65c8d923d7970d52f37eb04ec3adad1b4037c48986",
+    "generated/flclash/rules/OtherDirect.list": "4d903a1dd4f4ad058115bfb22150d659ff6045760f670b18a060d72144a966c8",
+    "generated/quanx/rules/OtherDirect.list": "d9319a4f5c136c1378a44f7b9e143a33cbfca2a122478019eb5aecdc737a1cd9",
+    "generated/mihomo/rules/Other.list": "eac555ae7052239033f9d8504378c55768192502e4c91a6e9be539cf6a4d56a8",
+    "generated/flclash/rules/Other.list": "1bc37275dd7210771c8e2f84647a8077a28df95f583a1a3a6dda524c278ef535",
+    "generated/quanx/rules/Other.list": "a78aa6ed672280a2bc4d01060ef9fa534f66e00b41b7de68a5bdb76046df0899",
+    "generated/mihomo/rules/GlobalMedia.list": "ff2e5277766762b727e4c7eba09cd04f4ad0ed21a04c56e6eb8a048fb5d146e8",
+    "generated/flclash/rules/GlobalMedia.list": "0a902e71b9fdb017dbf5cde59644fa9a54e719209764fcf436bf31c8c879090a",
+    "generated/quanx/rules/GlobalMedia.list": "75220011194a384d44ded3fe31da22c605ee2c1152ebb5b9b682900722c8c372",
+    "generated/mihomo/rules/Mainland.list": "37452552973ecb8bd4012bed24eb5f1ca749a056fded78925d897f981e40a45d",
+    "generated/flclash/rules/Mainland.list": "781432d1f7a4ce8a0b0cd119f32c86cc4c0152b46d9b3d225e437647a0ffc0d3",
+    "generated/quanx/rules/Mainland.list": "46debf7730253418073a68f6476b369ca1cf111568748465e0a1de6f9b5e10bc",
+    "generated/mihomo/rules/Global.list": "3bb47babe8f545d7c46ac7e94b537398f37b9915c662830bdf91e42049efbe31",
+    "generated/flclash/rules/Global.list": "05a38b6e6474da3b021c5857ed5e03b9cceef45f1ed568ad00604bea0e9e9698",
+    "generated/quanx/rules/Global.list": "a27197d95c8ef59228978b26c8b0cb142d549e2171b4071f07bc7e4f75951ea3",
+    "generated/report.json": "bacb9f1234566fa2774ea2f297eafe04d625aa43826d9ef247a289d5b27413d5",
+    "generated/surge/profile.json": "3cb6372641c20cad4583dd329fac9381f731c46a417ec05c13c167fe097e38c4",
+    "generated/mihomo/profile.json": "23dd3fa77c93f6ab07994e75e8653af57a2adf642d4f679a4f630f39b46864e8",
+    "generated/flclash/profile.json": "7b1dddee3e9d7fcc52b64b74b79dce11eae00bebe8309e89165d4d1786d8eb12",
+    "generated/quanx/rules/LAN.list": "2d702143b025eb695ebfa836d3bd1e4538f6bf82df25b816247a68192ccfa8cb",
+    "generated/quanx/rules/GEOIP.list": "8b62e3307680f50014cc377a20ecab620e827e1971739e09bcc4c9be173c4b6f",
+    "generated/quanx/profile.json": "9cdeb2df165f57d38a5a9f2bc42f7061575ba5bf62059267616ba2ecced64e31"
+  }
+}

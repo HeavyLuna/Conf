@@ -1,0 +1,419 @@
+{
+  "version": 1,
+  "target": "mihomo",
+  "groups": {
+    "proxy": {
+      "name": "🚀 Proxy",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b",
+        "nodes"
+      ]
+    },
+    "nodes": {
+      "name": "🌐 Nodes",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ]
+    },
+    "hk": {
+      "name": "🇭🇰 HK",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "香港"
+    },
+    "us": {
+      "name": "🇺🇸 US",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "美国"
+    },
+    "sg": {
+      "name": "🇸🇬 SG",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "新加坡|狮城"
+    },
+    "jp": {
+      "name": "🇯🇵 JP",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "日本"
+    },
+    "mainland": {
+      "name": "🇨🇳 Mainland",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "global": {
+      "name": "🌏 Global",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "reject": {
+      "name": "Reject",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "REJECT"
+      ]
+    },
+    "global_media": {
+      "name": "Global Media",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "mainland_media": {
+      "name": "Mainland Media",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "game": {
+      "name": "Game",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "telegram": {
+      "name": "Telegram",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "microsoft": {
+      "name": "Microsoft",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "apple": {
+      "name": "Apple",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "google": {
+      "name": "Google",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "ai": {
+      "name": "AI Suite",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "other": {
+      "name": "Other",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    }
+  },
+  "rules": [
+    "DOMAIN-SUFFIX,local,DIRECT",
+    "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
+    "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+    "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
+    "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+    "IP-CIDR,169.254.0.0/16,DIRECT,no-resolve",
+    "IP-CIDR6,::1/128,DIRECT,no-resolve",
+    "IP-CIDR6,fc00::/7,DIRECT,no-resolve",
+    "IP-CIDR6,fe80::/10,DIRECT,no-resolve",
+    "RULE-SET,MainlandCustom,DIRECT",
+    "RULE-SET,Reject,Reject",
+    "RULE-SET,AISuite,AI Suite",
+    "RULE-SET,HK,🇭🇰 HK",
+    "RULE-SET,US,🇺🇸 US",
+    "RULE-SET,GlobalCustom,🌏 Global",
+    "RULE-SET,Telegram,Telegram",
+    "RULE-SET,MainlandMedia,Mainland Media",
+    "RULE-SET,Game,Game",
+    "RULE-SET,Apple,Apple",
+    "RULE-SET,Google,Google",
+    "RULE-SET,Microsoft,Microsoft",
+    "RULE-SET,OtherDirect,DIRECT",
+    "RULE-SET,Other,Other",
+    "RULE-SET,GlobalMedia,Global Media",
+    "RULE-SET,Mainland,🇨🇳 Mainland",
+    "RULE-SET,Global,🌏 Global",
+    "GEOIP,CN,🇨🇳 Mainland",
+    "MATCH,Other"
+  ],
+  "settings": {
+    "general": {
+      "ipv6": false,
+      "mode": "rule",
+      "log-level": "info"
+    },
+    "features": {
+      "mitm": false,
+      "modules": false,
+      "rewrite": false
+    },
+    "surge_general": [
+      "dns-server = system",
+      "encrypted-dns-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query",
+      "hijack-dns = 8.8.8.8:53, 8.8.4.4:53, 1.1.1.1:53, 1.0.0.1:53",
+      "ipv6 = false",
+      "udp-policy-not-supported-behaviour = REJECT",
+      "http-listen = 127.0.0.1:8888",
+      "socks5-listen = 127.0.0.1:8889",
+      "wifi-access-http-port = 8888",
+      "wifi-access-socks5-port = 8889",
+      "allow-wifi-access = false",
+      "allow-hotspot-access = false",
+      "internet-test-url = http://wifi.vivo.com.cn/generate_204",
+      "proxy-test-url = http://cp.cloudflare.com/generate_204",
+      "test-timeout = 3",
+      "skip-proxy = localhost, *.local, 127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16, ::1/128, fc00::/7, fe80::/10, captive.apple.com, e.crashlytics.com, passenger.t3go.cn, yunbusiness.ccb.com, wxh.wo.cn, gate.lagou.com, www.abchina.com.cn, login-service.mobile-bank.psbc.com, mobile-bank.psbc.com, mbank.psbc.com, ibfp.psbc.com",
+      "exclude-simple-hostnames = true",
+      "always-real-ip = *.lan, *.direct, cable.auth.com, *.msftconnecttest.com, *.msftncsi.com, network-test.debian.org, detectportal.firefox.com, *.srv.nintendo.net, *.stun.playstation.net, xbox.*.microsoft.com, *.xboxlive.com, stun.*, global.turn.twilio.com, global.stun.twilio.com, app.yinxiang.com, injections.adguard.org, local.adguard.org, localhost.*.qq.com, localhost.*.weixin.qq.com, *.logon.battlenet.com.cn, *.logon.battle.net, *.blzstatic.cn, *.cmpassport.com, id6.me, open.e.189.cn, opencloud.wostore.cn, *.wosms.cn, pool.ntp.org, *.pool.ntp.org, *.ntp.org.cn, yunbusiness.ccb.com, www.abchina.com.cn, login-service.mobile-bank.psbc.com, mobile-bank.psbc.com, mbank.psbc.com, ibfp.psbc.com",
+      "show-error-page-for-reject = true"
+    ],
+    "mitm": {
+      "hostnames": [
+        "g.cn",
+        "www.g.cn",
+        "google.cn",
+        "www.google.cn",
+        "ditu.google.cn",
+        "maps.google.cn"
+      ],
+      "exclude": []
+    },
+    "rewrite": [
+      {
+        "id": "google-cn",
+        "enabled": true,
+        "pattern": "^https?://(?:www\\.)?(?:g|google)\\.cn(?=/|$)(.*)$",
+        "action": "302",
+        "target": "https://www.google.com$1",
+        "requires_mitm": true
+      },
+      {
+        "id": "google-maps-cn",
+        "enabled": true,
+        "pattern": "^https?://(?:ditu|maps)\\.google\\.cn(?=/|$)(.*)$",
+        "action": "302",
+        "target": "https://maps.google.com$1",
+        "requires_mitm": true
+      }
+    ],
+    "modules": [
+      {
+        "id": "adblock",
+        "name": "AdBlock",
+        "enabled": true,
+        "resources": {
+          "surge": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/modules/AdBlock.sgmodule"
+        }
+      }
+    ]
+  },
+  "rule-providers": {
+    "MainlandCustom": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/MainlandCustom.list",
+      "path": "./rules/MainlandCustom.list",
+      "interval": 86400
+    },
+    "Reject": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Reject.list",
+      "path": "./rules/Reject.list",
+      "interval": 86400
+    },
+    "AISuite": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/AISuite.list",
+      "path": "./rules/AISuite.list",
+      "interval": 86400
+    },
+    "HK": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/HK.list",
+      "path": "./rules/HK.list",
+      "interval": 86400
+    },
+    "US": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/US.list",
+      "path": "./rules/US.list",
+      "interval": 86400
+    },
+    "GlobalCustom": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/GlobalCustom.list",
+      "path": "./rules/GlobalCustom.list",
+      "interval": 86400
+    },
+    "Telegram": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Telegram.list",
+      "path": "./rules/Telegram.list",
+      "interval": 86400
+    },
+    "MainlandMedia": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/MainlandMedia.list",
+      "path": "./rules/MainlandMedia.list",
+      "interval": 86400
+    },
+    "Game": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Game.list",
+      "path": "./rules/Game.list",
+      "interval": 86400
+    },
+    "Apple": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Apple.list",
+      "path": "./rules/Apple.list",
+      "interval": 86400
+    },
+    "Google": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Google.list",
+      "path": "./rules/Google.list",
+      "interval": 86400
+    },
+    "Microsoft": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Microsoft.list",
+      "path": "./rules/Microsoft.list",
+      "interval": 86400
+    },
+    "OtherDirect": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/OtherDirect.list",
+      "path": "./rules/OtherDirect.list",
+      "interval": 86400
+    },
+    "Other": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Other.list",
+      "path": "./rules/Other.list",
+      "interval": 86400
+    },
+    "GlobalMedia": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/GlobalMedia.list",
+      "path": "./rules/GlobalMedia.list",
+      "interval": 86400
+    },
+    "Mainland": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Mainland.list",
+      "path": "./rules/Mainland.list",
+      "interval": 86400
+    },
+    "Global": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/mihomo/rules/Global.list",
+      "path": "./rules/Global.list",
+      "interval": 86400
+    }
+  }
+}

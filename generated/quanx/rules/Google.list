@@ -1,0 +1,869 @@
+# Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
+# Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
+# Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GoogleDrive/GoogleDrive.list
+# NAME: GoogleDrive
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:15:10
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# PROCESS-NAME: 1
+# USER-AGENT: 3
+# TOTAL: 9
+HOST,www.googleapis.com,direct
+HOST-SUFFIX,docs.google.com,direct
+HOST-SUFFIX,drive.google.com,direct
+HOST-SUFFIX,googledrive.com,direct
+HOST-SUFFIX,googleusercontent.com,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/YouTubeMusic/YouTubeMusic.list
+# NAME: YouTubeMusic
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:15:10
+# DOMAIN: 1
+# USER-AGENT: 4
+# TOTAL: 5
+HOST,music.youtube.com,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GoogleSearch/GoogleSearch.list
+# NAME: GoogleSearch
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:51
+# DOMAIN-KEYWORD: 1
+# TOTAL: 1
+HOST-KEYWORD,www.google.,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GoogleVoice/GoogleVoice.list
+# NAME: GoogleVoice
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:51
+# DOMAIN: 1
+# TOTAL: 1
+HOST,lens.l.google.com,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Chromecast/Chromecast.list
+# NAME: Chromecast
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:53
+# DOMAIN-KEYWORD: 1
+# TOTAL: 1
+HOST-KEYWORD,pa.google,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GoogleFCM/GoogleFCM.list
+# NAME: GoogleFCM
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:26
+# DOMAIN: 15
+# IP-CIDR: 26
+# TOTAL: 41
+HOST,alt1-mtalk.google.com,direct
+HOST,alt2-mtalk.google.com,direct
+HOST,alt3-mtalk.google.com,direct
+HOST,alt4-mtalk.google.com,direct
+HOST,alt5-mtalk.google.com,direct
+HOST,alt6-mtalk.google.com,direct
+HOST,alt7-mtalk.google.com,direct
+HOST,alt8-mtalk.google.com,direct
+HOST,android.apis.google.com,direct
+HOST,device-provisioning.googleapis.com,direct
+HOST,firebaseinstallations.googleapis.com,direct
+HOST,mtalk-dev.google.com,direct
+HOST,mtalk-staging.google.com,direct
+HOST,mtalk.google.com,direct
+HOST,mtalk4.google.com,direct
+IP-CIDR,108.177.125.188/32,direct
+IP-CIDR,142.250.10.188/32,direct
+IP-CIDR,142.250.31.188/32,direct
+IP-CIDR,142.250.4.188/32,direct
+IP-CIDR,142.250.96.188/32,direct
+IP-CIDR,172.217.194.188/32,direct
+IP-CIDR,172.217.218.188/32,direct
+IP-CIDR,172.217.219.188/32,direct
+IP-CIDR,172.253.122.188/32,direct
+IP-CIDR,172.253.63.188/32,direct
+IP-CIDR,173.194.175.188/32,direct
+IP-CIDR,173.194.218.188/32,direct
+IP-CIDR,209.85.233.188/32,direct
+IP-CIDR,64.233.177.188/32,direct
+IP-CIDR,64.233.186.188/32,direct
+IP-CIDR,64.233.187.188/32,direct
+IP-CIDR,64.233.188.188/32,direct
+IP-CIDR,64.233.189.188/32,direct
+IP-CIDR,74.125.127.188/32,direct
+IP-CIDR,74.125.137.188/32,direct
+IP-CIDR,74.125.203.188/32,direct
+IP-CIDR,74.125.204.188/32,direct
+IP-CIDR,74.125.206.188/32,direct
+IP-CIDR,74.125.23.188/32,direct
+IP-CIDR,74.125.24.188/32,direct
+IP-CIDR,74.125.28.188/32,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/BardAI/BardAI.list
+# NAME: BardAI
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:20:02
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 6
+# TOTAL: 10
+HOST,ai.google.dev,direct
+HOST,alkalimakersuite-pa.clients6.google.com,direct
+HOST,generativelanguage.googleapis.com,direct
+HOST,makersuite.google.com,direct
+HOST-SUFFIX,bard.google.com,direct
+HOST-SUFFIX,deepmind.com,direct
+HOST-SUFFIX,deepmind.google,direct
+HOST-SUFFIX,gemini.google.com,direct
+HOST-SUFFIX,generativeai.google,direct
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Gemini/Gemini.list
+# NAME: Gemini
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:20:02
+# DOMAIN: 3
+# DOMAIN-KEYWORD: 3
+# DOMAIN-SUFFIX: 7
+# TOTAL: 13
+HOST-SUFFIX,apis.google.com,direct
+HOST-KEYWORD,colab,direct
+HOST-KEYWORD,developerprofiles,direct
+HOST-KEYWORD,generativelanguage,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GoogleEarth/GoogleEarth.list
+# NAME: GoogleEarth
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:53
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+HOST-SUFFIX,earth-pa.clients6.google.com,direct
+HOST-SUFFIX,earth.google.com,direct
+HOST-SUFFIX,kh.google.com,direct
+HOST-SUFFIX,khm.google.com,direct
+HOST-SUFFIX,khm.googleapis.com,direct
+HOST-SUFFIX,khm0.google.com,direct
+HOST-SUFFIX,khm0.googleapis.com,direct
+HOST-SUFFIX,khm1.google.com,direct
+HOST-SUFFIX,khm1.googleapis.com,direct
+HOST-SUFFIX,khm2.google.com,direct
+HOST-SUFFIX,khm2.googleapis.com,direct
+HOST-SUFFIX,khm3.google.com,direct
+HOST-SUFFIX,khm3.googleapis.com,direct
+HOST-SUFFIX,khmdb.google.com,direct
+HOST-SUFFIX,khmdb.googleapis.com,direct
+HOST-SUFFIX,mw1.google.com,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Google/Google.list
+# NAME: Google
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-05-12 02:38:11
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 5
+# DOMAIN-SUFFIX: 684
+# IP-CIDR: 4
+# IP-CIDR6: 1
+# PROCESS-NAME: 5
+# USER-AGENT: 3
+# TOTAL: 703
+HOST,voice.telephony.goog,direct
+HOST-SUFFIX,0emm.com,direct
+HOST-SUFFIX,1e100.net,direct
+HOST-SUFFIX,1ucrs.com,direct
+HOST-SUFFIX,265.com,direct
+HOST-SUFFIX,2mdn-cn.net,direct
+HOST-SUFFIX,2mdn.net,direct
+HOST-SUFFIX,466453.com,direct
+HOST-SUFFIX,abc.xyz,direct
+HOST-SUFFIX,adgoogle.net,direct
+HOST-SUFFIX,admeld.com,direct
+HOST-SUFFIX,admob-cn.com,direct
+HOST-SUFFIX,admob.com,direct
+HOST-SUFFIX,adsense.com,direct
+HOST-SUFFIX,adsensecustomsearchads.com,direct
+HOST-SUFFIX,adsenseformobileapps.com,direct
+HOST-SUFFIX,advertisercommunity.com,direct
+HOST-SUFFIX,advertiserscommunity.com,direct
+HOST-SUFFIX,adwords-community.com,direct
+HOST-SUFFIX,adwords.com,direct
+HOST-SUFFIX,adwordsexpress.com,direct
+HOST-SUFFIX,amp.dev,direct
+HOST-SUFFIX,ampproject.com,direct
+HOST-SUFFIX,ampproject.net,direct
+HOST-SUFFIX,ampproject.org,direct
+HOST-SUFFIX,android.com,direct
+HOST-SUFFIX,androidify.com,direct
+HOST-SUFFIX,androidtv.com,direct
+HOST-SUFFIX,angulardart.org,direct
+HOST-SUFFIX,api.ai,direct
+HOST-SUFFIX,apigee.com,direct
+HOST-SUFFIX,app-analytics-services.com,direct
+HOST-SUFFIX,app-measurement-cn.com,direct
+HOST-SUFFIX,app-measurement.com,direct
+HOST-SUFFIX,app-measurement.net,direct
+HOST-SUFFIX,appbridge.ca,direct
+HOST-SUFFIX,appbridge.io,direct
+HOST-SUFFIX,appbridge.it,direct
+HOST-SUFFIX,apps5.oingo.com,direct
+HOST-SUFFIX,appspot.com,direct
+HOST-SUFFIX,apture.com,direct
+HOST-SUFFIX,area120.com,direct
+HOST-SUFFIX,asp-cc.com,direct
+HOST-SUFFIX,autodraw.com,direct
+HOST-SUFFIX,avail.googleflights.net,direct
+HOST-SUFFIX,bandpage.com,direct
+HOST-SUFFIX,baselinestudy.com,direct
+HOST-SUFFIX,baselinestudy.org,direct
+HOST-SUFFIX,bazel.build,direct
+HOST-SUFFIX,bdn.dev,direct
+HOST-SUFFIX,beacons.gvt2.com,direct
+HOST-SUFFIX,beacons2.gvt2.com,direct
+HOST-SUFFIX,beacons3.gvt2.com,direct
+HOST-SUFFIX,beatthatquote.com,direct
+HOST-SUFFIX,blink.org,direct
+HOST-SUFFIX,blog.google,direct
+HOST-SUFFIX,blogblog.com,direct
+HOST-SUFFIX,blogger.com,direct
+HOST-SUFFIX,blogspot.ae,direct
+HOST-SUFFIX,blogspot.al,direct
+HOST-SUFFIX,blogspot.am,direct
+HOST-SUFFIX,blogspot.ba,direct
+HOST-SUFFIX,blogspot.be,direct
+HOST-SUFFIX,blogspot.bg,direct
+HOST-SUFFIX,blogspot.bj,direct
+HOST-SUFFIX,blogspot.ca,direct
+HOST-SUFFIX,blogspot.cf,direct
+HOST-SUFFIX,blogspot.ch,direct
+HOST-SUFFIX,blogspot.cl,direct
+HOST-SUFFIX,blogspot.co.at,direct
+HOST-SUFFIX,blogspot.co.id,direct
+HOST-SUFFIX,blogspot.co.il,direct
+HOST-SUFFIX,blogspot.co.ke,direct
+HOST-SUFFIX,blogspot.co.nz,direct
+HOST-SUFFIX,blogspot.co.uk,direct
+HOST-SUFFIX,blogspot.co.za,direct
+HOST-SUFFIX,blogspot.com,direct
+HOST-SUFFIX,blogspot.com.ar,direct
+HOST-SUFFIX,blogspot.com.au,direct
+HOST-SUFFIX,blogspot.com.br,direct
+HOST-SUFFIX,blogspot.com.by,direct
+HOST-SUFFIX,blogspot.com.co,direct
+HOST-SUFFIX,blogspot.com.cy,direct
+HOST-SUFFIX,blogspot.com.ee,direct
+HOST-SUFFIX,blogspot.com.eg,direct
+HOST-SUFFIX,blogspot.com.es,direct
+HOST-SUFFIX,blogspot.com.mt,direct
+HOST-SUFFIX,blogspot.com.ng,direct
+HOST-SUFFIX,blogspot.com.tr,direct
+HOST-SUFFIX,blogspot.com.uy,direct
+HOST-SUFFIX,blogspot.cv,direct
+HOST-SUFFIX,blogspot.cz,direct
+HOST-SUFFIX,blogspot.de,direct
+HOST-SUFFIX,blogspot.dk,direct
+HOST-SUFFIX,blogspot.fi,direct
+HOST-SUFFIX,blogspot.fr,direct
+HOST-SUFFIX,blogspot.gr,direct
+HOST-SUFFIX,blogspot.hk,direct
+HOST-SUFFIX,blogspot.hr,direct
+HOST-SUFFIX,blogspot.hu,direct
+HOST-SUFFIX,blogspot.ie,direct
+HOST-SUFFIX,blogspot.in,direct
+HOST-SUFFIX,blogspot.is,direct
+HOST-SUFFIX,blogspot.it,direct
+HOST-SUFFIX,blogspot.jp,direct
+HOST-SUFFIX,blogspot.kr,direct
+HOST-SUFFIX,blogspot.li,direct
+HOST-SUFFIX,blogspot.lt,direct
+HOST-SUFFIX,blogspot.lu,direct
+HOST-SUFFIX,blogspot.md,direct
+HOST-SUFFIX,blogspot.mk,direct
+HOST-SUFFIX,blogspot.mx,direct
+HOST-SUFFIX,blogspot.my,direct
+HOST-SUFFIX,blogspot.nl,direct
+HOST-SUFFIX,blogspot.no,direct
+HOST-SUFFIX,blogspot.pe,direct
+HOST-SUFFIX,blogspot.pt,direct
+HOST-SUFFIX,blogspot.qa,direct
+HOST-SUFFIX,blogspot.re,direct
+HOST-SUFFIX,blogspot.ro,direct
+HOST-SUFFIX,blogspot.rs,direct
+HOST-SUFFIX,blogspot.ru,direct
+HOST-SUFFIX,blogspot.se,direct
+HOST-SUFFIX,blogspot.sg,direct
+HOST-SUFFIX,blogspot.si,direct
+HOST-SUFFIX,blogspot.sk,direct
+HOST-SUFFIX,blogspot.sn,direct
+HOST-SUFFIX,blogspot.td,direct
+HOST-SUFFIX,blogspot.tw,direct
+HOST-SUFFIX,blogspot.ug,direct
+HOST-SUFFIX,blogspot.vn,direct
+HOST-SUFFIX,brocaproject.com,direct
+HOST-SUFFIX,brotli.org,direct
+HOST-SUFFIX,bumpshare.com,direct
+HOST-SUFFIX,bumptop.ca,direct
+HOST-SUFFIX,bumptop.com,direct
+HOST-SUFFIX,bumptop.net,direct
+HOST-SUFFIX,bumptop.org,direct
+HOST-SUFFIX,bumptunes.com,direct
+HOST-SUFFIX,c.gle,direct
+HOST-SUFFIX,campuslondon.com,direct
+HOST-SUFFIX,capitalg.com,direct
+HOST-SUFFIX,certificate-transparency.dev,direct
+HOST-SUFFIX,certificate-transparency.org,direct
+HOST-SUFFIX,charlestonroadregistry.com,direct
+HOST-SUFFIX,chat.gle,direct
+HOST-SUFFIX,chrome.com,direct
+HOST-SUFFIX,chromebook.com,direct
+HOST-SUFFIX,chromecast.com,direct
+HOST-SUFFIX,chromeexperiments.com,direct
+HOST-SUFFIX,chromeos.dev,direct
+HOST-SUFFIX,chromercise.com,direct
+HOST-SUFFIX,chromestatus.com,direct
+HOST-SUFFIX,chromium.org,direct
+HOST-SUFFIX,chronicle.security,direct
+HOST-SUFFIX,chroniclesec.com,direct
+HOST-SUFFIX,clickserve.cc-dt.com,direct
+HOST-SUFFIX,clickserver.googleads.com,direct
+HOST-SUFFIX,cloudburstresearch.com,direct
+HOST-SUFFIX,cloudfunctions.net,direct
+HOST-SUFFIX,cloudproxy.app,direct
+HOST-SUFFIX,cloudrobotics.com,direct
+HOST-SUFFIX,cobrasearch.com,direct
+HOST-SUFFIX,codespot.com,direct
+HOST-SUFFIX,conscrypt.com,direct
+HOST-SUFFIX,conscrypt.org,direct
+HOST-SUFFIX,cookiechoices.org,direct
+HOST-SUFFIX,coova.com,direct
+HOST-SUFFIX,coova.net,direct
+HOST-SUFFIX,coova.org,direct
+HOST-SUFFIX,crashlytics.com,direct
+HOST-SUFFIX,crbug.com,direct
+HOST-SUFFIX,creativelab5.com,direct
+HOST-SUFFIX,crossmediapanel.com,direct
+HOST-SUFFIX,crr.com,direct
+HOST-SUFFIX,crrev.com,direct
+HOST-SUFFIX,cs4hs.com,direct
+HOST-SUFFIX,dart.dev,direct
+HOST-SUFFIX,dartlang.org,direct
+HOST-SUFFIX,dartpad.dev,direct
+HOST-SUFFIX,dartsearch-cn.net,direct
+HOST-SUFFIX,dartsearch.net,direct
+HOST-SUFFIX,data-vocabulary.org,direct
+HOST-SUFFIX,dataliberation.org,direct
+HOST-SUFFIX,debug.com,direct
+HOST-SUFFIX,debugproject.com,direct
+HOST-SUFFIX,deja.com,direct
+HOST-SUFFIX,deps.dev,direct
+HOST-SUFFIX,deps.info,direct
+HOST-SUFFIX,devsitetest.how,direct
+HOST-SUFFIX,dialogflow.com,direct
+HOST-SUFFIX,digisfera.com,direct
+HOST-SUFFIX,digitalassetlinks.org,direct
+HOST-SUFFIX,digitalattackmap.com,direct
+HOST-SUFFIX,doubleclick-cn.net,direct
+HOST-SUFFIX,doubleclick.com,direct
+HOST-SUFFIX,doubleclick.net,direct
+HOST-SUFFIX,episodic.com,direct
+HOST-SUFFIX,fastlane.ci,direct
+HOST-SUFFIX,fastlane.tools,direct
+HOST-SUFFIX,feedburner.com,direct
+HOST-SUFFIX,fflick.com,direct
+HOST-SUFFIX,financeleadsonline.com,direct
+HOST-SUFFIX,firebaseapp.com,direct
+HOST-SUFFIX,firebaseio.com,direct
+HOST-SUFFIX,flutter.dev,direct
+HOST-SUFFIX,flutterapp.com,direct
+HOST-SUFFIX,foofle.com,direct
+HOST-SUFFIX,froogle.com,direct
+HOST-SUFFIX,fuchsia.dev,direct
+HOST-SUFFIX,g-tun.com,direct
+HOST-SUFFIX,g.cn,direct
+HOST-SUFFIX,g.co,direct
+HOST-SUFFIX,g.dev,direct
+HOST-SUFFIX,g.page,direct
+HOST-SUFFIX,gateway.dev,direct
+HOST-SUFFIX,gcp.gvt2.com,direct
+HOST-SUFFIX,gcr.io,direct
+HOST-SUFFIX,gerritcodereview.com,direct
+HOST-SUFFIX,get.app,direct
+HOST-SUFFIX,get.dev,direct
+HOST-SUFFIX,get.how,direct
+HOST-SUFFIX,get.page,direct
+HOST-SUFFIX,getbumptop.com,direct
+HOST-SUFFIX,getmdl.io,direct
+HOST-SUFFIX,getoutline.org,direct
+HOST-SUFFIX,ggoogle.com,direct
+HOST-SUFFIX,gipscorp.com,direct
+HOST-SUFFIX,gkecnapps.cn,direct
+HOST-SUFFIX,globaledu.org,direct
+HOST-SUFFIX,gmail.com,direct
+HOST-SUFFIX,gmodules.com,direct
+HOST-SUFFIX,go-lang.com,direct
+HOST-SUFFIX,go-lang.net,direct
+HOST-SUFFIX,go-lang.org,direct
+HOST-SUFFIX,go.dev,direct
+HOST-SUFFIX,godoc.org,direct
+HOST-SUFFIX,gogle.com,direct
+HOST-SUFFIX,gogole.com,direct
+HOST-SUFFIX,golang.com,direct
+HOST-SUFFIX,golang.net,direct
+HOST-SUFFIX,golang.org,direct
+HOST-SUFFIX,gonglchuangl.net,direct
+HOST-SUFFIX,gongyichuangyi.net,direct
+HOST-SUFFIX,goo.gl,direct
+HOST-SUFFIX,googel.com,direct
+HOST-SUFFIX,googil.com,direct
+HOST-SUFFIX,googl.com,direct
+HOST-SUFFIX,google-analytics-cn.com,direct
+HOST-SUFFIX,google-analytics.com,direct
+HOST-SUFFIX,google-syndication.com,direct
+HOST-SUFFIX,google.ad,direct
+HOST-SUFFIX,google.ae,direct
+HOST-SUFFIX,google.al,direct
+HOST-SUFFIX,google.am,direct
+HOST-SUFFIX,google.as,direct
+HOST-SUFFIX,google.at,direct
+HOST-SUFFIX,google.az,direct
+HOST-SUFFIX,google.ba,direct
+HOST-SUFFIX,google.be,direct
+HOST-SUFFIX,google.berlin,direct
+HOST-SUFFIX,google.bf,direct
+HOST-SUFFIX,google.bg,direct
+HOST-SUFFIX,google.bi,direct
+HOST-SUFFIX,google.bj,direct
+HOST-SUFFIX,google.bs,direct
+HOST-SUFFIX,google.bt,direct
+HOST-SUFFIX,google.by,direct
+HOST-SUFFIX,google.ca,direct
+HOST-SUFFIX,google.cat,direct
+HOST-SUFFIX,google.cd,direct
+HOST-SUFFIX,google.cf,direct
+HOST-SUFFIX,google.cg,direct
+HOST-SUFFIX,google.ch,direct
+HOST-SUFFIX,google.ci,direct
+HOST-SUFFIX,google.cl,direct
+HOST-SUFFIX,google.cm,direct
+HOST-SUFFIX,google.cn,direct
+HOST-SUFFIX,google.co.ao,direct
+HOST-SUFFIX,google.co.bw,direct
+HOST-SUFFIX,google.co.ck,direct
+HOST-SUFFIX,google.co.cr,direct
+HOST-SUFFIX,google.co.id,direct
+HOST-SUFFIX,google.co.il,direct
+HOST-SUFFIX,google.co.in,direct
+HOST-SUFFIX,google.co.jp,direct
+HOST-SUFFIX,google.co.ke,direct
+HOST-SUFFIX,google.co.kr,direct
+HOST-SUFFIX,google.co.ls,direct
+HOST-SUFFIX,google.co.ma,direct
+HOST-SUFFIX,google.co.mz,direct
+HOST-SUFFIX,google.co.nz,direct
+HOST-SUFFIX,google.co.th,direct
+HOST-SUFFIX,google.co.tz,direct
+HOST-SUFFIX,google.co.ug,direct
+HOST-SUFFIX,google.co.uk,direct
+HOST-SUFFIX,google.co.uz,direct
+HOST-SUFFIX,google.co.ve,direct
+HOST-SUFFIX,google.co.vi,direct
+HOST-SUFFIX,google.co.za,direct
+HOST-SUFFIX,google.co.zm,direct
+HOST-SUFFIX,google.co.zw,direct
+HOST-SUFFIX,google.com,direct
+HOST-SUFFIX,google.com.af,direct
+HOST-SUFFIX,google.com.ag,direct
+HOST-SUFFIX,google.com.ai,direct
+HOST-SUFFIX,google.com.ar,direct
+HOST-SUFFIX,google.com.au,direct
+HOST-SUFFIX,google.com.bd,direct
+HOST-SUFFIX,google.com.bh,direct
+HOST-SUFFIX,google.com.bn,direct
+HOST-SUFFIX,google.com.bo,direct
+HOST-SUFFIX,google.com.br,direct
+HOST-SUFFIX,google.com.bz,direct
+HOST-SUFFIX,google.com.co,direct
+HOST-SUFFIX,google.com.cu,direct
+HOST-SUFFIX,google.com.cy,direct
+HOST-SUFFIX,google.com.do,direct
+HOST-SUFFIX,google.com.ec,direct
+HOST-SUFFIX,google.com.eg,direct
+HOST-SUFFIX,google.com.et,direct
+HOST-SUFFIX,google.com.fj,direct
+HOST-SUFFIX,google.com.gh,direct
+HOST-SUFFIX,google.com.gi,direct
+HOST-SUFFIX,google.com.gt,direct
+HOST-SUFFIX,google.com.hk,direct
+HOST-SUFFIX,google.com.jm,direct
+HOST-SUFFIX,google.com.kh,direct
+HOST-SUFFIX,google.com.kw,direct
+HOST-SUFFIX,google.com.lb,direct
+HOST-SUFFIX,google.com.ly,direct
+HOST-SUFFIX,google.com.mm,direct
+HOST-SUFFIX,google.com.mt,direct
+HOST-SUFFIX,google.com.mx,direct
+HOST-SUFFIX,google.com.my,direct
+HOST-SUFFIX,google.com.na,direct
+HOST-SUFFIX,google.com.ng,direct
+HOST-SUFFIX,google.com.ni,direct
+HOST-SUFFIX,google.com.np,direct
+HOST-SUFFIX,google.com.om,direct
+HOST-SUFFIX,google.com.pa,direct
+HOST-SUFFIX,google.com.pe,direct
+HOST-SUFFIX,google.com.pg,direct
+HOST-SUFFIX,google.com.ph,direct
+HOST-SUFFIX,google.com.pk,direct
+HOST-SUFFIX,google.com.pr,direct
+HOST-SUFFIX,google.com.py,direct
+HOST-SUFFIX,google.com.qa,direct
+HOST-SUFFIX,google.com.sa,direct
+HOST-SUFFIX,google.com.sb,direct
+HOST-SUFFIX,google.com.sg,direct
+HOST-SUFFIX,google.com.sl,direct
+HOST-SUFFIX,google.com.sv,direct
+HOST-SUFFIX,google.com.tj,direct
+HOST-SUFFIX,google.com.tr,direct
+HOST-SUFFIX,google.com.tw,direct
+HOST-SUFFIX,google.com.ua,direct
+HOST-SUFFIX,google.com.uy,direct
+HOST-SUFFIX,google.com.vc,direct
+HOST-SUFFIX,google.com.vn,direct
+HOST-SUFFIX,google.cv,direct
+HOST-SUFFIX,google.cz,direct
+HOST-SUFFIX,google.de,direct
+HOST-SUFFIX,google.dev,direct
+HOST-SUFFIX,google.dj,direct
+HOST-SUFFIX,google.dk,direct
+HOST-SUFFIX,google.dm,direct
+HOST-SUFFIX,google.dz,direct
+HOST-SUFFIX,google.ee,direct
+HOST-SUFFIX,google.es,direct
+HOST-SUFFIX,google.fi,direct
+HOST-SUFFIX,google.fm,direct
+HOST-SUFFIX,google.fr,direct
+HOST-SUFFIX,google.ga,direct
+HOST-SUFFIX,google.ge,direct
+HOST-SUFFIX,google.gg,direct
+HOST-SUFFIX,google.gl,direct
+HOST-SUFFIX,google.gm,direct
+HOST-SUFFIX,google.gr,direct
+HOST-SUFFIX,google.gy,direct
+HOST-SUFFIX,google.hn,direct
+HOST-SUFFIX,google.hr,direct
+HOST-SUFFIX,google.ht,direct
+HOST-SUFFIX,google.hu,direct
+HOST-SUFFIX,google.ie,direct
+HOST-SUFFIX,google.im,direct
+HOST-SUFFIX,google.iq,direct
+HOST-SUFFIX,google.is,direct
+HOST-SUFFIX,google.it,direct
+HOST-SUFFIX,google.je,direct
+HOST-SUFFIX,google.jo,direct
+HOST-SUFFIX,google.kg,direct
+HOST-SUFFIX,google.ki,direct
+HOST-SUFFIX,google.kz,direct
+HOST-SUFFIX,google.la,direct
+HOST-SUFFIX,google.li,direct
+HOST-SUFFIX,google.lk,direct
+HOST-SUFFIX,google.lt,direct
+HOST-SUFFIX,google.lu,direct
+HOST-SUFFIX,google.lv,direct
+HOST-SUFFIX,google.md,direct
+HOST-SUFFIX,google.me,direct
+HOST-SUFFIX,google.mg,direct
+HOST-SUFFIX,google.mk,direct
+HOST-SUFFIX,google.ml,direct
+HOST-SUFFIX,google.mn,direct
+HOST-SUFFIX,google.ms,direct
+HOST-SUFFIX,google.mu,direct
+HOST-SUFFIX,google.mv,direct
+HOST-SUFFIX,google.mw,direct
+HOST-SUFFIX,google.ne,direct
+HOST-SUFFIX,google.net,direct
+HOST-SUFFIX,google.nl,direct
+HOST-SUFFIX,google.no,direct
+HOST-SUFFIX,google.nr,direct
+HOST-SUFFIX,google.nu,direct
+HOST-SUFFIX,google.org,direct
+HOST-SUFFIX,google.pl,direct
+HOST-SUFFIX,google.pn,direct
+HOST-SUFFIX,google.ps,direct
+HOST-SUFFIX,google.pt,direct
+HOST-SUFFIX,google.ro,direct
+HOST-SUFFIX,google.rs,direct
+HOST-SUFFIX,google.ru,direct
+HOST-SUFFIX,google.rw,direct
+HOST-SUFFIX,google.sc,direct
+HOST-SUFFIX,google.se,direct
+HOST-SUFFIX,google.sh,direct
+HOST-SUFFIX,google.si,direct
+HOST-SUFFIX,google.sk,direct
+HOST-SUFFIX,google.sm,direct
+HOST-SUFFIX,google.sn,direct
+HOST-SUFFIX,google.so,direct
+HOST-SUFFIX,google.sr,direct
+HOST-SUFFIX,google.st,direct
+HOST-SUFFIX,google.td,direct
+HOST-SUFFIX,google.tg,direct
+HOST-SUFFIX,google.tl,direct
+HOST-SUFFIX,google.tm,direct
+HOST-SUFFIX,google.tn,direct
+HOST-SUFFIX,google.to,direct
+HOST-SUFFIX,google.tt,direct
+HOST-SUFFIX,google.ventures,direct
+HOST-SUFFIX,google.vg,direct
+HOST-SUFFIX,google.vu,direct
+HOST-SUFFIX,google.ws,direct
+HOST-SUFFIX,googleacquisitionmigration.com,direct
+HOST-SUFFIX,googleadapis.com,direct
+HOST-SUFFIX,googleadservices-cn.com,direct
+HOST-SUFFIX,googleadservices.com,direct
+HOST-SUFFIX,googleanalytics.com,direct
+HOST-SUFFIX,googleapis-cn.com,direct
+HOST-SUFFIX,googleapis.cn,direct
+HOST-SUFFIX,googleapis.com,direct
+HOST-SUFFIX,googleapps-cn.com,direct
+HOST-SUFFIX,googleapps.com,direct
+HOST-SUFFIX,googlearth.com,direct
+HOST-SUFFIX,googleblog.com,direct
+HOST-SUFFIX,googlebot.com,direct
+HOST-SUFFIX,googlecapital.com,direct
+HOST-SUFFIX,googlecert.net,direct
+HOST-SUFFIX,googlecnapps.cn,direct
+HOST-SUFFIX,googlecode.com,direct
+HOST-SUFFIX,googlecommerce.com,direct
+HOST-SUFFIX,googlecompare.co.uk,direct
+HOST-SUFFIX,googledanmark.com,direct
+HOST-SUFFIX,googledomains.com,direct
+HOST-SUFFIX,googlee.com,direct
+HOST-SUFFIX,googleearth.com,direct
+HOST-SUFFIX,googlefiber.com,direct
+HOST-SUFFIX,googlefiber.net,direct
+HOST-SUFFIX,googlefinland.com,direct
+HOST-SUFFIX,googleflights-cn.net,direct
+HOST-SUFFIX,googlemail.com,direct
+HOST-SUFFIX,googlemaps.com,direct
+HOST-SUFFIX,googlemashups.com,direct
+HOST-SUFFIX,googleoptimize-cn.com,direct
+HOST-SUFFIX,googleoptimize.com,direct
+HOST-SUFFIX,googlepagecreator.com,direct
+HOST-SUFFIX,googlephotos.com,direct
+HOST-SUFFIX,googleplay.com,direct
+HOST-SUFFIX,googleplus.com,direct
+HOST-SUFFIX,googlescholar.com,direct
+HOST-SUFFIX,googlesource.com,direct
+HOST-SUFFIX,googlestore.com,direct
+HOST-SUFFIX,googlesverige.com,direct
+HOST-SUFFIX,googlesyndication-cn.com,direct
+HOST-SUFFIX,googlesyndication.com,direct
+HOST-SUFFIX,googletagmanager-cn.com,direct
+HOST-SUFFIX,googletagmanager.com,direct
+HOST-SUFFIX,googletagservices-cn.com,direct
+HOST-SUFFIX,googletagservices.com,direct
+HOST-SUFFIX,googletraveladservices-cn.com,direct
+HOST-SUFFIX,googletraveladservices.com,direct
+HOST-SUFFIX,googlevads-cn.com,direct
+HOST-SUFFIX,googleventures.com,direct
+HOST-SUFFIX,googlr.com,direct
+HOST-SUFFIX,goolge.com,direct
+HOST-SUFFIX,gooogle.com,direct
+HOST-SUFFIX,gridaware.app,direct
+HOST-SUFFIX,gsrc.io,direct
+HOST-SUFFIX,gstatic-cn.com,direct
+HOST-SUFFIX,gstatic.cn,direct
+HOST-SUFFIX,gstatic.com,direct
+HOST-SUFFIX,gstaticcnapps.cn,direct
+HOST-SUFFIX,gsuite.com,direct
+HOST-SUFFIX,gv.com,direct
+HOST-SUFFIX,gvt0.com,direct
+HOST-SUFFIX,gvt1-cn.com,direct
+HOST-SUFFIX,gvt2-cn.com,direct
+HOST-SUFFIX,gvt3.com,direct
+HOST-SUFFIX,gvt5.com,direct
+HOST-SUFFIX,gvt6.com,direct
+HOST-SUFFIX,gvt7.com,direct
+HOST-SUFFIX,gvt9.com,direct
+HOST-SUFFIX,gwtproject.org,direct
+HOST-SUFFIX,hdrplusdata.org,direct
+HOST-SUFFIX,hey.gle,direct
+HOST-SUFFIX,hindiweb.com,direct
+HOST-SUFFIX,howtogetmo.co.uk,direct
+HOST-SUFFIX,html5rocks.com,direct
+HOST-SUFFIX,hwgo.com,direct
+HOST-SUFFIX,iam.soy,direct
+HOST-SUFFIX,iamremarkable.org,direct
+HOST-SUFFIX,igoogle.com,direct
+HOST-SUFFIX,impermium.com,direct
+HOST-SUFFIX,itasoftware.com,direct
+HOST-SUFFIX,j2objc.org,direct
+HOST-SUFFIX,jibemobile.com,direct
+HOST-SUFFIX,kaggle.com,direct
+HOST-SUFFIX,kaggle.io,direct
+HOST-SUFFIX,keyhole.com,direct
+HOST-SUFFIX,keytransparency.com,direct
+HOST-SUFFIX,keytransparency.foo,direct
+HOST-SUFFIX,keytransparency.org,direct
+HOST-SUFFIX,lanternal.com,direct
+HOST-SUFFIX,like.com,direct
+HOST-SUFFIX,madewithcode.com,direct
+HOST-SUFFIX,material.io,direct
+HOST-SUFFIX,mdialog.com,direct
+HOST-SUFFIX,meet.new,direct
+HOST-SUFFIX,mfg-inspector.com,direct
+HOST-SUFFIX,mobileview.page,direct
+HOST-SUFFIX,moodstocks.com,direct
+HOST-SUFFIX,near.by,direct
+HOST-SUFFIX,nest.com,direct
+HOST-SUFFIX,neverware.com,direct
+HOST-SUFFIX,nomulus.foo,direct
+HOST-SUFFIX,oasisfeng.com,direct
+HOST-SUFFIX,oauthz.com,direct
+HOST-SUFFIX,ok.gle,direct
+HOST-SUFFIX,on.here,direct
+HOST-SUFFIX,on2.com,direct
+HOST-SUFFIX,onefifteen.net,direct
+HOST-SUFFIX,onefifteen.org,direct
+HOST-SUFFIX,oneworldmanystories.com,direct
+HOST-SUFFIX,opensourceinsight.dev,direct
+HOST-SUFFIX,opensourceinsights.dev,direct
+HOST-SUFFIX,openthread.io,direct
+HOST-SUFFIX,openweave.io,direct
+HOST-SUFFIX,orbitera.com,direct
+HOST-SUFFIX,page.link,direct
+HOST-SUFFIX,pagespeedmobilizer.com,direct
+HOST-SUFFIX,pageview.mobi,direct
+HOST-SUFFIX,panoramio.com,direct
+HOST-SUFFIX,partylikeits1986.org,direct
+HOST-SUFFIX,paxlicense.org,direct
+HOST-SUFFIX,picasa.com,direct
+HOST-SUFFIX,picasaweb.com,direct
+HOST-SUFFIX,picasaweb.net,direct
+HOST-SUFFIX,picasaweb.org,direct
+HOST-SUFFIX,picnik.com,direct
+HOST-SUFFIX,pittpatt.com,direct
+HOST-SUFFIX,pixate.com,direct
+HOST-SUFFIX,pki.goog,direct
+HOST-SUFFIX,plus.codes,direct
+HOST-SUFFIX,polymer-project.org,direct
+HOST-SUFFIX,polymerproject.org,direct
+HOST-SUFFIX,postini.com,direct
+HOST-SUFFIX,privacysandbox.com,direct
+HOST-SUFFIX,prod-controlbe.floonet.goog,direct
+HOST-SUFFIX,prod-databe.floonet.goog,direct
+HOST-SUFFIX,prod.databe.floonet.goog,direct
+HOST-SUFFIX,projectara.com,direct
+HOST-SUFFIX,projectbaseline.com,direct
+HOST-SUFFIX,publishproxy.com,direct
+HOST-SUFFIX,qiao-cn.com,direct
+HOST-SUFFIX,qpx.googleflights.net,direct
+HOST-SUFFIX,questvisual.com,direct
+HOST-SUFFIX,quickoffice.com,direct
+HOST-SUFFIX,quiksee.com,direct
+HOST-SUFFIX,recaptcha-cn.net,direct
+HOST-SUFFIX,recaptcha.net,direct
+HOST-SUFFIX,redhotlabs.com,direct
+HOST-SUFFIX,redirector.gcpcdn.gvt1.com,direct
+HOST-SUFFIX,redirector.gvt1.com,direct
+HOST-SUFFIX,redirector.offline-maps.gvt1.com,direct
+HOST-SUFFIX,redirector.snap.gvt1.com,direct
+HOST-SUFFIX,registry.google,direct
+HOST-SUFFIX,revolv.com,direct
+HOST-SUFFIX,ridepenguin.com,direct
+HOST-SUFFIX,run.app,direct
+HOST-SUFFIX,savethedate.foo,direct
+HOST-SUFFIX,saynow.com,direct
+HOST-SUFFIX,schema.org,direct
+HOST-SUFFIX,schemer.com,direct
+HOST-SUFFIX,screenwisetrends.com,direct
+HOST-SUFFIX,screenwisetrendspanel.com,direct
+HOST-SUFFIX,shattered.io,direct
+HOST-SUFFIX,snapseed.com,direct
+HOST-SUFFIX,solveforx.com,direct
+HOST-SUFFIX,stadia.dev,direct
+HOST-SUFFIX,staging-controlbe.floonet.goog,direct
+HOST-SUFFIX,staging-databe.floonet.goog,direct
+HOST-SUFFIX,staging.databe.floonet.goog,direct
+HOST-SUFFIX,stcroixmosquito.com,direct
+HOST-SUFFIX,stcroixmosquitoproject.com,direct
+HOST-SUFFIX,studywatchbyverily.com,direct
+HOST-SUFFIX,studywatchbyverily.org,direct
+HOST-SUFFIX,stxmosquito.com,direct
+HOST-SUFFIX,stxmosquitoproject.com,direct
+HOST-SUFFIX,stxmosquitoproject.net,direct
+HOST-SUFFIX,stxmosquitoproject.org,direct
+HOST-SUFFIX,synergyse.com,direct
+HOST-SUFFIX,teachparentstech.org,direct
+HOST-SUFFIX,tensorflow.org,direct
+HOST-SUFFIX,tfhub.dev,direct
+HOST-SUFFIX,thecleversense.com,direct
+HOST-SUFFIX,thegooglestore.com,direct
+HOST-SUFFIX,thinkquarterly.co.uk,direct
+HOST-SUFFIX,thinkquarterly.com,direct
+HOST-SUFFIX,thinkwithgoogle.com,direct
+HOST-SUFFIX,tiltbrush.com,direct
+HOST-SUFFIX,txcloud.net,direct
+HOST-SUFFIX,txvia.com,direct
+HOST-SUFFIX,unfiltered.news,direct
+HOST-SUFFIX,urchin.com,direct
+HOST-SUFFIX,useplannr.com,direct
+HOST-SUFFIX,usvimosquito.com,direct
+HOST-SUFFIX,usvimosquitoproject.com,direct
+HOST-SUFFIX,v8.dev,direct
+HOST-SUFFIX,v8project.org,direct
+HOST-SUFFIX,velostrata.com,direct
+HOST-SUFFIX,verily.com,direct
+HOST-SUFFIX,verilylifesciences.com,direct
+HOST-SUFFIX,verilystudyhub.com,direct
+HOST-SUFFIX,verilystudywatch.com,direct
+HOST-SUFFIX,verilystudywatch.org,direct
+HOST-SUFFIX,wallet.com,direct
+HOST-SUFFIX,waveprotocol.org,direct
+HOST-SUFFIX,waymo.com,direct
+HOST-SUFFIX,waze.com,direct
+HOST-SUFFIX,web.app,direct
+HOST-SUFFIX,web.dev,direct
+HOST-SUFFIX,webappfieldguide.com,direct
+HOST-SUFFIX,webmproject.org,direct
+HOST-SUFFIX,webpkgcache.com,direct
+HOST-SUFFIX,webrtc.org,direct
+HOST-SUFFIX,weltweitwachsen.de,direct
+HOST-SUFFIX,whatbrowser.org,direct
+HOST-SUFFIX,widevine.com,direct
+HOST-SUFFIX,withgoogle.com,direct
+HOST-SUFFIX,womenwill.com,direct
+HOST-SUFFIX,womenwill.com.br,direct
+HOST-SUFFIX,womenwill.id,direct
+HOST-SUFFIX,womenwill.in,direct
+HOST-SUFFIX,womenwill.mx,direct
+HOST-SUFFIX,www.destinationurl.com,direct
+HOST-SUFFIX,www.pxcc.com,direct
+HOST-SUFFIX,x.company,direct
+HOST-SUFFIX,x.team,direct
+HOST-SUFFIX,xn--9kr7l.com,direct
+HOST-SUFFIX,xn--9trs65b.com,direct
+HOST-SUFFIX,xn--flw351e.com,direct
+HOST-SUFFIX,xn--ggle-55da.com,direct
+HOST-SUFFIX,xn--gogl-0nd52e.com,direct
+HOST-SUFFIX,xn--gogl-1nd42e.com,direct
+HOST-SUFFIX,xn--ngstr-lra8j.com,direct
+HOST-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,direct
+HOST-SUFFIX,xplr.co,direct
+HOST-SUFFIX,zukunftswerkstatt.de,direct
+HOST-SUFFIX,zynamics.com,direct
+HOST-KEYWORD,appspot,direct
+HOST-KEYWORD,blogspot,direct
+HOST-KEYWORD,gmail,direct
+HOST-KEYWORD,google,direct
+HOST-KEYWORD,recaptcha,direct
+IP-CIDR,172.110.32.0/21,direct
+IP-CIDR,173.194.0.0/16,direct
+IP-CIDR,216.73.80.0/20,direct
+IP-CIDR,74.125.0.0/16,direct
+IP6-CIDR,2620:120:e000::/40,direct

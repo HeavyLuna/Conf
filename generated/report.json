@@ -1,0 +1,2856 @@
+{
+  "files": {
+    "AISuite.list": {
+      "DOMAIN": {
+        "deduplicated": 71,
+        "raw": 71,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 71,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 71,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 71,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 99,
+        "raw": 99,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 99,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 99,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 99,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 23,
+        "raw": 23,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 23,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 23,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 23,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      }
+    },
+    "Apple.list": {
+      "DOMAIN": {
+        "deduplicated": 115,
+        "raw": 124,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 115,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 115,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 115,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 7,
+        "raw": 9,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 7,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 7,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 7,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 1236,
+        "raw": 1299,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1236,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1236,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1236,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 10,
+        "raw": 10,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 10,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 10,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 10,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 3,
+        "raw": 3,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 3,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 3,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 3,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 13,
+        "raw": 17,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,Music",
+              "PROCESS-NAME,TV",
+              "PROCESS-NAME,LookupViewService"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 13
+            },
+            "skipped": 13
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 13,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,Music",
+              "PROCESS-NAME,TV",
+              "PROCESS-NAME,LookupViewService"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 13
+            },
+            "skipped": 13
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 23,
+        "raw": 31,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,Music*",
+              "USER-AGENT,AppleTV*",
+              "USER-AGENT,com.apple.tv*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 23
+            },
+            "skipped": 23
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,Music*",
+              "USER-AGENT,AppleTV*",
+              "USER-AGENT,com.apple.tv*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 23
+            },
+            "skipped": 23
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,Music*",
+              "USER-AGENT,AppleTV*",
+              "USER-AGENT,com.apple.tv*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 23
+            },
+            "skipped": 23
+          }
+        }
+      }
+    },
+    "Game.list": {
+      "DOMAIN": {
+        "deduplicated": 75,
+        "raw": 94,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 75,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 75,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 75,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 5,
+        "raw": 8,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 685,
+        "raw": 1242,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 685,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 685,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 685,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 86,
+        "raw": 191,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 86,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 86,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 86,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,Roblox*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,Roblox*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,Roblox*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          }
+        }
+      }
+    },
+    "Global.list": {
+      "DOMAIN": {
+        "deduplicated": 174,
+        "raw": 174,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 174,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 174,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 174,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 41,
+        "raw": 93,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 41,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 41,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 41,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 5136,
+        "raw": 5366,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 5136,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 5136,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 5136,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-ASN": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "IP-ASN,32934,no-resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "IP-ASN,32934,no-resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN": 1
+            },
+            "skipped": 1
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 1878,
+        "raw": 2142,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1878,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1878,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1878,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 32,
+        "raw": 39,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 32,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 32,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 32,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 6,
+        "raw": 6,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,LastPass",
+              "PROCESS-NAME,com.amazon.avod.thirdpartyclient",
+              "PROCESS-NAME,mega.privacy.android.app"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 6
+            },
+            "skipped": 6
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,LastPass",
+              "PROCESS-NAME,com.amazon.avod.thirdpartyclient",
+              "PROCESS-NAME,mega.privacy.android.app"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 6
+            },
+            "skipped": 6
+          }
+        }
+      },
+      "URL-REGEX": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/www\\.amazon\\.com\\/(Amazon-Video|gp\\/video)\\/"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/www\\.amazon\\.com\\/(Amazon-Video|gp\\/video)\\/"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          },
+          "quanx": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/www\\.amazon\\.com\\/(Amazon-Video|gp\\/video)\\/"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 47,
+        "raw": 64,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,LastPass*",
+              "USER-AGENT,InstantVideo.US*",
+              "USER-AGENT,Prime%20Video*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 47
+            },
+            "skipped": 47
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,LastPass*",
+              "USER-AGENT,InstantVideo.US*",
+              "USER-AGENT,Prime%20Video*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 47
+            },
+            "skipped": 47
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,LastPass*",
+              "USER-AGENT,InstantVideo.US*",
+              "USER-AGENT,Prime%20Video*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 47
+            },
+            "skipped": 47
+          }
+        }
+      }
+    },
+    "GlobalCustom.list": {
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 4,
+        "raw": 4,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 4,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 4,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 4,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 20,
+        "raw": 20,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 20,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 20,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 20,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      }
+    },
+    "GlobalMedia.list": {
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 26,
+        "raw": 26,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 26,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 26,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 26,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 918,
+        "raw": 918,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 918,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 918,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 918,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 6,
+        "raw": 6,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 3,
+        "raw": 3,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,com.viu.pad",
+              "PROCESS-NAME,com.viu.phone",
+              "PROCESS-NAME,com.vuclip.viu"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 3
+            },
+            "skipped": 3
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 3,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,com.viu.pad",
+              "PROCESS-NAME,com.viu.phone",
+              "PROCESS-NAME,com.vuclip.viu"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 3
+            },
+            "skipped": 3
+          }
+        }
+      },
+      "URL-REGEX": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/www\\.amazon\\.com\\/(Amazon-Video|gp\\/video)\\/"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/www\\.amazon\\.com\\/(Amazon-Video|gp\\/video)\\/"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          },
+          "quanx": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/www\\.amazon\\.com\\/(Amazon-Video|gp\\/video)\\/"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 69,
+        "raw": 69,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,*Spotify*",
+              "USER-AGENT,AbemaTV*",
+              "USER-AGENT,All4*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 69
+            },
+            "skipped": 69
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,*Spotify*",
+              "USER-AGENT,AbemaTV*",
+              "USER-AGENT,All4*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 69
+            },
+            "skipped": 69
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,*Spotify*",
+              "USER-AGENT,AbemaTV*",
+              "USER-AGENT,All4*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 69
+            },
+            "skipped": 69
+          }
+        }
+      }
+    },
+    "Google.list": {
+      "DOMAIN": {
+        "deduplicated": 23,
+        "raw": 26,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 23,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 23,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 23,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 10,
+        "raw": 10,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 10,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 10,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 10,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 708,
+        "raw": 717,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 708,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 708,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 708,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 30,
+        "raw": 30,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 30,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 30,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 30,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 5,
+        "raw": 6,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,BackupandSync",
+              "PROCESS-NAME,com.android.vending",
+              "PROCESS-NAME,com.google.android.gms"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 5
+            },
+            "skipped": 5
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,BackupandSync",
+              "PROCESS-NAME,com.android.vending",
+              "PROCESS-NAME,com.google.android.gms"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 5
+            },
+            "skipped": 5
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 7,
+        "raw": 10,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*",
+              "USER-AGENT,*com.google.Drive*",
+              "USER-AGENT,Google.Drive*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 7
+            },
+            "skipped": 7
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*",
+              "USER-AGENT,*com.google.Drive*",
+              "USER-AGENT,Google.Drive*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 7
+            },
+            "skipped": 7
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*",
+              "USER-AGENT,*com.google.Drive*",
+              "USER-AGENT,Google.Drive*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 7
+            },
+            "skipped": 7
+          }
+        }
+      }
+    },
+    "HK.list": {
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 2,
+        "raw": 2,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      }
+    },
+    "Mainland.list": {
+      "DOMAIN": {
+        "deduplicated": 45,
+        "raw": 45,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 45,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 45,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 45,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 247,
+        "raw": 301,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 247,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 247,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 247,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 6186,
+        "raw": 6431,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 6186,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 6186,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 6186,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-ASN": {
+        "deduplicated": 1009,
+        "raw": 1012,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "IP-ASN,132203,no-resolve",
+              "IP-ASN,10111,no-resolve",
+              "IP-ASN,10206,no-resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN": 1009
+            },
+            "skipped": 1009
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1009,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "IP-ASN,132203,no-resolve",
+              "IP-ASN,10111,no-resolve",
+              "IP-ASN,10206,no-resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN": 1009
+            },
+            "skipped": 1009
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 17468,
+        "raw": 50759,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 17468,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 17468,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 17468,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 6889,
+        "raw": 21221,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 6889,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 6889,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 6889,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 12,
+        "raw": 41,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,com.xiaomi.mibrain.speech",
+              "PROCESS-NAME,com.zhiliaoapp.musically",
+              "PROCESS-NAME,Thunder"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 12
+            },
+            "skipped": 12
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 12,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,com.xiaomi.mibrain.speech",
+              "PROCESS-NAME,com.zhiliaoapp.musically",
+              "PROCESS-NAME,Thunder"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 12
+            },
+            "skipped": 12
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 65,
+        "raw": 297,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,TikTok*",
+              "USER-AGENT,%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C*",
+              "USER-AGENT,%E4%BA%AC%E4%B8%9C%E5%88%B0%E5%AE%B6*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 65
+            },
+            "skipped": 65
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,TikTok*",
+              "USER-AGENT,%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C*",
+              "USER-AGENT,%E4%BA%AC%E4%B8%9C%E5%88%B0%E5%AE%B6*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 65
+            },
+            "skipped": 65
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,TikTok*",
+              "USER-AGENT,%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C*",
+              "USER-AGENT,%E4%BA%AC%E4%B8%9C%E5%88%B0%E5%AE%B6*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 65
+            },
+            "skipped": 65
+          }
+        }
+      }
+    },
+    "MainlandCustom.list": {
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 7,
+        "raw": 7,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 7,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 7,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 7,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      }
+    },
+    "MainlandMedia.list": {
+      "DOMAIN": {
+        "deduplicated": 67,
+        "raw": 67,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 67,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 67,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 67,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 2,
+        "raw": 2,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 252,
+        "raw": 252,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 252,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 252,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 252,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 55,
+        "raw": 55,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 55,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 55,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 55,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 29,
+        "raw": 29,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 29,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 29,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 29,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 6,
+        "raw": 6,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,com.bilibili.app.blue",
+              "PROCESS-NAME,com.bilibili.app.in",
+              "PROCESS-NAME,com.bilibili.comic"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 6
+            },
+            "skipped": 6
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,com.bilibili.app.blue",
+              "PROCESS-NAME,com.bilibili.app.in",
+              "PROCESS-NAME,com.bilibili.comic"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 6
+            },
+            "skipped": 6
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 35,
+        "raw": 35,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,*bili*",
+              "USER-AGENT,Bilibili*",
+              "USER-AGENT,bili*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 35
+            },
+            "skipped": 35
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,*bili*",
+              "USER-AGENT,Bilibili*",
+              "USER-AGENT,bili*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 35
+            },
+            "skipped": 35
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,*bili*",
+              "USER-AGENT,Bilibili*",
+              "USER-AGENT,bili*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 35
+            },
+            "skipped": 35
+          }
+        }
+      }
+    },
+    "Microsoft.list": {
+      "DOMAIN": {
+        "deduplicated": 26,
+        "raw": 26,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 26,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 26,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 26,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 6,
+        "raw": 9,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 728,
+        "raw": 744,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 728,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 728,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 728,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-ASN": {
+        "deduplicated": 2,
+        "raw": 2,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "IP-ASN,14061,no-resolve",
+              "IP-ASN,20473,no-resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN": 2
+            },
+            "skipped": 2
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "IP-ASN,14061,no-resolve",
+              "IP-ASN,20473,no-resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN": 2
+            },
+            "skipped": 2
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 2,
+        "raw": 2,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 2,
+        "raw": 4,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,OneDrive",
+              "PROCESS-NAME,OneDriveUpdater"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 2
+            },
+            "skipped": 2
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,OneDrive",
+              "PROCESS-NAME,OneDriveUpdater"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 2
+            },
+            "skipped": 2
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 3,
+        "raw": 3,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,Microsoft*",
+              "USER-AGENT,OneDrive*",
+              "USER-AGENT,OneDriveiOSApp*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 3
+            },
+            "skipped": 3
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,Microsoft*",
+              "USER-AGENT,OneDrive*",
+              "USER-AGENT,OneDriveiOSApp*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 3
+            },
+            "skipped": 3
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,Microsoft*",
+              "USER-AGENT,OneDrive*",
+              "USER-AGENT,OneDriveiOSApp*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 3
+            },
+            "skipped": 3
+          }
+        }
+      }
+    },
+    "Other.list": {
+      "DOMAIN": {
+        "deduplicated": 472,
+        "raw": 480,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 472,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 472,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 472,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 16,
+        "raw": 16,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 16,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 16,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 16,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 788,
+        "raw": 1241,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 788,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 788,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 788,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-ASN": {
+        "deduplicated": 0,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 0,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 0,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 0,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 1986,
+        "raw": 3754,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1986,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1986,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1986,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 875,
+        "raw": 1401,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 875,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 875,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 875,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 2,
+        "raw": 13,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,Weiyun",
+              "PROCESS-NAME,qbittorrent"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 2
+            },
+            "skipped": 2
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,Weiyun",
+              "PROCESS-NAME,qbittorrent"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 2
+            },
+            "skipped": 2
+          }
+        }
+      },
+      "URL-REGEX": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "URL-REGEX,assets\\d+\\.xboxlive\\.(com|cn)"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [
+              "URL-REGEX,assets\\d+\\.xboxlive\\.(com|cn)"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          },
+          "quanx": {
+            "examples": [
+              "URL-REGEX,assets\\d+\\.xboxlive\\.(com|cn)"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 1
+            },
+            "skipped": 1
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 2,
+        "raw": 2,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,SpeedTest*",
+              "USER-AGENT,PayPal*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 2
+            },
+            "skipped": 2
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,SpeedTest*",
+              "USER-AGENT,PayPal*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 2
+            },
+            "skipped": 2
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,SpeedTest*",
+              "USER-AGENT,PayPal*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 2
+            },
+            "skipped": 2
+          }
+        }
+      }
+    },
+    "OtherDirect.list": {
+      "DOMAIN": {
+        "deduplicated": 304,
+        "raw": 308,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 304,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 304,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 304,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 36,
+        "raw": 36,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 36,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 36,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 36,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 336,
+        "raw": 336,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 336,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 336,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 336,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 256,
+        "raw": 472,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 256,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 256,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 256,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 19,
+        "raw": 34,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 19,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 19,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 19,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 36,
+        "raw": 36,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,BaiduNetdisk_mac",
+              "PROCESS-NAME,BitComet",
+              "PROCESS-NAME,ClashX"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 36
+            },
+            "skipped": 36
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 36,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,BaiduNetdisk_mac",
+              "PROCESS-NAME,BitComet",
+              "PROCESS-NAME,ClashX"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 36
+            },
+            "skipped": 36
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,%E8%BF%85%E9%9B%B7"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,%E8%BF%85%E9%9B%B7"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,%E8%BF%85%E9%9B%B7"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          }
+        }
+      }
+    },
+    "Reject.list": {
+      "AND": {
+        "deduplicated": 1,
+        "raw": 3,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: AND, USER-AGENT": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [
+              "AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          },
+          "quanx": {
+            "examples": [
+              "AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: AND, USER-AGENT": 1
+            },
+            "skipped": 1
+          }
+        }
+      },
+      "DOMAIN": {
+        "deduplicated": 256,
+        "raw": 257,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 256,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 256,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 256,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 283,
+        "raw": 754,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 283,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 283,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 283,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 121824,
+        "raw": 149116,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 121824,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 121824,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 121824,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 533,
+        "raw": 1271,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 533,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 533,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 533,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 4,
+        "raw": 12,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 4,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 4,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 4,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "URL-REGEX": {
+        "deduplicated": 21,
+        "raw": 37,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/cdn-1rtb\\.caiyunapp\\.com/creative/.*$",
+              "URL-REGEX,^https?:\\/\\/goblin\\.hupu\\.com/[^/]+/[^/]+\\/interfaceAd\\/",
+              "URL-REGEX,/\\d+/resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 21
+            },
+            "skipped": 21
+          },
+          "mihomo": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/cdn-1rtb\\.caiyunapp\\.com/creative/.*$",
+              "URL-REGEX,^https?:\\/\\/goblin\\.hupu\\.com/[^/]+/[^/]+\\/interfaceAd\\/",
+              "URL-REGEX,/\\d+/resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 21
+            },
+            "skipped": 21
+          },
+          "quanx": {
+            "examples": [
+              "URL-REGEX,^https?:\\/\\/cdn-1rtb\\.caiyunapp\\.com/creative/.*$",
+              "URL-REGEX,^https?:\\/\\/goblin\\.hupu\\.com/[^/]+/[^/]+\\/interfaceAd\\/",
+              "URL-REGEX,/\\d+/resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: URL-REGEX": 21
+            },
+            "skipped": 21
+          }
+        }
+      },
+      "USER-AGENT": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "USER-AGENT,AVOS*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [
+              "USER-AGENT,AVOS*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          },
+          "quanx": {
+            "examples": [
+              "USER-AGENT,AVOS*"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: USER-AGENT": 1
+            },
+            "skipped": 1
+          }
+        }
+      }
+    },
+    "SG.list": {
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 5,
+        "raw": 5,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      }
+    },
+    "Telegram.list": {
+      "DOMAIN": {
+        "deduplicated": 2,
+        "raw": 2,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 2,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 22,
+        "raw": 22,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 22,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 22,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 22,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-ASN": {
+        "deduplicated": 5,
+        "raw": 5,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "IP-ASN,211157,no-resolve",
+              "IP-ASN,44907,no-resolve",
+              "IP-ASN,59930,no-resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN": 5
+            },
+            "skipped": 5
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "IP-ASN,211157,no-resolve",
+              "IP-ASN,44907,no-resolve",
+              "IP-ASN,59930,no-resolve"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN": 5
+            },
+            "skipped": 5
+          }
+        }
+      },
+      "IP-CIDR": {
+        "deduplicated": 11,
+        "raw": 12,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 11,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 11,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 11,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "IP-CIDR6": {
+        "deduplicated": 6,
+        "raw": 8,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 6,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "OR": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "OR,((IP-ASN,44907,no-resolve),(IP-ASN,59930,no-resolve),(IP-ASN,62014,no-resolve),(IP-ASN,62041,no-resolve),(IP-ASN,211157,no-resolve))"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN, OR": 1
+            },
+            "skipped": 1
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "OR,((IP-ASN,44907,no-resolve),(IP-ASN,59930,no-resolve),(IP-ASN,62014,no-resolve),(IP-ASN,62041,no-resolve),(IP-ASN,211157,no-resolve))"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: IP-ASN, OR": 1
+            },
+            "skipped": 1
+          }
+        }
+      },
+      "PROCESS-NAME": {
+        "deduplicated": 5,
+        "raw": 5,
+        "targets": {
+          "flclash": {
+            "examples": [
+              "PROCESS-NAME,nekox.messenger",
+              "PROCESS-NAME,org.telegram.messenger",
+              "PROCESS-NAME,telegram-desktop"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 5
+            },
+            "skipped": 5
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 5,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [
+              "PROCESS-NAME,nekox.messenger",
+              "PROCESS-NAME,org.telegram.messenger",
+              "PROCESS-NAME,telegram-desktop"
+            ],
+            "output": 0,
+            "reasons": {
+              "unsupported: PROCESS-NAME": 5
+            },
+            "skipped": 5
+          }
+        }
+      }
+    },
+    "US.list": {
+      "DOMAIN": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 3,
+        "raw": 3,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 3,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 3,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 3,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 14,
+        "raw": 14,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 14,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 14,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 14,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      }
+    }
+  },
+  "limitations": {
+    "all": "Surge extended-matching and FINAL dns-failed are not reproduced. Device validation pending.",
+    "flclash": "Concord 0.9.7: ASN, process lookup and logical conditions withheld pending verification.",
+    "mihomo": "IP-ASN needs an ASN database; PROCESS-NAME needs OS process lookup and permissions.",
+    "quanx": "Bind direct placeholders via force-policy. Surge no-resolve is not emitted; verify DNS behavior."
+  },
+  "version": 1
+}

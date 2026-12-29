@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "target": "quanx",
+  "groups": {
+    "proxy": {
+      "name": "🚀 Proxy",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b",
+        "nodes"
+      ]
+    },
+    "nodes": {
+      "name": "🌐 Nodes",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ]
+    },
+    "hk": {
+      "name": "🇭🇰 HK",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "香港"
+    },
+    "us": {
+      "name": "🇺🇸 US",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "美国"
+    },
+    "sg": {
+      "name": "🇸🇬 SG",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "新加坡|狮城"
+    },
+    "jp": {
+      "name": "🇯🇵 JP",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "日本"
+    },
+    "mainland": {
+      "name": "🇨🇳 Mainland",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "global": {
+      "name": "🌏 Global",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "reject": {
+      "name": "Reject (Group)",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "REJECT"
+      ]
+    },
+    "global_media": {
+      "name": "Global Media",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "mainland_media": {
+      "name": "Mainland Media",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "game": {
+      "name": "Game",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "telegram": {
+      "name": "Telegram",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "microsoft": {
+      "name": "Microsoft",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "apple": {
+      "name": "Apple",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "google": {
+      "name": "Google",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "ai": {
+      "name": "AI Suite",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "other": {
+      "name": "Other",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    }
+  },
+  "rules": [
+    "final,Other"
+  ],
+  "settings": {
+    "general": {
+      "ipv6": false,
+      "mode": "rule",
+      "log-level": "info"
+    },
+    "features": {
+      "mitm": false,
+      "modules": false,
+      "rewrite": false
+    },
+    "surge_general": [
+      "dns-server = system",
+      "encrypted-dns-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query",
+      "hijack-dns = 8.8.8.8:53, 8.8.4.4:53, 1.1.1.1:53, 1.0.0.1:53",
+      "ipv6 = false",
+      "udp-policy-not-supported-behaviour = REJECT",
+      "http-listen = 127.0.0.1:8888",
+      "socks5-listen = 127.0.0.1:8889",
+      "wifi-access-http-port = 8888",
+      "wifi-access-socks5-port = 8889",
+      "allow-wifi-access = false",
+      "allow-hotspot-access = false",
+      "internet-test-url = http://wifi.vivo.com.cn/generate_204",
+      "proxy-test-url = http://cp.cloudflare.com/generate_204",
+      "test-timeout = 3",
+      "skip-proxy = localhost, *.local, 127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16, ::1/128, fc00::/7, fe80::/10, captive.apple.com, e.crashlytics.com, passenger.t3go.cn, yunbusiness.ccb.com, wxh.wo.cn, gate.lagou.com, www.abchina.com.cn, login-service.mobile-bank.psbc.com, mobile-bank.psbc.com, mbank.psbc.com, ibfp.psbc.com",
+      "exclude-simple-hostnames = true",
+      "always-real-ip = *.lan, *.direct, cable.auth.com, *.msftconnecttest.com, *.msftncsi.com, network-test.debian.org, detectportal.firefox.com, *.srv.nintendo.net, *.stun.playstation.net, xbox.*.microsoft.com, *.xboxlive.com, stun.*, global.turn.twilio.com, global.stun.twilio.com, app.yinxiang.com, injections.adguard.org, local.adguard.org, localhost.*.qq.com, localhost.*.weixin.qq.com, *.logon.battlenet.com.cn, *.logon.battle.net, *.blzstatic.cn, *.cmpassport.com, id6.me, open.e.189.cn, opencloud.wostore.cn, *.wosms.cn, pool.ntp.org, *.pool.ntp.org, *.ntp.org.cn, yunbusiness.ccb.com, www.abchina.com.cn, login-service.mobile-bank.psbc.com, mobile-bank.psbc.com, mbank.psbc.com, ibfp.psbc.com",
+      "show-error-page-for-reject = true"
+    ],
+    "mitm": {
+      "hostnames": [
+        "g.cn",
+        "www.g.cn",
+        "google.cn",
+        "www.google.cn",
+        "ditu.google.cn",
+        "maps.google.cn"
+      ],
+      "exclude": []
+    },
+    "rewrite": [
+      {
+        "id": "google-cn",
+        "enabled": true,
+        "pattern": "^https?://(?:www\\.)?(?:g|google)\\.cn(?=/|$)(.*)$",
+        "action": "302",
+        "target": "https://www.google.com$1",
+        "requires_mitm": true
+      },
+      {
+        "id": "google-maps-cn",
+        "enabled": true,
+        "pattern": "^https?://(?:ditu|maps)\\.google\\.cn(?=/|$)(.*)$",
+        "action": "302",
+        "target": "https://maps.google.com$1",
+        "requires_mitm": true
+      }
+    ],
+    "modules": [
+      {
+        "id": "adblock",
+        "name": "AdBlock",
+        "enabled": true,
+        "resources": {
+          "surge": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/modules/AdBlock.sgmodule"
+        }
+      }
+    ]
+  },
+  "filter_remote": [
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/LAN.list, tag=LAN, force-policy=direct, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/MainlandCustom.list, tag=MainlandCustom, force-policy=direct, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Reject.list, tag=Reject, force-policy=Reject (Group), update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/AISuite.list, tag=AISuite, force-policy=AI Suite, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/HK.list, tag=HK, force-policy=🇭🇰 HK, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/US.list, tag=US, force-policy=🇺🇸 US, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/GlobalCustom.list, tag=GlobalCustom, force-policy=🌏 Global, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Telegram.list, tag=Telegram, force-policy=Telegram, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/MainlandMedia.list, tag=MainlandMedia, force-policy=Mainland Media, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Game.list, tag=Game, force-policy=Game, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Apple.list, tag=Apple, force-policy=Apple, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Google.list, tag=Google, force-policy=Google, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Microsoft.list, tag=Microsoft, force-policy=Microsoft, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/OtherDirect.list, tag=OtherDirect, force-policy=direct, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Other.list, tag=Other, force-policy=Other, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/GlobalMedia.list, tag=GlobalMedia, force-policy=Global Media, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Mainland.list, tag=Mainland, force-policy=🇨🇳 Mainland, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Global.list, tag=Global, force-policy=🌏 Global, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/GEOIP.list, tag=GEOIP, force-policy=🇨🇳 Mainland, update-interval=86400, enabled=true"
+  ]
+}

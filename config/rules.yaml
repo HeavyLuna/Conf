@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "interval": 86400,
+  "defaults": {"enabled": true, "extended": true},
+  "rules": [
+    {"LAN": {"type": "builtin", "policy": "DIRECT", "extended": false}},
+    {"MainlandCustom": {"policy": "DIRECT", "extended": false}},
+    {"Reject": "reject"},
+    {"AISuite": "ai"},
+    {"HK": {"policy": "hk", "extended": false}},
+    {"US": {"policy": "us", "extended": false}},
+    {"SG": {"policy": "sg", "extended": false, "enabled": false}},
+    {"GlobalCustom": {"policy": "global", "extended": false}},
+    {"Telegram": "telegram"},
+    {"MainlandMedia": "mainland_media"},
+    {"Game": "game"},
+    {"Apple": "apple"},
+    {"Google": "google"},
+    {"Microsoft": "microsoft"},
+    {"OtherDirect": "DIRECT"},
+    {"Other": "other"},
+    {"GlobalMedia": "global_media"},
+    {"Mainland": "mainland"},
+    {"Global": "global"},
+    {"GEOIP": {"country": "CN", "policy": "mainland"}},
+    {"FINAL": {"policy": "other", "dns-failed": true}}
+  ]
+}

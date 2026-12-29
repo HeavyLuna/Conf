@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "target": "surge",
+  "groups": {
+    "proxy": {
+      "name": "🚀 Proxy",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b",
+        "nodes"
+      ]
+    },
+    "nodes": {
+      "name": "🌐 Nodes",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ]
+    },
+    "hk": {
+      "name": "🇭🇰 HK",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "香港"
+    },
+    "us": {
+      "name": "🇺🇸 US",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "美国"
+    },
+    "sg": {
+      "name": "🇸🇬 SG",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "新加坡|狮城"
+    },
+    "jp": {
+      "name": "🇯🇵 JP",
+      "type": "select",
+      "members": [
+        "plan_a",
+        "plan_b"
+      ],
+      "filter": "日本"
+    },
+    "mainland": {
+      "name": "🇨🇳 Mainland",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "global": {
+      "name": "🌏 Global",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "reject": {
+      "name": "Reject",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "REJECT"
+      ]
+    },
+    "global_media": {
+      "name": "Global Media",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "mainland_media": {
+      "name": "Mainland Media",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "game": {
+      "name": "Game",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "telegram": {
+      "name": "Telegram",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "microsoft": {
+      "name": "Microsoft",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "apple": {
+      "name": "Apple",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    },
+    "google": {
+      "name": "Google",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "ai": {
+      "name": "AI Suite",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes",
+        "hk",
+        "us",
+        "sg",
+        "jp"
+      ]
+    },
+    "other": {
+      "name": "Other",
+      "type": "select",
+      "members": [
+        "DIRECT",
+        "proxy",
+        "nodes"
+      ]
+    }
+  },
+  "rules": [
+    "RULE-SET,LAN,DIRECT",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/MainlandCustom.list,DIRECT",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Reject.list,\"Reject\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/AISuite.list,\"AI Suite\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/HK.list,\"🇭🇰 HK\"",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/US.list,\"🇺🇸 US\"",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/GlobalCustom.list,\"🌏 Global\"",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Telegram.list,\"Telegram\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/MainlandMedia.list,\"Mainland Media\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Game.list,\"Game\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Apple.list,\"Apple\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Google.list,\"Google\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Microsoft.list,\"Microsoft\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/OtherDirect.list,DIRECT,extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Other.list,\"Other\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/GlobalMedia.list,\"Global Media\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Mainland.list,\"🇨🇳 Mainland\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Global.list,\"🌏 Global\",extended-matching",
+    "GEOIP,CN,\"🇨🇳 Mainland\"",
+    "FINAL,\"Other\",dns-failed"
+  ],
+  "settings": {
+    "general": {
+      "ipv6": false,
+      "mode": "rule",
+      "log-level": "info"
+    },
+    "features": {
+      "mitm": false,
+      "modules": false,
+      "rewrite": false
+    },
+    "surge_general": [
+      "dns-server = system",
+      "encrypted-dns-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query",
+      "hijack-dns = 8.8.8.8:53, 8.8.4.4:53, 1.1.1.1:53, 1.0.0.1:53",
+      "ipv6 = false",
+      "udp-policy-not-supported-behaviour = REJECT",
+      "http-listen = 127.0.0.1:8888",
+      "socks5-listen = 127.0.0.1:8889",
+      "wifi-access-http-port = 8888",
+      "wifi-access-socks5-port = 8889",
+      "allow-wifi-access = false",
+      "allow-hotspot-access = false",
+      "internet-test-url = http://wifi.vivo.com.cn/generate_204",
+      "proxy-test-url = http://cp.cloudflare.com/generate_204",
+      "test-timeout = 3",
+      "skip-proxy = localhost, *.local, 127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16, ::1/128, fc00::/7, fe80::/10, captive.apple.com, e.crashlytics.com, passenger.t3go.cn, yunbusiness.ccb.com, wxh.wo.cn, gate.lagou.com, www.abchina.com.cn, login-service.mobile-bank.psbc.com, mobile-bank.psbc.com, mbank.psbc.com, ibfp.psbc.com",
+      "exclude-simple-hostnames = true",
+      "always-real-ip = *.lan, *.direct, cable.auth.com, *.msftconnecttest.com, *.msftncsi.com, network-test.debian.org, detectportal.firefox.com, *.srv.nintendo.net, *.stun.playstation.net, xbox.*.microsoft.com, *.xboxlive.com, stun.*, global.turn.twilio.com, global.stun.twilio.com, app.yinxiang.com, injections.adguard.org, local.adguard.org, localhost.*.qq.com, localhost.*.weixin.qq.com, *.logon.battlenet.com.cn, *.logon.battle.net, *.blzstatic.cn, *.cmpassport.com, id6.me, open.e.189.cn, opencloud.wostore.cn, *.wosms.cn, pool.ntp.org, *.pool.ntp.org, *.ntp.org.cn, yunbusiness.ccb.com, www.abchina.com.cn, login-service.mobile-bank.psbc.com, mobile-bank.psbc.com, mbank.psbc.com, ibfp.psbc.com",
+      "show-error-page-for-reject = true"
+    ],
+    "mitm": {
+      "hostnames": [
+        "g.cn",
+        "www.g.cn",
+        "google.cn",
+        "www.google.cn",
+        "ditu.google.cn",
+        "maps.google.cn"
+      ],
+      "exclude": []
+    },
+    "rewrite": [
+      {
+        "id": "google-cn",
+        "enabled": true,
+        "pattern": "^https?://(?:www\\.)?(?:g|google)\\.cn(?=/|$)(.*)$",
+        "action": "302",
+        "target": "https://www.google.com$1",
+        "requires_mitm": true
+      },
+      {
+        "id": "google-maps-cn",
+        "enabled": true,
+        "pattern": "^https?://(?:ditu|maps)\\.google\\.cn(?=/|$)(.*)$",
+        "action": "302",
+        "target": "https://maps.google.com$1",
+        "requires_mitm": true
+      }
+    ],
+    "modules": [
+      {
+        "id": "adblock",
+        "name": "AdBlock",
+        "enabled": true,
+        "resources": {
+          "surge": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/modules/AdBlock.sgmodule"
+        }
+      }
+    ]
+  }
+}

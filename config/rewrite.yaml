@@ -1,0 +1,20 @@
+{
+  "rewrite": [
+    {
+      "id": "google-cn",
+      "enabled": true,
+      "pattern": "^https?://(?:www\\.)?(?:g|google)\\.cn(?=/|$)(.*)$",
+      "action": "302",
+      "target": "https://www.google.com$1",
+      "requires_mitm": true
+    },
+    {
+      "id": "google-maps-cn",
+      "enabled": true,
+      "pattern": "^https?://(?:ditu|maps)\\.google\\.cn(?=/|$)(.*)$",
+      "action": "302",
+      "target": "https://maps.google.com$1",
+      "requires_mitm": true
+    }
+  ]
+}

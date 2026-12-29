@@ -1,0 +1,28 @@
+# Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
+# Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
+# Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
+
+HOST-SUFFIX,trakt.tv,direct
+HOST-SUFFIX,renzhe.cloud,direct
+HOST-SUFFIX,52poke.com,direct
+HOST-SUFFIX,netsarang.com,direct
+HOST-SUFFIX,sublimetext.com,direct
+HOST-SUFFIX,protonmail.com,direct
+HOST-SUFFIX,psg.fr,direct
+HOST-SUFFIX,wizardingworld.com,direct
+HOST-SUFFIX,postman.co,direct
+HOST-SUFFIX,jsdelivr.net,direct
+HOST-SUFFIX,reddit.com,direct
+HOST-SUFFIX,slack.com,direct
+HOST-SUFFIX,vercel.com,direct
+HOST-SUFFIX,proton.me,direct
+HOST-SUFFIX,jrskan.com,direct
+HOST-SUFFIX,tw,direct
+HOST-SUFFIX,scmp.com,direct
+HOST-SUFFIX,kuromis.com,direct
+HOST-SUFFIX,amytele.co,direct
+HOST-SUFFIX,plex.tv,direct
+HOST-KEYWORD,programthink,direct
+HOST-KEYWORD,nintendo,direct
+HOST-KEYWORD,rrys,direct
+HOST-KEYWORD,imeijutt.tv,direct

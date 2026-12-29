@@ -1,0 +1,22 @@
+# Aggregated and deduplicated by HeavyLuna/Conf.
+# Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
+# Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
+
+DOMAIN-SUFFIX,marvel.com
+DOMAIN-SUFFIX,dcuniverseinfinite.com
+DOMAIN-SUFFIX,cloudfunctions.com
+DOMAIN-SUFFIX,panels.app
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-KEYWORD,diabrowser
+DOMAIN-SUFFIX,diabrowser.engineering
+DOMAIN-SUFFIX,diabrowserusercontent.com
+DOMAIN,clients4.google.com
+DOMAIN-KEYWORD,chromesync
+DOMAIN-KEYWORD,launchdarkly
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,arc.net
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notion-static.com

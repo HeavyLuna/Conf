@@ -1,0 +1,420 @@
+{
+  "ipv6": false,
+  "mode": "rule",
+  "log-level": "info",
+  "proxies": [
+    {
+      "name": "Plan A 🇭🇰 香港 HK 01",
+      "type": "ss",
+      "server": "hk1.example.invalid",
+      "port": 443,
+      "cipher": "aes-128-gcm",
+      "password": "demo-a1"
+    },
+    {
+      "name": "Plan A 🇭🇰 香港 HK 01 (2)",
+      "type": "ss",
+      "server": "hk2.example.invalid",
+      "port": 443,
+      "cipher": "aes-128-gcm",
+      "password": "demo-a2"
+    },
+    {
+      "name": "Plan A 🇺🇸 美国 US 02",
+      "type": "trojan",
+      "server": "us.example.invalid",
+      "port": 443,
+      "password": "demo-a3"
+    },
+    {
+      "name": "Plan A 到期 2099-01-01",
+      "type": "ss",
+      "server": "notice.example.invalid",
+      "port": 443,
+      "cipher": "aes-128-gcm",
+      "password": "demo-info"
+    },
+    {
+      "name": "Plan A 重置 01",
+      "type": "ss",
+      "server": "notice.example.invalid",
+      "port": 443,
+      "cipher": "aes-128-gcm",
+      "password": "demo-info"
+    },
+    {
+      "name": "Plan A 获取帮助",
+      "type": "ss",
+      "server": "notice.example.invalid",
+      "port": 443,
+      "cipher": "aes-128-gcm",
+      "password": "demo-info"
+    },
+    {
+      "name": "Plan A 流量 10 GB",
+      "type": "ss",
+      "server": "notice.example.invalid",
+      "port": 443,
+      "cipher": "aes-128-gcm",
+      "password": "demo-info"
+    }
+  ],
+  "proxy-groups": [
+    {
+      "name": "🛰️ Plan A",
+      "type": "select",
+      "proxies": [
+        "Plan A 🇭🇰 香港 HK 01",
+        "Plan A 🇭🇰 香港 HK 01 (2)",
+        "Plan A 🇺🇸 美国 US 02"
+      ]
+    },
+    {
+      "name": "📊 节点信息",
+      "type": "select",
+      "proxies": [
+        "Plan A 到期 2099-01-01",
+        "Plan A 重置 01",
+        "Plan A 获取帮助",
+        "Plan A 流量 10 GB"
+      ]
+    },
+    {
+      "name": "🚀 Proxy",
+      "type": "select",
+      "proxies": [
+        "🛰️ Plan A",
+        "🌐 Nodes"
+      ]
+    },
+    {
+      "name": "🌐 Nodes",
+      "type": "select",
+      "proxies": [
+        "Plan A 🇭🇰 香港 HK 01",
+        "Plan A 🇭🇰 香港 HK 01 (2)",
+        "Plan A 🇺🇸 美国 US 02"
+      ]
+    },
+    {
+      "name": "🇭🇰 HK",
+      "type": "select",
+      "proxies": [
+        "Plan A 🇭🇰 香港 HK 01",
+        "Plan A 🇭🇰 香港 HK 01 (2)"
+      ]
+    },
+    {
+      "name": "🇺🇸 US",
+      "type": "select",
+      "proxies": [
+        "Plan A 🇺🇸 美国 US 02"
+      ]
+    },
+    {
+      "name": "🇸🇬 SG",
+      "type": "select",
+      "proxies": [
+        "REJECT"
+      ]
+    },
+    {
+      "name": "🇯🇵 JP",
+      "type": "select",
+      "proxies": [
+        "REJECT"
+      ]
+    },
+    {
+      "name": "🇨🇳 Mainland",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes"
+      ]
+    },
+    {
+      "name": "🌏 Global",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes"
+      ]
+    },
+    {
+      "name": "Reject",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes",
+        "REJECT"
+      ]
+    },
+    {
+      "name": "Global Media",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes",
+        "🇭🇰 HK",
+        "🇺🇸 US",
+        "🇸🇬 SG",
+        "🇯🇵 JP"
+      ]
+    },
+    {
+      "name": "Mainland Media",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes"
+      ]
+    },
+    {
+      "name": "Game",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes"
+      ]
+    },
+    {
+      "name": "Telegram",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes"
+      ]
+    },
+    {
+      "name": "Apple",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes"
+      ]
+    },
+    {
+      "name": "Google",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes",
+        "🇭🇰 HK",
+        "🇺🇸 US",
+        "🇸🇬 SG",
+        "🇯🇵 JP"
+      ]
+    },
+    {
+      "name": "AI Suite",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes",
+        "🇭🇰 HK",
+        "🇺🇸 US",
+        "🇸🇬 SG",
+        "🇯🇵 JP"
+      ]
+    },
+    {
+      "name": "Other",
+      "type": "select",
+      "proxies": [
+        "DIRECT",
+        "🚀 Proxy",
+        "🌐 Nodes"
+      ]
+    }
+  ],
+  "rule-providers": {
+    "MainlandCustom": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/MainlandCustom.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/MainlandCustom.list",
+      "interval": 86400
+    },
+    "Reject": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Reject.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Reject.list",
+      "interval": 86400
+    },
+    "AISuite": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/AISuite.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/AISuite.list",
+      "interval": 86400
+    },
+    "HK": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/HK.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/HK.list",
+      "interval": 86400
+    },
+    "US": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/US.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/US.list",
+      "interval": 86400
+    },
+    "GlobalCustom": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/GlobalCustom.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/GlobalCustom.list",
+      "interval": 86400
+    },
+    "Telegram": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Telegram.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Telegram.list",
+      "interval": 86400
+    },
+    "MainlandMedia": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/MainlandMedia.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/MainlandMedia.list",
+      "interval": 86400
+    },
+    "Game": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Game.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Game.list",
+      "interval": 86400
+    },
+    "Apple": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Apple.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Apple.list",
+      "interval": 86400
+    },
+    "Google": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Google.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Google.list",
+      "interval": 86400
+    },
+    "Microsoft": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Microsoft.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Microsoft.list",
+      "interval": 86400
+    },
+    "OtherDirect": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/OtherDirect.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/OtherDirect.list",
+      "interval": 86400
+    },
+    "Other": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Other.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Other.list",
+      "interval": 86400
+    },
+    "GlobalMedia": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/GlobalMedia.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/GlobalMedia.list",
+      "interval": 86400
+    },
+    "Mainland": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Mainland.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Mainland.list",
+      "interval": 86400
+    },
+    "Global": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/generated/flclash/rules/Global.list",
+      "path": "./rules/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/Global.list",
+      "interval": 86400
+    }
+  },
+  "rules": [
+    "DOMAIN-SUFFIX,blocked.test.example.invalid,REJECT",
+    "IP-CIDR,192.0.2.1/32,REJECT,no-resolve",
+    "DOMAIN-SUFFIX,local,DIRECT",
+    "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
+    "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+    "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
+    "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+    "IP-CIDR,169.254.0.0/16,DIRECT,no-resolve",
+    "IP-CIDR6,::1/128,DIRECT,no-resolve",
+    "IP-CIDR6,fc00::/7,DIRECT,no-resolve",
+    "IP-CIDR6,fe80::/10,DIRECT,no-resolve",
+    "RULE-SET,MainlandCustom,DIRECT",
+    "RULE-SET,Reject,Reject",
+    "RULE-SET,AISuite,AI Suite",
+    "RULE-SET,HK,🇭🇰 HK",
+    "RULE-SET,US,🇺🇸 US",
+    "RULE-SET,GlobalCustom,🌏 Global",
+    "RULE-SET,Telegram,Telegram",
+    "RULE-SET,MainlandMedia,Mainland Media",
+    "RULE-SET,Game,Game",
+    "RULE-SET,Apple,Apple",
+    "RULE-SET,Google,Google",
+    "RULE-SET,Microsoft,Microsoft",
+    "RULE-SET,OtherDirect,DIRECT",
+    "RULE-SET,Other,Other",
+    "RULE-SET,GlobalMedia,Global Media",
+    "RULE-SET,Mainland,🇨🇳 Mainland",
+    "RULE-SET,Global,🌏 Global",
+    "GEOIP,CN,🇨🇳 Mainland",
+    "MATCH,Other"
+  ]
+}

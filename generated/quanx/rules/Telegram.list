@@ -1,0 +1,87 @@
+# Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
+# Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
+# Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/TelegramNL/TelegramNL.list
+# NAME: TelegramNL
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:51
+# IP-CIDR: 3
+# IP-CIDR6: 2
+# TOTAL: 5
+IP-CIDR,149.154.160.0/20,direct
+IP-CIDR,91.108.4.0/22,direct
+IP-CIDR,91.108.8.0/22,direct
+IP6-CIDR,2001:67c:4e8::/48,direct
+IP6-CIDR,2001:b28:f23c::/48,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/TelegramSG/TelegramSG.list
+# NAME: TelegramSG
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:51
+# IP-CIDR: 2
+# IP-CIDR6: 1
+# TOTAL: 3
+IP-CIDR,91.108.16.0/22,direct
+IP-CIDR,91.108.56.0/22,direct
+IP6-CIDR,2001:b28:f23f::/48,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/TelegramUS/TelegramUS.list
+# NAME: TelegramUS
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:17:51
+# IP-CIDR: 1
+# IP-CIDR6: 1
+# TOTAL: 2
+IP-CIDR,91.108.12.0/22,direct
+IP6-CIDR,2001:b28:f23d::/48,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Telegram/Telegram.list
+# NAME: Telegram
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-09-10 02:08:26
+# DOMAIN: 2
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 22
+# IP-ASN: 5
+# IP-CIDR: 6
+# IP-CIDR6: 4
+# OR: 1
+# PROCESS-NAME: 5
+# TOTAL: 46
+HOST,api.imem.app,direct
+HOST,api.swiftgram.app,direct
+HOST-SUFFIX,cdn-telegram.org,direct
+HOST-SUFFIX,comments.app,direct
+HOST-SUFFIX,contest.com,direct
+HOST-SUFFIX,graph.org,direct
+HOST-SUFFIX,legra.ph,direct
+HOST-SUFFIX,mbrx.app,direct
+HOST-SUFFIX,quiz.directory,direct
+HOST-SUFFIX,stel.com,direct
+HOST-SUFFIX,t.me,direct
+HOST-SUFFIX,tdesktop.com,direct
+HOST-SUFFIX,telega.one,direct
+HOST-SUFFIX,telegra.ph,direct
+HOST-SUFFIX,telegram-cdn.org,direct
+HOST-SUFFIX,telegram.dog,direct
+HOST-SUFFIX,telegram.me,direct
+HOST-SUFFIX,telegram.org,direct
+HOST-SUFFIX,telegram.space,direct
+HOST-SUFFIX,telegramdownload.com,direct
+HOST-SUFFIX,telesco.pe,direct
+HOST-SUFFIX,tg.dev,direct
+HOST-SUFFIX,tx.me,direct
+HOST-SUFFIX,usercontent.dev,direct
+HOST-KEYWORD,nicegram,direct
+IP-CIDR,109.239.140.0/24,direct
+IP-CIDR,139.59.210.98/32,direct
+IP-CIDR,196.55.216.167/32,direct
+IP-CIDR,5.28.192.0/18,direct
+IP-CIDR,91.108.0.0/16,direct
+IP6-CIDR,2001:b28:f23c::/47,direct
+IP6-CIDR,2a0a:f280::/29,direct

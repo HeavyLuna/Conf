@@ -1,0 +1,288 @@
+# Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
+# Upstream: https://github.com/dler-io/Rules.git at 1893c8accfcbeb8f3e3ba2ab8740c40d92d662da
+# Upstream license: not declared in the dler-io/Rules checkout.
+
+# Source: https://raw.githubusercontent.com/dler-io/Rules/refs/heads/main/Surge/Surge%203/Provider/AI%20Suite.list
+# AI Suite: place before Apple media, Microsoft, Apple and general proxy rules
+# Keep app/model restrictions even when the website supports Hong Kong
+# > Apple Intelligence / Siri ChatGPT
+# Keep Apple Relay and Siri region lookups on the same AI egress
+# https://github.com/SukkaW/Surge/blob/master/Source/non_ip/apple_intelligence.conf
+HOST,apple-relay.apple.com,direct
+HOST,apple-relay.cloudflare.com,direct
+HOST,apple-relay.fastly-edge.com,direct
+HOST,apple-relay.mask.apple-dns.net,direct
+HOST,cp4.cloudflare.com,direct
+HOST,gspe1-ssl.ls.apple.com,direct
+# > Augment
+HOST-SUFFIX,augment.com,direct
+HOST-SUFFIX,augmentcode.com,direct
+# > Cerebras
+HOST-SUFFIX,cerebras.ai,direct
+# > ChatGPT / Codex
+# https://help.openai.com/en/articles/9247338
+HOST-SUFFIX,chat.com,direct
+HOST-SUFFIX,chatgpt.com,direct
+HOST-SUFFIX,oaistatic.com,direct
+HOST-SUFFIX,oaistatsig.com,direct
+HOST-SUFFIX,oaiusercontent.com,direct
+HOST-SUFFIX,openai.com,direct
+# > ChatGPT API & CDN
+HOST,cdn.openaimerge.com,direct
+HOST,chat.openai.com.cdn.cloudflare.net,direct
+HOST,openaiapi-site.azureedge.net,direct
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,direct
+HOST,openaicomproductionae4b.blob.core.windows.net,direct
+HOST,production-openaicom-storage.azureedge.net,direct
+# > ChatGPT shared dependencies (also used by other services)
+HOST,cdn.workos.com,direct
+HOST,challenges.cloudflare.com,direct
+HOST-SUFFIX,ct.sendgrid.net,direct
+HOST,forwarder.workos.com,direct
+HOST,humb.apple.com,direct
+HOST,images.workoscdn.com,direct
+HOST-SUFFIX,intercom.io,direct
+HOST-SUFFIX,intercomcdn.com,direct
+HOST,js.stripe.com,direct
+HOST,o207216.ingest.sentry.io,direct
+HOST,o33249.ingest.sentry.io,direct
+HOST,rum.browser-intake-datadoghq.com,direct
+HOST,setup.workos.com,direct
+HOST,workos.imgix.net,direct
+# > ChatGPT Voice
+# https://openai.com/chatgpt-voice.json (verified 2026-10-12)
+# UDP-capable outbound required for voice over UDP/3478
+IP-CIDR,102.37.57.54/32,direct
+IP-CIDR,13.71.25.29/32,direct
+IP-CIDR,135.220.40.201/32,direct
+IP-CIDR,172.203.39.49/32,direct
+IP-CIDR,172.207.173.200/32,direct
+IP-CIDR,172.214.226.198/32,direct
+IP-CIDR,191.233.251.27/32,direct
+IP-CIDR,20.162.96.163/32,direct
+IP-CIDR,20.168.48.117/32,direct
+IP-CIDR,20.184.36.134/32,direct
+IP-CIDR,20.203.144.245/32,direct
+IP-CIDR,20.74.221.21/32,direct
+IP-CIDR,4.151.200.38/32,direct
+IP-CIDR,4.155.146.196/32,direct
+IP-CIDR,4.197.172.116/32,direct
+IP-CIDR,4.217.235.100/32,direct
+IP-CIDR,4.245.198.13/32,direct
+IP-CIDR,40.118.236.137/32,direct
+IP-CIDR,51.4.112.173/32,direct
+IP-CIDR,52.143.181.161/32,direct
+IP-CIDR,68.155.152.41/32,direct
+IP-CIDR,72.146.20.246/32,direct
+IP-CIDR,74.248.148.7/32,direct
+# > Chorus
+HOST-SUFFIX,chorus.sh,direct
+# > Claude
+HOST-SUFFIX,anthropic.com,direct
+HOST-SUFFIX,clau.de,direct
+HOST-SUFFIX,claude.ai,direct
+HOST-SUFFIX,claude.com,direct
+HOST-SUFFIX,claudeusercontent.com,direct
+# > Cloudflare AI Gateway
+HOST,gateway.ai.cloudflare.com,direct
+# > Cohere
+# Hong Kong is a restricted location in the SaaS agreement
+# https://cohere.com/saas-agreement
+HOST-SUFFIX,cohere.ai,direct
+HOST-SUFFIX,cohere.com,direct
+# > Cursor
+# Provider region restrictions also apply to models in Cursor
+# https://cursor.com/docs/account/regions
+# https://cursor.com/docs/enterprise/network-configuration
+HOST,anysphere-binaries.s3.us-east-1.amazonaws.com,direct
+HOST-SUFFIX,cursor-cdn.com,direct
+HOST-SUFFIX,cursor.com,direct
+HOST-SUFFIX,cursor.sh,direct
+HOST-SUFFIX,cursorapi.com,direct
+HOST-SUFFIX,cursorvm.com,direct
+# > Cursor shared sign-in
+# Shared sign-in uses X auth hosts; the xAI suffix rules below cover them
+# https://cursor.com/help/troubleshooting/sign-in-domains
+HOST,accounts.spacex.ai,direct
+# > DIA
+HOST-SUFFIX,diabrowser.com,direct
+HOST-SUFFIX,diabrowser.engineering,direct
+# > Dify.AI
+HOST-SUFFIX,dify.ai,direct
+HOST-SUFFIX,udify.app,direct
+# > GitHub Copilot
+# https://docs.github.com/en/copilot/reference/copilot-allowlist-reference
+HOST,copilot-proxy.githubusercontent.com,direct
+HOST,copilot-reports.github.com,direct
+HOST,copilot-telemetry.githubusercontent.com,direct
+HOST,default.exp-tas.com,direct
+HOST-SUFFIX,githubcopilot.com,direct
+HOST,origin-tracker.githubusercontent.com,direct
+# > GitHub Copilot shared API
+# Shared GitHub API host, required for Copilot token and user requests
+HOST,api.github.com,direct
+# > Google AI Studio
+HOST,ai.google.dev,direct
+HOST-SUFFIX,aistudio.google.com,direct
+HOST,alkalicore-pa.clients6.google.com,direct
+HOST,alkalimakersuite-pa.clients6.google.com,direct
+HOST-SUFFIX,generativeai.google,direct
+HOST-SUFFIX,makersuite.google.com,direct
+HOST,waa-pa.clients6.google.com,direct
+# > Google Antigravity / Gemini Code Assist
+# Availability: https://antigravity.google/docs/faq
+HOST-SUFFIX,antigravity.google,direct
+HOST-SUFFIX,antigravity.google.com,direct
+HOST-SUFFIX,cloudcode-pa.googleapis.com,direct
+HOST-SUFFIX,daily-cloudcode-pa.googleapis.com,direct
+HOST-SUFFIX,daily-cloudcode-pa.sandbox.googleapis.com,direct
+# > Google Antigravity Enterprise / Gemini Enterprise
+# https://antigravity.google/docs/enterprise#network-allowlists-and-mtls-endpoints
+# Global, US, EU and mTLS endpoints; shared API traffic also uses the AI egress
+HOST-SUFFIX,aiplatform.eu.rep.googleapis.com,direct
+HOST-SUFFIX,aiplatform.googleapis.com,direct
+HOST-SUFFIX,aiplatform.mtls.googleapis.com,direct
+HOST-SUFFIX,aiplatform.us.rep.googleapis.com,direct
+HOST-SUFFIX,businessaicode.eu.rep.googleapis.com,direct
+HOST-SUFFIX,businessaicode.googleapis.com,direct
+HOST-SUFFIX,businessaicode.mtls.googleapis.com,direct
+HOST-SUFFIX,businessaicode.us.rep.googleapis.com,direct
+HOST-SUFFIX,discoveryengine.googleapis.com,direct
+HOST-SUFFIX,discoveryengine.mtls.googleapis.com,direct
+HOST-SUFFIX,eu-discoveryengine.googleapis.com,direct
+HOST-SUFFIX,eu-discoveryengine.mtls.googleapis.com,direct
+HOST-SUFFIX,us-discoveryengine.googleapis.com,direct
+HOST-SUFFIX,us-discoveryengine.mtls.googleapis.com,direct
+# > Google Chrome DevTools AI assistance
+# Hong Kong is excluded from the supported locations
+# https://developer.chrome.com/docs/devtools/ai-assistance/get-started
+HOST,aida.googleapis.com,direct
+# > Google DeepMind
+HOST-SUFFIX,deepmind.com,direct
+HOST-SUFFIX,deepmind.google,direct
+# > Google Gemini
+# Retained for iOS: Hong Kong is absent from its availability list (2026-09-27)
+# https://support.google.com/gemini/answer/14579026?co=GENIE.Platform%3DiOS
+HOST-SUFFIX,aisandbox-pa.googleapis.com,direct
+HOST-SUFFIX,bard.google.com,direct
+HOST-SUFFIX,gemini.google,direct
+HOST-SUFFIX,gemini.google.com,direct
+HOST-SUFFIX,robinfrontend-pa.googleapis.com,direct
+# > Google Gemini Notebook / NotebookLM
+HOST-SUFFIX,notebook.google,direct
+HOST-SUFFIX,notebook.google.com,direct
+HOST-SUFFIX,notebooklm.cloud.google.com,direct
+HOST-SUFFIX,notebooklm.google,direct
+HOST-SUFFIX,notebooklm.google.com,direct
+# > Google Gemini shared dependencies
+# https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/gemini-app-firewall-settings
+# Exact shared hosts also route non-Gemini requests through the AI egress
+# YouTube and advertising/analytics hosts retain their existing policies
+HOST,apis.google.com,direct
+HOST,content-autofill.googleapis.com,direct
+HOST,csp.withgoogle.com,direct
+HOST,encrypted-tbn0.gstatic.com,direct
+HOST,encrypted-tbn1.gstatic.com,direct
+HOST,encrypted-tbn2.gstatic.com,direct
+HOST,encrypted-tbn3.gstatic.com,direct
+HOST,fonts.googleapis.com,direct
+HOST,fonts.gstatic.com,direct
+HOST,jnn-pa.googleapis.com,direct
+HOST,lh3.google.com,direct
+HOST,lh3.googleusercontent.com,direct
+HOST,lh5.googleusercontent.com,direct
+HOST,maps.googleapis.com,direct
+HOST,maps.gstatic.com,direct
+HOST,ogs.google.com,direct
+HOST,optimizationguide-pa.googleapis.com,direct
+HOST,play.google.com,direct
+HOST,ssl.gstatic.com,direct
+HOST,streetviewpixels-pa.googleapis.com,direct
+# > Google Generative Language API
+HOST-SUFFIX,geller-pa.googleapis.com,direct
+HOST-SUFFIX,generativelanguage.googleapis.com,direct
+HOST,generativelanguage.mtls.googleapis.com,direct
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,direct
+# > Google Jules
+HOST-SUFFIX,jules.google,direct
+HOST-SUFFIX,jules.google.com,direct
+HOST,jules.googleapis.com,direct
+# > Google Labs / Project Genie
+# Hong Kong is absent from the Project Genie availability list (2026-10-12)
+# Shared host: this also routes other Google Labs paths through the AI egress
+# https://labs.google/fx/faq
+HOST,labs.google,direct
+# > Google Opal
+# Availability: https://developers.google.com/opal/faq
+HOST,appcatalyst.pa.googleapis.com,direct
+HOST-SUFFIX,opal.goog,direct
+HOST-SUFFIX,opal.google,direct
+HOST-SUFFIX,opal.google.com,direct
+HOST-SUFFIX,opal.withgoogle.com,direct
+# > Groq
+HOST-SUFFIX,groq.com,direct
+# > Jasper
+HOST-SUFFIX,clipdrop.co,direct
+HOST-SUFFIX,jasper.ai,direct
+# > JetBrains
+HOST,api.app.prod.grazie.aws.intellij.net,direct
+HOST,api.jetbrains.cloud,direct
+HOST-SUFFIX,jetbrains.ai,direct
+# > JetBrains shared sign-in
+# Shared JetBrains account hosts
+HOST,account.jetbrains.com,direct
+HOST,oauth.account.jetbrains.com,direct
+# > Kiro
+# Paid-plan availability does not override model providers' region restrictions
+# https://kiro.dev/faq/
+# https://kiro.dev/docs/privacy-and-security/firewalls/
+HOST-SUFFIX,kiro.dev,direct
+HOST,q.eu-central-1.amazonaws.com,direct
+HOST,q.us-east-1.amazonaws.com,direct
+# > Meta AI / Muse
+# https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+HOST-SUFFIX,meta.ai,direct
+HOST-SUFFIX,muse.ai,direct
+# > Microsoft Copilot
+# Retained for macOS app availability; web/mobile support alone is insufficient
+# https://support.microsoft.com/en-us/microsoft-copilot/getting-started-with-microsoft-copilot
+HOST-SUFFIX,copilot.cloud.microsoft,direct
+HOST-SUFFIX,copilot.com,direct
+HOST-SUFFIX,copilot.microsoft.com,direct
+# > Microsoft Copilot shared sign-in
+# Shared Microsoft sign-in hosts
+HOST,login.live.com,direct
+HOST,login.microsoftonline.com,direct
+# > Mistral AI
+HOST-SUFFIX,mistral.ai,direct
+# > OpenArt
+HOST-SUFFIX,openart.ai,direct
+# > OpenRouter
+HOST-SUFFIX,openrouter.ai,direct
+# > Perplexity AI
+HOST-SUFFIX,perplexity.ai,direct
+HOST-SUFFIX,pplx.ai,direct
+# > Sora
+HOST-SUFFIX,sora.com,direct
+# > TRAE International
+# Hong Kong is absent from the current service availability list
+# https://docs.trae.ai/ide/supported-countries-and-regions
+# https://docs.trae.ai/ide/troubleshoot-general-issues
+# Keep shared mchost.guru limited to the international API hosts
+HOST-SUFFIX,trae.ai,direct
+HOST-SUFFIX,traeapi.us,direct
+HOST,trae-api-sg.mchost.guru,direct
+HOST,trae-api-us.mchost.guru,direct
+# > Windsurf
+HOST-SUFFIX,codeium.com,direct
+HOST-SUFFIX,codeiumdata.com,direct
+HOST-SUFFIX,windsurf.com,direct
+# > Zed
+HOST-SUFFIX,zed.dev,direct
+# > xAI / Grok
+# xAI runs sign-in for Grok and Cursor; wildcard domains per official guidance
+# https://cursor.com/help/troubleshooting/sign-in-domains
+HOST-SUFFIX,grok.com,direct
+HOST-SUFFIX,grokipedia.com,direct
+HOST-SUFFIX,grokusercontent.com,direct
+HOST-SUFFIX,x.ai,direct

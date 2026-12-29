@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "groups": {
+    "proxy": {"name": "🚀 Proxy", "type": "select", "members": ["plan_a", "plan_b", "nodes"]},
+    "nodes": {"name": "🌐 Nodes", "type": "select", "members": ["plan_a", "plan_b"]},
+    "hk": {"name": "🇭🇰 HK", "type": "select", "members": ["plan_a", "plan_b"], "filter": "香港"},
+    "us": {"name": "🇺🇸 US", "type": "select", "members": ["plan_a", "plan_b"], "filter": "美国"},
+    "sg": {"name": "🇸🇬 SG", "type": "select", "members": ["plan_a", "plan_b"], "filter": "新加坡|狮城"},
+    "jp": {"name": "🇯🇵 JP", "type": "select", "members": ["plan_a", "plan_b"], "filter": "日本"},
+    "mainland": {"name": "🇨🇳 Mainland", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
+    "global": {"name": "🌏 Global", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
+    "reject": {"name": "Reject", "type": "select", "members": ["DIRECT", "proxy", "nodes", "REJECT"]},
+    "global_media": {"name": "Global Media", "type": "select", "members": ["DIRECT", "proxy", "nodes", "hk", "us", "sg", "jp"]},
+    "mainland_media": {"name": "Mainland Media", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
+    "game": {"name": "Game", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
+    "telegram": {"name": "Telegram", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
+    "microsoft": {"name": "Microsoft", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
+    "apple": {"name": "Apple", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
+    "google": {"name": "Google", "type": "select", "members": ["DIRECT", "proxy", "nodes", "hk", "us", "sg", "jp"]},
+    "ai": {"name": "AI Suite", "type": "select", "members": ["DIRECT", "proxy", "nodes", "hk", "us", "sg", "jp"]},
+    "other": {"name": "Other", "type": "select", "members": ["DIRECT", "proxy", "nodes"]}
+  }
+}

@@ -1,0 +1,26 @@
+.DS_Store
+.idea/
+/.ios_rule_script/
+/.dler_rules/
+__pycache__/
+*.py[cod]
+/.conf-stage-*/
+/*-Refactor.md
+
+# Local overrides and credentials
+*.local.js
+*.local.md
+*.local.ini
+*.local.toml
+*.local.conf
+*.local.yaml
+*.local.yml
+*.local.json
+.env
+.env.*
+*.p12
+*.pfx
+*.key
+*.pem
+*.mobileconfig
+/private/

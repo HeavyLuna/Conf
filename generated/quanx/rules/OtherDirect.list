@@ -1,0 +1,1081 @@
+# Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
+# Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
+# Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Lan/Lan.list
+# NAME: Lan
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-10-20 05:59:47
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 115
+# IP-CIDR: 14
+# IP-CIDR6: 4
+# TOTAL: 142
+HOST,asusrouter.com,direct
+HOST,instant.arubanetworks.com,direct
+HOST,local.adguard.org,direct
+HOST,localhost.weixin.qq.com,direct
+HOST,localhost.work.weixin.qq.com,direct
+HOST,oasisauth.h3c.com,direct
+HOST,router.asus.com,direct
+HOST,setmeup.arubanetworks.com,direct
+HOST,www.asusrouter.com,direct
+HOST-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa,direct
+HOST-SUFFIX,10.in-addr.arpa,direct
+HOST-SUFFIX,100.100.in-addr.arpa,direct
+HOST-SUFFIX,100.51.198.in-addr.arpa,direct
+HOST-SUFFIX,101.100.in-addr.arpa,direct
+HOST-SUFFIX,102.100.in-addr.arpa,direct
+HOST-SUFFIX,103.100.in-addr.arpa,direct
+HOST-SUFFIX,104.100.in-addr.arpa,direct
+HOST-SUFFIX,105.100.in-addr.arpa,direct
+HOST-SUFFIX,106.100.in-addr.arpa,direct
+HOST-SUFFIX,107.100.in-addr.arpa,direct
+HOST-SUFFIX,108.100.in-addr.arpa,direct
+HOST-SUFFIX,109.100.in-addr.arpa,direct
+HOST-SUFFIX,110.100.in-addr.arpa,direct
+HOST-SUFFIX,111.100.in-addr.arpa,direct
+HOST-SUFFIX,112.100.in-addr.arpa,direct
+HOST-SUFFIX,113.0.203.in-addr.arpa,direct
+HOST-SUFFIX,113.100.in-addr.arpa,direct
+HOST-SUFFIX,114.100.in-addr.arpa,direct
+HOST-SUFFIX,115.100.in-addr.arpa,direct
+HOST-SUFFIX,116.100.in-addr.arpa,direct
+HOST-SUFFIX,117.100.in-addr.arpa,direct
+HOST-SUFFIX,118.100.in-addr.arpa,direct
+HOST-SUFFIX,119.100.in-addr.arpa,direct
+HOST-SUFFIX,120.100.in-addr.arpa,direct
+HOST-SUFFIX,121.100.in-addr.arpa,direct
+HOST-SUFFIX,122.100.in-addr.arpa,direct
+HOST-SUFFIX,123.100.in-addr.arpa,direct
+HOST-SUFFIX,124.100.in-addr.arpa,direct
+HOST-SUFFIX,125.100.in-addr.arpa,direct
+HOST-SUFFIX,126.100.in-addr.arpa,direct
+HOST-SUFFIX,127.100.in-addr.arpa,direct
+HOST-SUFFIX,127.in-addr.arpa,direct
+HOST-SUFFIX,16.172.in-addr.arpa,direct
+HOST-SUFFIX,168.192.in-addr.arpa,direct
+HOST-SUFFIX,17.172.in-addr.arpa,direct
+HOST-SUFFIX,18.172.in-addr.arpa,direct
+HOST-SUFFIX,19.172.in-addr.arpa,direct
+HOST-SUFFIX,2.0.192.in-addr.arpa,direct
+HOST-SUFFIX,20.172.in-addr.arpa,direct
+HOST-SUFFIX,21.172.in-addr.arpa,direct
+HOST-SUFFIX,22.172.in-addr.arpa,direct
+HOST-SUFFIX,23.172.in-addr.arpa,direct
+HOST-SUFFIX,24.172.in-addr.arpa,direct
+HOST-SUFFIX,25.172.in-addr.arpa,direct
+HOST-SUFFIX,254.169.in-addr.arpa,direct
+HOST-SUFFIX,255.255.255.255.in-addr.arpa,direct
+HOST-SUFFIX,26.172.in-addr.arpa,direct
+HOST-SUFFIX,27.172.in-addr.arpa,direct
+HOST-SUFFIX,28.172.in-addr.arpa,direct
+HOST-SUFFIX,29.172.in-addr.arpa,direct
+HOST-SUFFIX,30.172.in-addr.arpa,direct
+HOST-SUFFIX,31.172.in-addr.arpa,direct
+HOST-SUFFIX,64.100.in-addr.arpa,direct
+HOST-SUFFIX,65.100.in-addr.arpa,direct
+HOST-SUFFIX,66.100.in-addr.arpa,direct
+HOST-SUFFIX,67.100.in-addr.arpa,direct
+HOST-SUFFIX,68.100.in-addr.arpa,direct
+HOST-SUFFIX,69.100.in-addr.arpa,direct
+HOST-SUFFIX,70.100.in-addr.arpa,direct
+HOST-SUFFIX,71.100.in-addr.arpa,direct
+HOST-SUFFIX,72.100.in-addr.arpa,direct
+HOST-SUFFIX,73.100.in-addr.arpa,direct
+HOST-SUFFIX,74.100.in-addr.arpa,direct
+HOST-SUFFIX,75.100.in-addr.arpa,direct
+HOST-SUFFIX,76.100.in-addr.arpa,direct
+HOST-SUFFIX,77.100.in-addr.arpa,direct
+HOST-SUFFIX,78.100.in-addr.arpa,direct
+HOST-SUFFIX,79.100.in-addr.arpa,direct
+HOST-SUFFIX,8.b.d.0.1.0.0.2.ip6.arpa,direct
+HOST-SUFFIX,8.e.f.ip6.arpa,direct
+HOST-SUFFIX,80.100.in-addr.arpa,direct
+HOST-SUFFIX,81.100.in-addr.arpa,direct
+HOST-SUFFIX,82.100.in-addr.arpa,direct
+HOST-SUFFIX,83.100.in-addr.arpa,direct
+HOST-SUFFIX,84.100.in-addr.arpa,direct
+HOST-SUFFIX,85.100.in-addr.arpa,direct
+HOST-SUFFIX,86.100.in-addr.arpa,direct
+HOST-SUFFIX,87.100.in-addr.arpa,direct
+HOST-SUFFIX,88.100.in-addr.arpa,direct
+HOST-SUFFIX,89.100.in-addr.arpa,direct
+HOST-SUFFIX,9.e.f.ip6.arpa,direct
+HOST-SUFFIX,90.100.in-addr.arpa,direct
+HOST-SUFFIX,91.100.in-addr.arpa,direct
+HOST-SUFFIX,92.100.in-addr.arpa,direct
+HOST-SUFFIX,93.100.in-addr.arpa,direct
+HOST-SUFFIX,94.100.in-addr.arpa,direct
+HOST-SUFFIX,95.100.in-addr.arpa,direct
+HOST-SUFFIX,96.100.in-addr.arpa,direct
+HOST-SUFFIX,97.100.in-addr.arpa,direct
+HOST-SUFFIX,98.100.in-addr.arpa,direct
+HOST-SUFFIX,99.100.in-addr.arpa,direct
+HOST-SUFFIX,a.e.f.ip6.arpa,direct
+HOST-SUFFIX,acl4.ssr,direct
+HOST-SUFFIX,b.e.f.ip6.arpa,direct
+HOST-SUFFIX,d.f.ip6.arpa,direct
+HOST-SUFFIX,hiwifi.com,direct
+HOST-SUFFIX,home.arpa,direct
+HOST-SUFFIX,kis.v2.scr.kaspersky-labs.com,direct
+HOST-SUFFIX,leike.cc,direct
+HOST-SUFFIX,localhost.ptlogin2.qq.com,direct
+HOST-SUFFIX,localhost.sec.qq.com,direct
+HOST-SUFFIX,my.router,direct
+HOST-SUFFIX,p.to,direct
+HOST-SUFFIX,peiluyou.com,direct
+HOST-SUFFIX,phicomm.me,direct
+HOST-SUFFIX,plex.direct,direct
+HOST-SUFFIX,router.ctc,direct
+HOST-SUFFIX,routerlogin.com,direct
+HOST-SUFFIX,tendawifi.com,direct
+HOST-SUFFIX,tplinkwifi.net,direct
+HOST-SUFFIX,tplogin.cn,direct
+HOST-SUFFIX,ts.net,direct
+HOST-SUFFIX,wifi.cmcc,direct
+HOST-SUFFIX,zte.home,direct
+IP-CIDR,0.0.0.0/8,direct
+IP-CIDR,10.0.0.0/8,direct
+IP-CIDR,100.64.0.0/10,direct
+IP-CIDR,127.0.0.0/8,direct
+IP-CIDR,169.254.0.0/16,direct
+IP-CIDR,172.16.0.0/12,direct
+IP-CIDR,192.0.0.0/24,direct
+IP-CIDR,192.0.2.0/24,direct
+IP-CIDR,192.168.0.0/16,direct
+IP-CIDR,192.88.99.0/24,direct
+IP-CIDR,198.18.0.0/15,direct
+IP-CIDR,198.51.100.0/24,direct
+IP-CIDR,203.0.113.0/24,direct
+IP-CIDR,224.0.0.0/3,direct
+IP6-CIDR,::/127,direct
+IP6-CIDR,fc00::/7,direct
+IP6-CIDR,fe80::/10,direct
+IP6-CIDR,ff00::/8,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/AdGuardSDNSFilter/Direct/Direct.list
+# NAME: AdGuardSDNSFilterDirect
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:41
+# DOMAIN: 149
+# TOTAL: 149
+HOST,5471782.fls.doubleclick.net,direct
+HOST,79423.analytics.edgekey.net,direct
+HOST,a.adwolf.ru,direct
+HOST,a.sellpoint.net,direct
+HOST,ac.ebis.ne.jp,direct
+HOST,acs-m.daraz.com.bd,direct
+HOST,acs-m.daraz.pk,direct
+HOST,action.metaffiliation.com,direct
+HOST,ad.10010.com,direct
+HOST,ad.abchina.com,direct
+HOST,ad.kazakinfo.com,direct
+HOST,ad.ourgame.com,direct
+HOST,adcdn.pingan.com,direct
+HOST,admin.dable.io,direct
+HOST,ads.tdbank.com,direct
+HOST,advert.kf5.com,direct
+HOST,afi-b.com,direct
+HOST,analytics.amplitude.com,direct
+HOST,anwb.webpower.eu,direct
+HOST,ap01.records.in.treasuredata.com,direct
+HOST,api.ads.tvb.com,direct
+HOST,api.docodoco.jp,direct
+HOST,api.karte.io,direct
+HOST,app-advertise.zhihuishu.com,direct
+HOST,app.adjust.com,direct
+HOST,app.appsflyer.com,direct
+HOST,artifactory.appodeal.com,direct
+HOST,awin1.com,direct
+HOST,buyad.bi-xenon.cn,direct
+HOST,c.office.com,direct
+HOST,captcha.su.baidu.com,direct
+HOST,catchup.thisisdax.com,direct
+HOST,cdn.duurzaam.greenchoice.nl,direct
+HOST,cdn.rozetka.com.ua,direct
+HOST,cindyholbrook.lpages.co,direct
+HOST,citiintl.122.2o7.net,direct
+HOST,cj.dotomi.com,direct
+HOST,cl.link-ag.net,direct
+HOST,classliving.lpages.co,direct
+HOST,click.appcast.io,direct
+HOST,click.avs.io,direct
+HOST,click.cptrack.de,direct
+HOST,click.simba.taobao.com,direct
+HOST,click.trafficguard.ai,direct
+HOST,click.virt.exacttarget.com,direct
+HOST,clickattr.wayup.com,direct
+HOST,cloud.notification-naviextras.com,direct
+HOST,cm-beacon.nakanohito.jp,direct
+HOST,cm-widget.nakanohito.jp,direct
+HOST,cmp.inmobi.com,direct
+HOST,crm-cdn.peek-cloppenburg.com,direct
+HOST,cs.silverpop.com,direct
+HOST,cutcaptcha.com,direct
+HOST,daikoku.ebis.ne.jp,direct
+HOST,data.digital.costco.ca,direct
+HOST,data.digital.costco.com,direct
+HOST,e.customeriomail.com,direct
+HOST,email.awscloud.com,direct
+HOST,email.elitedangerous.com,direct
+HOST,email.procook.co.uk,direct
+HOST,envato.market,direct
+HOST,f-gear.ec-optimizer.com,direct
+HOST,feed.adrelayer.com,direct
+HOST,forum.notebookreview.com,direct
+HOST,gate.first-id.fr,direct
+HOST,get.neofinancial.com,direct
+HOST,go.adjust.com,direct
+HOST,go.scorptec.com.au,direct
+HOST,goto.target.com,direct
+HOST,goto.walmart.com,direct
+HOST,grp07.ias.rakuten.co.jp,direct
+HOST,gs.statcounter.com,direct
+HOST,guce.advertising.com,direct
+HOST,hb.afl.rakuten.co.jp,direct
+HOST,health.halodoc.com,direct
+HOST,hidive.com,direct
+HOST,home.focusatwill.com,direct
+HOST,href.li,direct
+HOST,ia.hit.interia.pl,direct
+HOST,id.i2i.jp,direct
+HOST,img.ads.tvb.com,direct
+HOST,infra-api.newrelic.com,direct
+HOST,intersport.peerius.com,direct
+HOST,js.monitor.azure.com,direct
+HOST,learn.khanacademy.org,direct
+HOST,leechers-paradise.org,direct
+HOST,link.morningbrew.com,direct
+HOST,link.sylikes.com,direct
+HOST,linka.page,direct
+HOST,links.e.theatlantic.com,direct
+HOST,links.getblueshift.com,direct
+HOST,log.mmstat.com,direct
+HOST,logentries.com,direct
+HOST,login.sendpulse.com,direct
+HOST,ma135-r.analytics.edgekey.net,direct
+HOST,marketing.net.idealo-partner.com,direct
+HOST,media-consumer365.desigual.com,direct
+HOST,my.tealiumiq.com,direct
+HOST,netatmo.commander1.com,direct
+HOST,nineto5mac-d.openx.net,direct
+HOST,oa.tr.line.me,direct
+HOST,obituaries.therecord.com,direct
+HOST,official.paymaya.com,direct
+HOST,omniture.walmart.com,direct
+HOST,omsc.kpn.com,direct
+HOST,oneline.nextday.media,direct
+HOST,pagead.l.doubleclick.net,direct
+HOST,partner.everydays.de,direct
+HOST,promo.gramedia.com,direct
+HOST,proto2ad.durasite.net,direct
+HOST,pt.afl.rakuten.co.jp,direct
+HOST,public-cis.exponea.com,direct
+HOST,px.a8.net,direct
+HOST,radiofrance.targetspot.com,direct
+HOST,rd.bizrate.com,direct
+HOST,recommender.scarabresearch.com,direct
+HOST,redir.ownpage.fr,direct
+HOST,redir.tradedoubler.com,direct
+HOST,redirect.appmetrica.yandex.com,direct
+HOST,refer.discover.com,direct
+HOST,remembering.ca,direct
+HOST,res.ads.nicovideo.jp,direct
+HOST,sax.sina.com.cn,direct
+HOST,sbs.demdex.net,direct
+HOST,secureimage.securedataimages.com,direct
+HOST,smtp.focusgroupresearch.com,direct
+HOST,sponsor.nitropay.com,direct
+HOST,stash.roistat.com,direct
+HOST,str.hit.gemius.pl,direct
+HOST,support-beacon.nakanohito.jp,direct
+HOST,support-widget.nakanohito.jp,direct
+HOST,surveymyopinion.researchnow.com,direct
+HOST,tags.crwdcntrl.net,direct
+HOST,taiga.maven.io,direct
+HOST,thumbnail.thench.net,direct
+HOST,tlaol.com,direct
+HOST,tlh.gedidigital.it,direct
+HOST,tms.capitalone.com,direct
+HOST,torimochi.line-apps.com,direct
+HOST,tr.rdrtr.com,direct
+HOST,track.rutarget.ru,direct
+HOST,track.webgains.com,direct
+HOST,validate.perfdrive.com,direct
+HOST,vcentry2.valuecommerce.ne.jp,direct
+HOST,vcentry3.valuecommerce.ne.jp,direct
+HOST,www.dogpile.com,direct
+HOST,www.googleadservices.com,direct
+HOST,www.jdoqocy.com,direct
+HOST,www.statcounter.com,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/DNS/DNS.list
+# NAME: DNS
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:50
+# DOMAIN: 93
+# IP-CIDR: 26
+# TOTAL: 119
+HOST,1dot1dot1dot1.cloudflare-dns.com,direct
+HOST,8888.google,direct
+HOST,adblock.mydns.network,direct
+HOST,applied-privacy.net,direct
+HOST,cdn-doh.ssnm.xyz,direct
+HOST,chrome.cloudflare-dns.com,direct
+HOST,cloudflare-dns.com,direct
+HOST,dns-family.adguard.com,direct
+HOST,dns-nyc.aaflalo.me,direct
+HOST,dns-tls.qis.io,direct
+HOST,dns-unfiltered.adguard.com,direct
+HOST,dns.aa.net.uk,direct
+HOST,dns.aaflalo.me,direct
+HOST,dns.adguard.com,direct
+HOST,dns.alidns.com,direct
+HOST,dns.cfiec.net,direct
+HOST,dns.cloudflare.com,direct
+HOST,dns.containerpi.com,direct
+HOST,dns.dns-over-https.com,direct
+HOST,dns.dnsoverhttps.net,direct
+HOST,dns.flatuslifir.is,direct
+HOST,dns.google,direct
+HOST,dns.google.com,direct
+HOST,dns.hostux.net,direct
+HOST,dns.ipv6dns.com,direct
+HOST,dns.keweon.center,direct
+HOST,dns.nextdns.io,direct
+HOST,dns.quad9.net,direct
+HOST,dns.rubyfish.cn,direct
+HOST,dns.sb,direct
+HOST,dns.surfshark.com,direct
+HOST,dns.twnic.tw,direct
+HOST,dns10.quad9.net,direct
+HOST,dns11.quad9.net,direct
+HOST,dns9.quad9.net,direct
+HOST,doh-de.blahdns.com,direct
+HOST,doh-fi.blahdns.com,direct
+HOST,doh-jp.blahdns.com,direct
+HOST,doh-pure.onedns.net,direct
+HOST,doh.42l.fr,direct
+HOST,doh.armadillodns.net,direct
+HOST,doh.centraleu.pi-dns.com,direct
+HOST,doh.cleanbrowsing.org,direct
+HOST,doh.crypto.sx,direct
+HOST,doh.dns.sb,direct
+HOST,doh.dnslify.com,direct
+HOST,doh.eastus.pi-dns.com,direct
+HOST,doh.familyshield.opendns.com,direct
+HOST,doh.ffmuc.net,direct
+HOST,doh.li,direct
+HOST,doh.libredns.gr,direct
+HOST,doh.mullvad.net,direct
+HOST,doh.northeu.pi-dns.com,direct
+HOST,doh.onedns.net,direct
+HOST,doh.opendns.com,direct
+HOST,doh.powerdns.com,direct
+HOST,doh.powerdns.org,direct
+HOST,doh.pub,direct
+HOST,doh.qis.io,direct
+HOST,doh.sb,direct
+HOST,doh.seby.io,direct
+HOST,doh.securedns.eu,direct
+HOST,doh.tiar.app,direct
+HOST,doh.tiarap.org,direct
+HOST,doh.westus.pi-dns.com,direct
+HOST,doh.xfinity.com,direct
+HOST,dohdot.coxlab.net,direct
+HOST,dot-pure.onedns.net,direct
+HOST,dot.onedns.net,direct
+HOST,edns.233py.com,direct
+HOST,example.doh.blockerdns.com,direct
+HOST,family.canadianshield.cira.ca,direct
+HOST,family.cloudflare-dns.com,direct
+HOST,i.233py.com,direct
+HOST,ibksturm.synology.me,direct
+HOST,ibuki.cgnat.net,direct
+HOST,jcdns.fun,direct
+HOST,jp.tiar.app,direct
+HOST,jp.tiarap.org,direct
+HOST,mozilla.cloudflare-dns.com,direct
+HOST,odvr.nic.cz,direct
+HOST,one.one.one.one,direct
+HOST,opera.cloudflare-dns.com,direct
+HOST,ordns.he.net,direct
+HOST,private.canadianshield.cira.ca,direct
+HOST,protected.canadianshield.cira.ca,direct
+HOST,rdns.faelix.net,direct
+HOST,rubyfish.cn,direct
+HOST,sdns.233py.com,direct
+HOST,security-filter-dns.cleanbrowsing.org,direct
+HOST,security.cloudflare-dns.com,direct
+HOST,sm2.doh.pub,direct
+HOST,unfiltered.adguard-dns.com,direct
+IP-CIDR,1.0.0.2/31,direct
+IP-CIDR,1.1.1.1/32,direct
+IP-CIDR,1.1.1.2/31,direct
+IP-CIDR,101.101.101.101/32,direct
+IP-CIDR,114.114.114.114/32,direct
+IP-CIDR,117.50.22.22/32,direct
+IP-CIDR,118.89.110.78/32,direct
+IP-CIDR,119.29.107.85/32,direct
+IP-CIDR,119.29.29.29/32,direct
+IP-CIDR,12.159.2.159/32,direct
+IP-CIDR,136.243.69.38/32,direct
+IP-CIDR,176.103.130.130/32,direct
+IP-CIDR,176.9.62.58/32,direct
+IP-CIDR,185.184.222.222/32,direct
+IP-CIDR,185.222.222.222/32,direct
+IP-CIDR,213.239.207.143/32,direct
+IP-CIDR,220.248.179.9/32,direct
+IP-CIDR,223.5.5.5/32,direct
+IP-CIDR,223.6.6.6/32,direct
+IP-CIDR,47.96.179.163/32,direct
+IP-CIDR,52.80.66.66/32,direct
+IP-CIDR,58.20.127.170/32,direct
+IP-CIDR,58.20.127.238/32,direct
+IP-CIDR,8.8.4.4/32,direct
+IP-CIDR,8.8.8.8/32,direct
+IP-CIDR,9.9.9.9/32,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/NTPService/NTPService.list
+# NAME: NTPService
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:50
+# DOMAIN-SUFFIX: 82
+# TOTAL: 82
+HOST-SUFFIX,cn.ntp.org.cn,direct
+HOST-SUFFIX,de.ntp.org.cn,direct
+HOST-SUFFIX,edu.ntp.org.cn,direct
+HOST-SUFFIX,hk.ntp.org.cn,direct
+HOST-SUFFIX,ina.ntp.org.cn,direct
+HOST-SUFFIX,jp.ntp.org.cn,direct
+HOST-SUFFIX,kr.ntp.org.cn,direct
+HOST-SUFFIX,ntp.aliyun.com,direct
+HOST-SUFFIX,ntp.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp.sjtu.edu.cn,direct
+HOST-SUFFIX,ntp.tencent.com,direct
+HOST-SUFFIX,ntp1.aliyun.com,direct
+HOST-SUFFIX,ntp1.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp10.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp11.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp12.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp2.aliyun.com,direct
+HOST-SUFFIX,ntp2.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp3.aliyun.com,direct
+HOST-SUFFIX,ntp3.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp4.aliyun.com,direct
+HOST-SUFFIX,ntp4.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp5.aliyun.com,direct
+HOST-SUFFIX,ntp5.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp6.aliyun.com,direct
+HOST-SUFFIX,ntp6.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp7.aliyun.com,direct
+HOST-SUFFIX,ntp7.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp8.cloud.aliyuncs.com,direct
+HOST-SUFFIX,ntp9.cloud.aliyuncs.com,direct
+HOST-SUFFIX,pool.ntp.org,direct
+HOST-SUFFIX,s1a.time.edu.cn,direct
+HOST-SUFFIX,s1b.time.edu.cn,direct
+HOST-SUFFIX,s1c.time.edu.cn,direct
+HOST-SUFFIX,s1d.time.edu.cn,direct
+HOST-SUFFIX,s1e.time.edu.cn,direct
+HOST-SUFFIX,s2a.time.edu.cn,direct
+HOST-SUFFIX,s2b.time.edu.cn,direct
+HOST-SUFFIX,s2c.time.edu.cn,direct
+HOST-SUFFIX,s2d.time.edu.cn,direct
+HOST-SUFFIX,s2e.time.edu.cn,direct
+HOST-SUFFIX,s2f.time.edu.cn,direct
+HOST-SUFFIX,s2g.time.edu.cn,direct
+HOST-SUFFIX,s2h.time.edu.cn,direct
+HOST-SUFFIX,s2k.time.edu.cn,direct
+HOST-SUFFIX,s2m.time.edu.cn,direct
+HOST-SUFFIX,sgp.ntp.org.cn,direct
+HOST-SUFFIX,time.apple.com,direct
+HOST-SUFFIX,time.asia.apple.com,direct
+HOST-SUFFIX,time.nist.gov,direct
+HOST-SUFFIX,time.pool.aliyun.com,direct
+HOST-SUFFIX,time.windows.com,direct
+HOST-SUFFIX,time1.aliyun.com,direct
+HOST-SUFFIX,time1.apple.com,direct
+HOST-SUFFIX,time1.cloud.tencent.com,direct
+HOST-SUFFIX,time1.google.com,direct
+HOST-SUFFIX,time1.tencentyun.com,direct
+HOST-SUFFIX,time2.aliyun.com,direct
+HOST-SUFFIX,time2.apple.com,direct
+HOST-SUFFIX,time2.cloud.tencent.com,direct
+HOST-SUFFIX,time2.google.com,direct
+HOST-SUFFIX,time2.tencentyun.com,direct
+HOST-SUFFIX,time3.aliyun.com,direct
+HOST-SUFFIX,time3.apple.com,direct
+HOST-SUFFIX,time3.cloud.tencent.com,direct
+HOST-SUFFIX,time3.google.com,direct
+HOST-SUFFIX,time3.tencentyun.com,direct
+HOST-SUFFIX,time4.aliyun.com,direct
+HOST-SUFFIX,time4.apple.com,direct
+HOST-SUFFIX,time4.cloud.tencent.com,direct
+HOST-SUFFIX,time4.google.com,direct
+HOST-SUFFIX,time4.tencentyun.com,direct
+HOST-SUFFIX,time5.aliyun.com,direct
+HOST-SUFFIX,time5.apple.com,direct
+HOST-SUFFIX,time5.cloud.tencent.com,direct
+HOST-SUFFIX,time5.tencentyun.com,direct
+HOST-SUFFIX,time6.aliyun.com,direct
+HOST-SUFFIX,time6.apple.com,direct
+HOST-SUFFIX,time7.aliyun.com,direct
+HOST-SUFFIX,time7.apple.com,direct
+HOST-SUFFIX,tw.ntp.org.cn,direct
+HOST-SUFFIX,us.ntp.org.cn,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/360Cloud/360Cloud.list
+# NAME: 360Cloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 7
+# IP-CIDR6: 2
+# TOTAL: 9
+IP-CIDR,101.197.0.0/16,direct
+IP-CIDR,101.198.0.0/17,direct
+IP-CIDR,101.198.128.0/18,direct
+IP-CIDR,101.198.192.0/19,direct
+IP-CIDR,101.199.32.0/19,direct
+IP-CIDR,104.192.108.0/23,direct
+IP-CIDR,104.192.110.0/24,direct
+IP6-CIDR,2405:a900:ffee::/48,direct
+IP6-CIDR,2405:a900:fffe::/48,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/BaiduCloud/BaiduCloud.list
+# NAME: BaiduCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 34
+# IP-CIDR6: 4
+# TOTAL: 38
+IP-CIDR,104.193.88.0/23,direct
+IP-CIDR,104.193.90.0/24,direct
+IP-CIDR,106.12.0.0/17,direct
+IP-CIDR,106.12.128.0/18,direct
+IP-CIDR,106.12.192.0/19,direct
+IP-CIDR,106.12.224.0/20,direct
+IP-CIDR,106.12.240.0/21,direct
+IP-CIDR,106.13.0.0/17,direct
+IP-CIDR,106.13.128.0/18,direct
+IP-CIDR,106.13.192.0/19,direct
+IP-CIDR,106.13.224.0/20,direct
+IP-CIDR,106.13.240.0/22,direct
+IP-CIDR,106.13.252.0/22,direct
+IP-CIDR,119.75.208.0/20,direct
+IP-CIDR,120.48.0.0/17,direct
+IP-CIDR,150.242.120.0/24,direct
+IP-CIDR,150.242.122.0/23,direct
+IP-CIDR,154.85.32.0/19,direct
+IP-CIDR,180.76.0.0/18,direct
+IP-CIDR,180.76.112.0/21,direct
+IP-CIDR,180.76.120.0/23,direct
+IP-CIDR,180.76.124.0/22,direct
+IP-CIDR,180.76.128.0/18,direct
+IP-CIDR,180.76.192.0/22,direct
+IP-CIDR,180.76.196.0/23,direct
+IP-CIDR,180.76.200.0/21,direct
+IP-CIDR,180.76.208.0/20,direct
+IP-CIDR,180.76.224.0/19,direct
+IP-CIDR,180.76.76.0/24,direct
+IP-CIDR,182.61.160.0/19,direct
+IP-CIDR,182.61.64.0/18,direct
+IP-CIDR,185.10.104.0/24,direct
+IP-CIDR,45.113.192.0/22,direct
+IP-CIDR,63.243.252.0/24,direct
+IP6-CIDR,2400:da00::/32,direct
+IP6-CIDR,2402:2b40:8000::/36,direct
+IP6-CIDR,2402:2b40:a000::/36,direct
+IP6-CIDR,240c:4000::/22,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/HuaweiCloud/HuaweiCloud.list
+# NAME: HuaweiCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 29
+# IP-CIDR6: 2
+# TOTAL: 31
+IP-CIDR,103.31.200.0/22,direct
+IP-CIDR,114.116.224.0/19,direct
+IP-CIDR,117.78.0.0/18,direct
+IP-CIDR,119.3.0.0/16,direct
+IP-CIDR,121.36.0.0/15,direct
+IP-CIDR,122.112.128.0/18,direct
+IP-CIDR,122.112.196.0/22,direct
+IP-CIDR,122.112.200.0/21,direct
+IP-CIDR,122.112.208.0/20,direct
+IP-CIDR,122.112.224.0/19,direct
+IP-CIDR,124.70.128.0/18,direct
+IP-CIDR,124.70.240.0/20,direct
+IP-CIDR,139.159.128.0/19,direct
+IP-CIDR,139.159.160.0/22,direct
+IP-CIDR,139.159.168.0/22,direct
+IP-CIDR,139.159.176.0/20,direct
+IP-CIDR,139.159.192.0/18,direct
+IP-CIDR,139.9.0.0/17,direct
+IP-CIDR,139.9.128.0/20,direct
+IP-CIDR,139.9.160.0/19,direct
+IP-CIDR,139.9.192.0/19,direct
+IP-CIDR,43.254.0.0/22,direct
+IP-CIDR,49.4.0.0/19,direct
+IP-CIDR,49.4.112.0/21,direct
+IP-CIDR,49.4.120.0/22,direct
+IP-CIDR,49.4.124.0/23,direct
+IP-CIDR,49.4.126.0/24,direct
+IP-CIDR,49.4.48.0/20,direct
+IP-CIDR,49.4.64.0/19,direct
+IP6-CIDR,2407:c080:1000::/37,direct
+IP6-CIDR,2407:c080::/36,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/JingDongCloud/JingDongCloud.list
+# NAME: JingDongCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:50
+# IP-CIDR: 4
+# IP-CIDR6: 4
+# TOTAL: 8
+IP-CIDR,101.124.0.0/16,direct
+IP-CIDR,103.224.220.0/22,direct
+IP-CIDR,114.67.128.0/17,direct
+IP-CIDR,117.72.248.0/22,direct
+IP6-CIDR,2402:db40::/33,direct
+IP6-CIDR,2402:dfc0:50::/44,direct
+IP6-CIDR,2402:dfc0::/44,direct
+IP6-CIDR,2403:1ec0:1200::/48,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/KingsoftCloud/KingsoftCloud.list
+# NAME: KingsoftCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 11
+# IP-CIDR6: 1
+# TOTAL: 12
+IP-CIDR,103.26.66.0/23,direct
+IP-CIDR,110.43.0.0/22,direct
+IP-CIDR,110.43.32.0/19,direct
+IP-CIDR,120.131.0.0/20,direct
+IP-CIDR,120.92.0.0/21,direct
+IP-CIDR,120.92.10.0/23,direct
+IP-CIDR,120.92.12.0/22,direct
+IP-CIDR,120.92.16.0/20,direct
+IP-CIDR,120.92.216.0/22,direct
+IP-CIDR,120.92.32.0/19,direct
+IP-CIDR,120.92.64.0/18,direct
+IP6-CIDR,2401:1d40::/32,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/NeteaseCloud/NeteaseCloud.list
+# NAME: NeteaseCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 29
+# TOTAL: 29
+IP-CIDR,103.196.64.0/22,direct
+IP-CIDR,103.71.120.0/21,direct
+IP-CIDR,103.71.128.0/22,direct
+IP-CIDR,103.71.196.0/22,direct
+IP-CIDR,103.71.200.0/22,direct
+IP-CIDR,103.72.12.0/22,direct
+IP-CIDR,103.72.128.0/21,direct
+IP-CIDR,103.72.16.0/20,direct
+IP-CIDR,103.72.32.0/20,direct
+IP-CIDR,103.72.48.0/21,direct
+IP-CIDR,103.74.32.0/20,direct
+IP-CIDR,106.2.32.0/19,direct
+IP-CIDR,106.2.64.0/18,direct
+IP-CIDR,114.113.196.0/22,direct
+IP-CIDR,114.113.200.0/22,direct
+IP-CIDR,123.58.160.0/19,direct
+IP-CIDR,223.252.192.0/19,direct
+IP-CIDR,42.186.0.0/16,direct
+IP-CIDR,45.127.128.0/22,direct
+IP-CIDR,45.253.112.0/21,direct
+IP-CIDR,45.253.132.0/22,direct
+IP-CIDR,45.253.136.0/21,direct
+IP-CIDR,45.253.144.0/20,direct
+IP-CIDR,45.253.160.0/19,direct
+IP-CIDR,45.253.192.0/19,direct
+IP-CIDR,45.253.224.0/20,direct
+IP-CIDR,45.253.240.0/22,direct
+IP-CIDR,45.253.96.0/20,direct
+IP-CIDR,59.111.0.0/16,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/TencentCloud/TencentCloud.list
+# NAME: TencentCloud
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 102
+# IP-CIDR6: 2
+# TOTAL: 104
+IP-CIDR,1.116.116.0/22,direct
+IP-CIDR,1.116.216.0/23,direct
+IP-CIDR,1.117.118.0/23,direct
+IP-CIDR,1.117.218.0/23,direct
+IP-CIDR,1.12.102.0/23,direct
+IP-CIDR,1.12.116.0/22,direct
+IP-CIDR,1.12.212.0/23,direct
+IP-CIDR,1.13.116.0/22,direct
+IP-CIDR,1.14.104.0/23,direct
+IP-CIDR,1.14.206.0/23,direct
+IP-CIDR,1.15.102.0/23,direct
+IP-CIDR,1.15.208.0/23,direct
+IP-CIDR,103.238.16.0/22,direct
+IP-CIDR,103.38.116.0/22,direct
+IP-CIDR,103.7.28.0/22,direct
+IP-CIDR,106.52.0.0/14,direct
+IP-CIDR,109.244.0.0/16,direct
+IP-CIDR,111.229.0.0/16,direct
+IP-CIDR,111.230.0.0/15,direct
+IP-CIDR,115.159.0.0/16,direct
+IP-CIDR,118.126.64.0/18,direct
+IP-CIDR,118.24.0.0/15,direct
+IP-CIDR,118.89.0.0/16,direct
+IP-CIDR,119.27.160.0/19,direct
+IP-CIDR,119.28.0.0/15,direct
+IP-CIDR,119.45.0.0/16,direct
+IP-CIDR,120.88.56.0/23,direct
+IP-CIDR,121.51.0.0/16,direct
+IP-CIDR,122.152.192.0/18,direct
+IP-CIDR,123.206.0.0/15,direct
+IP-CIDR,128.108.0.0/16,direct
+IP-CIDR,129.204.0.0/16,direct
+IP-CIDR,129.211.0.0/16,direct
+IP-CIDR,129.28.0.0/16,direct
+IP-CIDR,132.232.0.0/16,direct
+IP-CIDR,134.175.0.0/16,direct
+IP-CIDR,139.155.0.0/16,direct
+IP-CIDR,139.186.0.0/16,direct
+IP-CIDR,139.199.0.0/16,direct
+IP-CIDR,140.143.0.0/16,direct
+IP-CIDR,146.56.192.0/18,direct
+IP-CIDR,148.70.0.0/16,direct
+IP-CIDR,150.158.0.0/16,direct
+IP-CIDR,152.136.0.0/16,direct
+IP-CIDR,154.8.128.0/17,direct
+IP-CIDR,162.14.0.0/16,direct
+IP-CIDR,172.81.192.0/18,direct
+IP-CIDR,175.24.0.0/16,direct
+IP-CIDR,182.254.0.0/16,direct
+IP-CIDR,188.131.128.0/17,direct
+IP-CIDR,192.144.128.0/17,direct
+IP-CIDR,193.112.0.0/16,direct
+IP-CIDR,203.195.128.0/17,direct
+IP-CIDR,203.205.128.0/19,direct
+IP-CIDR,203.205.176.0/22,direct
+IP-CIDR,203.205.188.0/24,direct
+IP-CIDR,203.205.191.0/24,direct
+IP-CIDR,203.205.193.0/24,direct
+IP-CIDR,203.205.194.0/23,direct
+IP-CIDR,203.205.218.0/23,direct
+IP-CIDR,203.205.220.0/22,direct
+IP-CIDR,203.205.224.0/24,direct
+IP-CIDR,203.205.232.0/21,direct
+IP-CIDR,203.205.240.0/24,direct
+IP-CIDR,203.205.242.0/24,direct
+IP-CIDR,203.205.244.0/23,direct
+IP-CIDR,203.205.248.0/21,direct
+IP-CIDR,210.73.160.0/19,direct
+IP-CIDR,211.152.128.0/22,direct
+IP-CIDR,211.152.132.0/23,direct
+IP-CIDR,211.152.136.0/23,direct
+IP-CIDR,211.152.144.0/22,direct
+IP-CIDR,211.152.148.0/23,direct
+IP-CIDR,211.152.152.0/22,direct
+IP-CIDR,211.152.156.0/24,direct
+IP-CIDR,211.159.128.0/17,direct
+IP-CIDR,212.129.128.0/17,direct
+IP-CIDR,212.64.0.0/17,direct
+IP-CIDR,42.187.128.0/17,direct
+IP-CIDR,42.194.128.0/17,direct
+IP-CIDR,43.242.252.0/22,direct
+IP-CIDR,43.247.196.0/22,direct
+IP-CIDR,45.40.192.0/18,direct
+IP-CIDR,49.232.0.0/14,direct
+IP-CIDR,49.51.0.0/19,direct
+IP-CIDR,49.51.104.0/22,direct
+IP-CIDR,49.51.108.0/23,direct
+IP-CIDR,49.51.128.0/18,direct
+IP-CIDR,49.51.192.0/20,direct
+IP-CIDR,49.51.224.0/23,direct
+IP-CIDR,49.51.228.0/22,direct
+IP-CIDR,49.51.232.0/21,direct
+IP-CIDR,49.51.240.0/20,direct
+IP-CIDR,49.51.32.0/20,direct
+IP-CIDR,49.51.48.0/21,direct
+IP-CIDR,49.51.62.0/23,direct
+IP-CIDR,49.51.64.0/19,direct
+IP-CIDR,49.51.96.0/21,direct
+IP-CIDR,58.87.64.0/18,direct
+IP-CIDR,62.234.0.0/16,direct
+IP-CIDR,81.68.0.0/14,direct
+IP-CIDR,94.191.0.0/17,direct
+IP6-CIDR,2001:df6:f400::/48,direct
+IP6-CIDR,2402:4e00::/32,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Cloud/CloudCN/CloudCN.list
+# NAME: CloudCN
+# AUTHOR: LM-Firefly
+# REPO: https://github.com/LM-Firefly/Rules
+# UPDATED: 2025-06-06 09:18:51
+# IP-CIDR: 216
+# IP-CIDR6: 15
+# TOTAL: 231
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/WeType/WeType.list
+# NAME: WeType
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:20:02
+# DOMAIN: 1
+# TOTAL: 1
+HOST,wetype.weixin.qq.com,direct
+
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Direct/Direct.list
+# NAME: Direct
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-08-12 02:08:14
+# DOMAIN: 56
+# DOMAIN-KEYWORD: 36
+# DOMAIN-SUFFIX: 139
+# PROCESS-NAME: 36
+# USER-AGENT: 1
+# TOTAL: 268
+HOST,ad.12306.cn,direct
+HOST,ain.bgm.tv,direct
+HOST,alt1-mtalk.google.com,direct
+HOST,alt2-mtalk.google.com,direct
+HOST,alt3-mtalk.google.com,direct
+HOST,alt4-mtalk.google.com,direct
+HOST,alt5-mtalk.google.com,direct
+HOST,alt6-mtalk.google.com,direct
+HOST,alt7-mtalk.google.com,direct
+HOST,alt8-mtalk.google.com,direct
+HOST,analytics.95516.com,direct
+HOST,analytics.strava.com,direct
+HOST,bdtj.tagtic.cn,direct
+HOST,cdn.jsdelivr.net,direct
+HOST,clientservices.googleapis.com,direct
+HOST,deo.shopeemobile.com,direct
+HOST,dl.google.com,direct
+HOST,dl.l.google.com,direct
+HOST,eco-push-api-client.meiqia.com,direct
+HOST,errlog.umeng.com,direct
+HOST,fairplay.l.qq.com,direct
+HOST,image.maimn.com,direct
+HOST,img.bfzypic.com,direct
+HOST,img.ffzypic.com,direct
+HOST,img.kuaikanzy.net,direct
+HOST,img.liangzipic.com,direct
+HOST,init.ess.apple.com,direct
+HOST,itunes.apple.com,direct
+HOST,lain.bgm.tv,direct
+HOST,livew.l.qq.com,direct
+HOST,m3u8.255tv.tk,direct
+HOST,m3u8.mstopq.com,direct
+HOST,msg.umeng.com,direct
+HOST,msg.umengcloud.com,direct
+HOST,mtalk.google.com,direct
+HOST,new-api.meiqia.com,direct
+HOST,ok.zuidapic.com,direct
+HOST,origin-a.akamaihd.net,direct
+HOST,rewards.hypixel.net,direct
+HOST,sdk.alibaba.com.ailbaba.me,direct
+HOST,smp-device-content.apple.com,direct
+HOST,static.jssp.tv,direct
+HOST,sycm.mmstat.com,direct
+HOST,tiao.cjkypo.com,direct
+HOST,time.apple.com,direct
+HOST,tracking.miui.com,direct
+HOST,ts.thefilehosting.com,direct
+HOST,update.googleapis.com,direct
+HOST,vd.l.qq.com,direct
+HOST,vi.l.qq.com,direct
+HOST,vip.ffzyread.com,direct
+HOST,vip.imgffzy.com,direct
+HOST-SUFFIX,52pt.site,direct
+HOST-SUFFIX,acg.rip,direct
+HOST-SUFFIX,acm.org,direct
+HOST-SUFFIX,aidoru-online.me,direct
+HOST-SUFFIX,alpharatio.cc,direct
+HOST-SUFFIX,animebytes.tv,direct
+HOST-SUFFIX,anthelion.me,direct
+HOST-SUFFIX,asiancinema.me,direct
+HOST-SUFFIX,avgv.cc,direct
+HOST-SUFFIX,avistaz.to,direct
+HOST-SUFFIX,awesome-hd.me,direct
+HOST-SUFFIX,baomitu.com,direct
+HOST-SUFFIX,beitai.pt,direct
+HOST-SUFFIX,beyond-hd.me,direct
+HOST-SUFFIX,bibliotik.me,direct
+HOST-SUFFIX,blackwell-synergy.com,direct
+HOST-SUFFIX,blog.google,direct
+HOST-SUFFIX,blutopia.xyz,direct
+HOST-SUFFIX,bootcss.com,direct
+HOST-SUFFIX,broadcasthe.net,direct
+HOST-SUFFIX,bt.byr.cn,direct
+HOST-SUFFIX,bt.neu6.edu.cn,direct
+HOST-SUFFIX,btschool.club,direct
+HOST-SUFFIX,cabdirect.org,direct
+HOST-SUFFIX,ccfbits.org,direct
+HOST-SUFFIX,cgpeers.com,direct
+HOST-SUFFIX,cinemageddon.net,direct
+HOST-SUFFIX,cinematik.net,direct
+HOST-SUFFIX,cinemaz.to,direct
+HOST-SUFFIX,classix-unlimited.co.uk,direct
+HOST-SUFFIX,comicat.org,direct
+HOST-SUFFIX,concertos.live,direct
+HOST-SUFFIX,dicmusic.club,direct
+HOST-SUFFIX,discfan.net,direct
+HOST-SUFFIX,diskstation.me,direct
+HOST-SUFFIX,dizhensubao.getui.com,direct
+HOST-SUFFIX,doi.org,direct
+HOST-SUFFIX,dscloud.biz,direct
+HOST-SUFFIX,dscloud.me,direct
+HOST-SUFFIX,dscloud.mobi,direct
+HOST-SUFFIX,dsmynas.com,direct
+HOST-SUFFIX,dsmynas.net,direct
+HOST-SUFFIX,dsmynas.org,direct
+HOST-SUFFIX,dxdhd.com,direct
+HOST-SUFFIX,eastgame.org,direct
+HOST-SUFFIX,empornium.me,direct
+HOST-SUFFIX,et8.org,direct
+HOST-SUFFIX,exoticaz.to,direct
+HOST-SUFFIX,f.video.weibocdn.com,direct
+HOST-SUFFIX,familyds.com,direct
+HOST-SUFFIX,familyds.net,direct
+HOST-SUFFIX,familyds.org,direct
+HOST-SUFFIX,filelist.io,direct
+HOST-SUFFIX,fus.cdn.krcom.cn,direct
+HOST-SUFFIX,gazellegames.net,direct
+HOST-SUFFIX,gfxpeers.net,direct
+HOST-SUFFIX,googletraveladservices.com,direct
+HOST-SUFFIX,hd-space.org,direct
+HOST-SUFFIX,hd4.xyz,direct
+HOST-SUFFIX,hd4fans.org,direct
+HOST-SUFFIX,hdarea.co,direct
+HOST-SUFFIX,hdatmos.club,direct
+HOST-SUFFIX,hdbd.us,direct
+HOST-SUFFIX,hdbits.org,direct
+HOST-SUFFIX,hdchina.org,direct
+HOST-SUFFIX,hdcity.city,direct
+HOST-SUFFIX,hddolby.com,direct
+HOST-SUFFIX,hdfans.org,direct
+HOST-SUFFIX,hdhome.org,direct
+HOST-SUFFIX,hdpost.top,direct
+HOST-SUFFIX,hdroute.org,direct
+HOST-SUFFIX,hdsky.me,direct
+HOST-SUFFIX,hdtime.org,direct
+HOST-SUFFIX,hdupt.com,direct
+HOST-SUFFIX,hdzone.me,direct
+HOST-SUFFIX,hitpt.com,direct
+HOST-SUFFIX,hudbt.hust.edu.cn,direct
+HOST-SUFFIX,i234.me,direct
+HOST-SUFFIX,icetorrent.org,direct
+HOST-SUFFIX,ieee.org,direct
+HOST-SUFFIX,j99.info,direct
+HOST-SUFFIX,jiasule.com,direct
+HOST-SUFFIX,joyhd.net,direct
+HOST-SUFFIX,jpopsuki.eu,direct
+HOST-SUFFIX,jstor.org,direct
+HOST-SUFFIX,karagarga.in,direct
+HOST-SUFFIX,keepfrds.com,direct
+HOST-SUFFIX,koodomobile.ca,direct
+HOST-SUFFIX,koodomobile.com,direct
+HOST-SUFFIX,leaguehd.com,direct
+HOST-SUFFIX,lztr.me,direct
+HOST-SUFFIX,m-team.cc,direct
+HOST-SUFFIX,madsrevolution.net,direct
+HOST-SUFFIX,moecat.best,direct
+HOST-SUFFIX,msg.vg,direct
+HOST-SUFFIX,myanonamouse.net,direct
+HOST-SUFFIX,myds.me,direct
+HOST-SUFFIX,nanyangpt.com,direct
+HOST-SUFFIX,nature.com,direct
+HOST-SUFFIX,ncore.cc,direct
+HOST-SUFFIX,nebulance.io,direct
+HOST-SUFFIX,nicept.net,direct
+HOST-SUFFIX,npupt.com,direct
+HOST-SUFFIX,ol.epicgames.com,direct
+HOST-SUFFIX,open.cd,direct
+HOST-SUFFIX,oppaiti.me,direct
+HOST-SUFFIX,orpheus.network,direct
+HOST-SUFFIX,osapublishing.org,direct
+HOST-SUFFIX,oup.com,direct
+HOST-SUFFIX,ourbits.club,direct
+HOST-SUFFIX,passthepopcorn.me,direct
+HOST-SUFFIX,pornbits.net,direct
+HOST-SUFFIX,privatehd.to,direct
+HOST-SUFFIX,pterclub.com,direct
+HOST-SUFFIX,pthome.net,direct
+HOST-SUFFIX,ptsbao.club,direct
+HOST-SUFFIX,redacted.ch,direct
+HOST-SUFFIX,researchgate.net,direct
+HOST-SUFFIX,sciencemag.org,direct
+HOST-SUFFIX,scopus.com,direct
+HOST-SUFFIX,sdbits.org,direct
+HOST-SUFFIX,skyey2.com,direct
+HOST-SUFFIX,soulvoice.club,direct
+HOST-SUFFIX,springer.com,direct
+HOST-SUFFIX,springernature.com,direct
+HOST-SUFFIX,springsunday.net,direct
+HOST-SUFFIX,staticfile.org,direct
+HOST-SUFFIX,synology.me,direct
+HOST-SUFFIX,tjupt.org,direct
+HOST-SUFFIX,totheglory.im,direct
+HOST-SUFFIX,tracking-protection.cdn.mozilla.net,direct
+HOST-SUFFIX,trontv.com,direct
+HOST-SUFFIX,uhdbits.org,direct
+HOST-SUFFIX,upaiyun.com,direct
+HOST-SUFFIX,weather-analytics-events.apple.com,direct
+HOST-SUFFIX,weather-data.apple.com,direct
+HOST-SUFFIX,weather-map.apple.com,direct
+HOST-SUFFIX,wiley.com,direct
+HOST-SUFFIX,xunlei.com,direct
+HOST-KEYWORD,amp-api.podcasts.apple.com,direct
+HOST-KEYWORD,anti-ad.net,direct
+HOST-KEYWORD,api-adservices.apple.com,direct
+HOST-KEYWORD,api.smoot.apple.cn,direct
+HOST-KEYWORD,api.smoot.apple.com,direct
+HOST-KEYWORD,aw-s.tripcdn.com,direct
+HOST-KEYWORD,ax1x.com,direct
+HOST-KEYWORD,bfzycdn.com,direct
+HOST-KEYWORD,buy.itunes.apple.com,direct
+HOST-KEYWORD,cnki.net,direct
+HOST-KEYWORD,ctc.qzs.qzone.qq.com,direct
+HOST-KEYWORD,deepdyve,direct
+HOST-KEYWORD,els-cdn,direct
+HOST-KEYWORD,elsevier,direct
+HOST-KEYWORD,ess.apple.com,direct
+HOST-KEYWORD,gsa.apple.com,direct
+HOST-KEYWORD,humb.apple.com,direct
+HOST-KEYWORD,icloud.com,direct
+HOST-KEYWORD,ls.apple.com,direct
+HOST-KEYWORD,o.lencr.org,direct
+HOST-KEYWORD,pkulaw,direct
+HOST-KEYWORD,push.apple.com,direct
+HOST-KEYWORD,readcube,direct
+HOST-KEYWORD,sciencedirect,direct
+HOST-KEYWORD,ssl.apple.com,direct
+HOST-KEYWORD,trip.com,direct
+HOST-KEYWORD,ttcdn-tos.kkimg.cc,direct
+HOST-KEYWORD,vip.ffzy-online,direct
+HOST-KEYWORD,vip.ffzy-play,direct
+HOST-KEYWORD,vip.kuaikan-cdn,direct
+HOST-KEYWORD,vip.lz-cdn,direct
+HOST-KEYWORD,wanfangdata,direct
+HOST-KEYWORD,wb_ad,direct
+HOST-KEYWORD,weather-adge.apple.com,direct
+HOST-KEYWORD,weather-edge.apple.com,direct
+HOST-KEYWORD,westlawchina,direct
