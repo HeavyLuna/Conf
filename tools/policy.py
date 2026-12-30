@@ -48,8 +48,8 @@ def _groups(groups):
                 or len(set(members)) != len(members)):
             raise ValueError(f'{key}: invalid select group or unknown/duplicate member')
         if key == 'nodes' or 'filter' in group:
-            if not set(members) <= PLANS.keys():
-                raise ValueError(f'{key}: expected upstream plan members')
+            if members != ['plan_a']:
+                raise ValueError(f'{key}: expected plan_a only')
         elif 'plan_b' in members and (key != 'proxy' or members[0] == 'plan_b'):
             raise ValueError(f'{key}: plan_b is manual-only on proxy and cannot be the default first member')
         if 'filter' in group:
@@ -158,7 +158,7 @@ def surge_rules(rules, groups, mapping):
         if key == 'LAN':
             lines.append('# Local traffic and explicit direct allowlist precede all subscriptions.')
         elif key == 'HK':
-            lines.append('# US and SG have identical targets: enable only one of the two lines.')
+            lines.append('# US and SG overlap; the first enabled match wins.')
         elif key == 'Telegram':
             lines.append('# Specific services before broad media/domain collections.')
         target = _target(rule['policy'], groups)
@@ -183,7 +183,7 @@ def surge_groups(groups, interval):
         if key in {'mainland', 'global_media', 'game'}:
             lines.append('')
         if key == 'mainland':
-            lines.append('# Choice order: DIRECT, Proxy, Nodes, country nodes, REJECT.')
+            lines.append('# The first member is the initial choice.')
         members = group['members']
         if key == 'nodes' or 'filter' in group:
             plans = ', '.join(PLANS[m] for m in members)

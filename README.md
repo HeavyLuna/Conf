@@ -30,12 +30,21 @@
 | 内容 | 编辑入口 |
 | --- | --- |
 | 分类来源及自定义条件 | [sources.conf](<tools/surge/sources.conf>) |
+| 精简版规则正文 | [lite.conf](<tools/surge/lite.conf>)，策略组与完整版共用 |
 | 匹配顺序、策略和启停 | [rules.yaml](<config/rules.yaml>) |
 | 策略组和地区过滤 | [groups.yaml](<config/groups.yaml>) |
 | 通用选项 | [general.yaml](<config/general.yaml>) |
 | 可选功能 | [作用域](<config/mitm.yaml>)、[重写](<config/rewrite.yaml>)、[模块](<config/modules.yaml>) |
 
 配置目录中的 YAML 文件使用严格 JSON 子集：双引号、无注释、无尾逗号、键不重复。按顺序匹配，兜底规则只能有一条且必须放在末尾。修改输入后重新构建，不直接编辑生成文件。
+
+选择组首项为建议初始值，客户端可能保留已有选择。拦截组首选 `REJECT`；Global、Google、Telegram、AI Suite、Global Media 首选 Proxy。地区组和 Nodes 仅使用第一来源，第二来源只能从 Proxy 手选。地区匹配支持中文、英文、地区代码与旗帜；动态生成时无匹配节点的地区组使用 `REJECT`。
+
+### 渲染接口 v1
+
+[渲染器](<scripts/render.js>) 导出 `RENDER_API`、`identifyClient(ua)` 和异步 `render({client, profile, sources, overrides, extensions, codec, diagnostics})`。调用者提供目标平台、对应的配置片段和已取得的节点数据；不需要传入 HTTP 客户端或原始请求。`sources` 每项包含 `enabled`、`prefix`、`group` 和 `nodes`。`overrides.revision` 为规则版本的 40 位提交 SHA。YAML 输出使用 `codec.dump`，文本格式可提供 `codec.produce`。默认过滤关闭 TLS 证书验证的节点。
+
+`extensions.defaults` 仅可将组内现有成员前移；`extensions.routes` 按顺序接受 `{domains, ips, policy}`，位于显式阻断项之后、公共规则之前。除内置动作外，只能引用 `extensions.policies` 中已确认存在的外部策略。声明不会创建策略。示例输出可用 `node scripts/test_render.js --sample` 生成，数据和版本号均为测试占位值。
 
 需要 Git、Python 3.9+ 和 Node.js 14.18+，建议使用受支持的 LTS 版本。
 

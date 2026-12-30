@@ -15,45 +15,40 @@
       "name": "🌐 Nodes",
       "type": "select",
       "members": [
-        "plan_a",
-        "plan_b"
+        "plan_a"
       ]
     },
     "hk": {
       "name": "🇭🇰 HK",
       "type": "select",
       "members": [
-        "plan_a",
-        "plan_b"
+        "plan_a"
       ],
-      "filter": "香港"
+      "filter": "香港|🇭🇰|(?:^|[^A-Za-z])(?:[Hh][Kk]|[Hh][Oo][Nn][Gg][ -]*[Kk][Oo][Nn][Gg])(?:[^A-Za-z]|$)"
     },
     "us": {
       "name": "🇺🇸 US",
       "type": "select",
       "members": [
-        "plan_a",
-        "plan_b"
+        "plan_a"
       ],
-      "filter": "美国"
+      "filter": "美国|美國|🇺🇸|(?:^|[^A-Za-z])(?:[Uu][Ss][Aa]?|[Uu][Nn][Ii][Tt][Ee][Dd][ -]*[Ss][Tt][Aa][Tt][Ee][Ss])(?:[^A-Za-z]|$)"
     },
     "sg": {
       "name": "🇸🇬 SG",
       "type": "select",
       "members": [
-        "plan_a",
-        "plan_b"
+        "plan_a"
       ],
-      "filter": "新加坡|狮城"
+      "filter": "新加坡|狮城|獅城|🇸🇬|(?:^|[^A-Za-z])(?:[Ss][Gg]|[Ss][Ii][Nn][Gg][Aa][Pp][Oo][Rr][Ee])(?:[^A-Za-z]|$)"
     },
     "jp": {
       "name": "🇯🇵 JP",
       "type": "select",
       "members": [
-        "plan_a",
-        "plan_b"
+        "plan_a"
       ],
-      "filter": "日本"
+      "filter": "日本|东京|東京|🇯🇵|(?:^|[^A-Za-z])(?:[Jj][Pp]|[Jj][Aa][Pp][Aa][Nn]|[Tt][Oo][Kk][Yy][Oo])(?:[^A-Za-z]|$)"
     },
     "mainland": {
       "name": "🇨🇳 Mainland",
@@ -68,8 +63,8 @@
       "name": "🌏 Global",
       "type": "select",
       "members": [
-        "DIRECT",
         "proxy",
+        "DIRECT",
         "nodes"
       ]
     },
@@ -77,18 +72,18 @@
       "name": "Reject (Group)",
       "type": "select",
       "members": [
+        "REJECT",
         "DIRECT",
         "proxy",
-        "nodes",
-        "REJECT"
+        "nodes"
       ]
     },
     "global_media": {
       "name": "Global Media",
       "type": "select",
       "members": [
-        "DIRECT",
         "proxy",
+        "DIRECT",
         "nodes",
         "hk",
         "us",
@@ -118,8 +113,8 @@
       "name": "Telegram",
       "type": "select",
       "members": [
-        "DIRECT",
         "proxy",
+        "DIRECT",
         "nodes"
       ]
     },
@@ -145,8 +140,8 @@
       "name": "Google",
       "type": "select",
       "members": [
-        "DIRECT",
         "proxy",
+        "DIRECT",
         "nodes",
         "hk",
         "us",
@@ -158,8 +153,8 @@
       "name": "AI Suite",
       "type": "select",
       "members": [
-        "DIRECT",
         "proxy",
+        "DIRECT",
         "nodes",
         "hk",
         "us",

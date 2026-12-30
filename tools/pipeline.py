@@ -29,7 +29,7 @@ def inputs():
     fixed = ('data', 'convert', 'features', 'policy', 'profiles', 'pipeline', 'surge/common', 'surge/modules', 'surge/sync')
     # Never include names or hashes of unrelated files in the public manifest.
     configs = ('general', 'groups', 'mitm', 'modules', 'redistribution', 'rewrite', 'rules')
-    paths = [ROOT / f'tools/{name}.py' for name in fixed] + [sync.SOURCE]
+    paths = [ROOT / f'tools/{name}.py' for name in fixed] + [sync.SOURCE, ROOT / 'tools/surge/lite.conf']
     paths.extend(ROOT / 'config' / f'{name}.yaml' for name in configs)
     return {p.relative_to(ROOT).as_posix(): digest(p.read_bytes()) for p in paths}
 
@@ -92,6 +92,9 @@ def assemble(refresh=False):
     rules, groups, interval = policy.load(sync.source_mapping())
     files, settings = features.build(interval)
     files['surge/group.conf'] = policy.surge_groups(groups, interval)
+    lite = (ROOT / 'tools/surge/lite.conf').read_text(encoding='utf-8')
+    files['surge/rule_lite.conf'] = files['surge/group.conf'].replace(
+        'surge/group.conf', 'surge/rule_lite.conf', 1) + '\n' + lite
     files['surge/rule.conf'] = config
     files[sync.LICENSE.name] = (sync.CACHE / 'LICENSE').read_text(encoding='utf-8')
     files.update({'surge/rule/' + name: text for name, text in outputs.items()})
@@ -206,7 +209,7 @@ def run(refresh=False, check=False, release=False):
             for name, text in files.items():
                 if (ROOT / name).read_text() != text:
                     raise ValueError(f'Stale conversion: {name}')
-            for name in ('surge/rule.conf', 'surge/group.conf', 'surge/head.conf', 'surge/rewrite.conf',
+            for name in ('surge/rule.conf', 'surge/rule_lite.conf', 'surge/group.conf', 'surge/head.conf', 'surge/rewrite.conf',
                          *('surge/rule/' + n for n in lists),
                          *(str(p.relative_to(ROOT)) for p in (ROOT / 'surge/modules').glob('*.sgmodule')),
                          *compile_profiles(*policy.load(sync.source_mapping()), features.settings())):

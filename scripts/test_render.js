@@ -10,8 +10,29 @@ const agents = require('../examples/user-agents.json');
 const root = path.resolve(process.env.CONF_STAGE || path.join(__dirname, '..'));
 const profiles = {};
 const operation = new vm.Script(
-  fs.readFileSync(path.join(__dirname, 'render.js'), 'utf8') +
-  '\nrender(input, {request, http, log, codec, loadNodes})', {filename: 'render.js'});
+  fs.readFileSync(path.join(__dirname, 'render.js'), 'utf8') + `
+  ;(async () => {
+    const diagnostics = []
+    try {
+      const options = JSON.parse(input)
+      const keys = Object.keys(request?.headers ?? {}).filter(k => k.toLowerCase() === 'user-agent')
+      if (request ? keys.length !== 1 : !options.preview) throw Error()
+      const client = request ? identifyClient(request.headers[keys[0]]) :
+        options.target === 'auto' ? 'flclash' : options.target
+      const url = 'https://raw.githubusercontent.com/HeavyLuna/Conf/' + options.revision + '/generated/' + client + '/profile.json'
+      const response = await http.get({url})
+      if (response.statusCode !== 200) throw Error()
+      const profile = JSON.parse(response.body)
+      const {sources, extensions, profile: name, preview, target, ...overrides} = options
+      const prepared = sources.map(({name, ...source}) => ({...source,
+        nodes: source.enabled ? loadNodes(name).catch(() => null) : []}))
+      return await render({client, profile, sources: prepared, overrides, extensions,
+        codec: {dump: JSON.stringify, produce: codec.produce}, diagnostics})
+    } catch (e) {
+      if (/^Subscription generation failed: /.test(e.message)) throw e
+      throw Error('Subscription generation failed: fixture')
+    } finally { diagnostics.forEach(message => console.warn(message)) }
+  })()`, {filename: 'render.js'});
 const clone = value => JSON.parse(JSON.stringify(value));
 const marker = 'NOT_FOR_DELIVERY_8427';
 const info = '📊 节点信息';
@@ -180,7 +201,7 @@ async function checkNodeRegressions() {
     while (Object.prototype.hasOwnProperty.call(profile.groups, id)) id += '_';
     regionName = 'Test Region';
     while (Object.values(profile.groups).some(g => g.name === regionName)) regionName += ' Test';
-    profile.groups[id] = {name: regionName, type: 'select', filter: '香港', members: ['plan_a', 'plan_b']};
+    profile.groups[id] = {name: regionName, type: 'select', filter: '香港', members: ['plan_a']};
   }}));
   assert.deepEqual(regional['proxy-groups'].find(g => g.name === regionName).proxies,
     [regional.proxies[0].name]);
@@ -217,7 +238,11 @@ async function checkNodeRegressions() {
     const node = flag => ({...trojan, 'skip-cert-verify': flag});
     const disabled = /skip-cert-verify=true|tls-verification=false/;
     assert(!disabled.test(await run({...opts, nodes: [node(false)]})));
-    assert(disabled.test(await run({...opts, nodes: [node(true)]})));
+    await run({...opts, nodes: [node(true)], failure: 'TLS opt-in required'});
+    await run({...opts, nodes: [node(false)], failure: 'unexpected producer TLS downgrade',
+      produce: ([n]) => target === 'surge' ? n.name + ' = trojan, demo.invalid, 443, skip-cert-verify=true' :
+        'trojan=demo.invalid:443, tls-verification=false, tag=' + n.name});
+    assert(disabled.test(await run({...opts, user: {...primary, security: {allow_insecure_tls: true}}, nodes: [node(true)]})));
     await run({...opts, nodes: [node('false')], failure: 'invalid node boolean', checkLogs: logs => {
       assert(logs.some(s => s.includes('1 incompatible node(s): trojan')));
     }});
@@ -287,6 +312,26 @@ async function main() {
     return;
   }
   checkPools(first, false);
+  const extended = {...primary, extensions: {defaults: {global: 'DIRECT'}, policies: ['LOCAL'],
+    routes: [{policy: 'LOCAL', domains: ['route.example.invalid'], ips: ['2001:db8::1/128']}]}};
+  const example = JSON.parse(await run({user: extended}));
+  assert.equal(example.rules[2], 'DOMAIN-SUFFIX,route.example.invalid,LOCAL');
+  assert.equal(example.rules[3], 'IP-CIDR6,2001:db8::1/128,LOCAL,no-resolve');
+  assert.equal(example['proxy-groups'].find(g => g.name === profiles.flclash.groups.global.name).proxies[0], 'DIRECT');
+  for (const extensions of [{policies: ['bad,policy']}, {routes: [{policy: 'UNKNOWN', ips: ['192.0.2.1/32']}]},
+    {defaults: {proxy: 'plan_b'}}, {routes: [{policy: 'DIRECT', ips: ['300.0.0.1/32']}]}, {extraSections: 'bad'}]) {
+    await run({user: {...primary, extensions}, failure: 'invalid extension'});
+  }
+  await run({mutate: x => x.groups.hk.members.push('plan_b'), failure: 'secondary in region'});
+  await run({user: {...primary, blocked: {domains: null}}, failure: 'null blocked domains'});
+  await run({user: {...primary, extensions: {routes: [{policy: 'REJECT', ips: null}]}}, failure: 'null route IPs'});
+  for (const id of ['hk', 'us', 'sg', 'jp']) {
+    const names = {hk: ['HK01','Hong Kong','🇭🇰'], us: ['US-1','USA','🇺🇸'], sg: ['SG02','Singapore','🇸🇬'], jp: ['JP1','Tokyo','🇯🇵']}[id];
+    const nodes = [...names,'AUS','RUSH'].map(name => ({...sources['source-a'][0], name}));
+    const cfg = JSON.parse(await run({nodes}));
+    const group = cfg['proxy-groups'].find(g => g.name === profiles.flclash.groups[id].name);
+    assert.deepEqual(group.proxies, names.map(name => 'Plan A ' + name));
+  }
   await checkNodeRegressions();
   const realistic = JSON.parse(await run({nodes: [
     {...sources['source-a'][0], subName: 'source-a', id: 'sub-1', _subDisplayName: 'Airport A'},
@@ -382,6 +427,8 @@ async function main() {
   injected.mitm['ca-p12'] = marker;
   injected.sources[0].url = `https://example.invalid/${marker}`;
   injected.general.secret = marker;
+  await run({user: injected, failure: 'unexpected route field'});
+  delete injected.blocked['auth-key'];
   await run({user: injected});
   for (const [failure, options] of Object.entries({
     'UA unknown': {agent: 'Browser/1.0', user: {...primary, target: 'flclash'}},

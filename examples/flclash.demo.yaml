@@ -138,8 +138,8 @@
       "name": "🌏 Global",
       "type": "select",
       "proxies": [
-        "DIRECT",
         "🚀 Proxy",
+        "DIRECT",
         "🌐 Nodes"
       ]
     },
@@ -147,18 +147,18 @@
       "name": "Reject",
       "type": "select",
       "proxies": [
+        "REJECT",
         "DIRECT",
         "🚀 Proxy",
-        "🌐 Nodes",
-        "REJECT"
+        "🌐 Nodes"
       ]
     },
     {
       "name": "Global Media",
       "type": "select",
       "proxies": [
-        "DIRECT",
         "🚀 Proxy",
+        "DIRECT",
         "🌐 Nodes",
         "🇭🇰 HK",
         "🇺🇸 US",
@@ -188,8 +188,8 @@
       "name": "Telegram",
       "type": "select",
       "proxies": [
-        "DIRECT",
         "🚀 Proxy",
+        "DIRECT",
         "🌐 Nodes"
       ]
     },
@@ -215,8 +215,8 @@
       "name": "Google",
       "type": "select",
       "proxies": [
-        "DIRECT",
         "🚀 Proxy",
+        "DIRECT",
         "🌐 Nodes",
         "🇭🇰 HK",
         "🇺🇸 US",
@@ -228,8 +228,8 @@
       "name": "AI Suite",
       "type": "select",
       "proxies": [
-        "DIRECT",
         "🚀 Proxy",
+        "DIRECT",
         "🌐 Nodes",
         "🇭🇰 HK",
         "🇺🇸 US",

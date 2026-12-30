@@ -52,7 +52,7 @@ class RuleTests(unittest.TestCase):
 
     def test_remote_components_have_update_headers(self):
         # Only read published components, never local profiles or credentials.
-        paths = [OUTPUT / name for name in GENERATED] + [SURGE / 'host.conf', SURGE / 'rule_lite.conf']
+        paths = [OUTPUT / name for name in GENERATED] + [SURGE / 'host.conf', OUTPUT / 'rule_lite.conf']
         for path in paths:
             lines = path.read_text().splitlines()
             prefix = f'#!MANAGED-CONFIG {REPO_RAW}surge/{path.name} interval='
@@ -152,8 +152,8 @@ class RuleTests(unittest.TestCase):
             self.assertIn(p[1] if p[0] == 'FINAL' else p[2], set(dependencies) | builtins)
 
     def test_lite_rule_policies(self):
-        # The standalone lite edition has its own group names and rule order.
-        lite = sections(SURGE / 'rule_lite.conf')
+        lite = sections(OUTPUT / 'rule_lite.conf')
+        self.assertEqual(lite['Proxy Group'], sections(OUTPUT / 'group.conf')['Proxy Group'])
         groups = {line.split('=', 1)[0].strip() for line in lite['Proxy Group']}
         self.assertEqual(len(groups), len(lite['Proxy Group']))
         self.assertTrue(lite['Rule'][-1].startswith('FINAL,'))

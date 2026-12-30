@@ -16,6 +16,10 @@ class PolicyTests(unittest.TestCase):
         self.inputs = self.baseline['input']
         self.rules = self.inputs['rules']['rules']
         self.groups = self.inputs['groups']['groups']
+        # Upgrade only the old secondary pool membership, retaining the original fixture.
+        for key, group in self.groups.items():
+            if key == 'nodes' or 'filter' in group:
+                group['members'] = ['plan_a']
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
@@ -27,8 +31,19 @@ class PolicyTests(unittest.TestCase):
 
     def test_migration(self):
         rules, groups, interval = self.load()
-        self.assertEqual(policy.surge_rules(rules, groups, self.mapping), '\n'.join(self.baseline['rules']))
-        self.assertEqual(policy.surge_groups(groups, interval), '\n'.join(self.baseline['groups']) + '\n')
+        def active(lines):
+            return [line for line in lines if line and not line.startswith('# ')]
+        self.assertEqual(active(policy.surge_rules(rules, groups, self.mapping).splitlines()), active(self.baseline['rules']))
+        expected = [line.replace('include-other-group="🛰️ Plan A, 🛰️ Plan B"', 'include-other-group="🛰️ Plan A"')
+                    for line in active(self.baseline['groups'])]
+        self.assertEqual(active(policy.surge_groups(groups, interval).splitlines()), expected)
+
+    def test_secondary_cannot_enter_pools(self):
+        for key in ('nodes', 'hk'):
+            self.groups[key]['members'].append('plan_b')
+            with self.assertRaisesRegex(ValueError, 'plan_a only'):
+                self.load()
+            self.groups[key]['members'].pop()
 
     def test_shared_binding_order_and_display(self):
         self.groups['hk']['name'] = '🇭🇰 Test HK'

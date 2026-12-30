@@ -1,5 +1,16 @@
-// Render an ordered policy profile using caller-supplied I/O and codecs.
-async function render(input, {request, http, log, codec, loadNodes}) {
+// API 1: the caller resolves resources and passes only the selected data.
+const RENDER_API = 1
+function identifyClient(ua) {
+  if (typeof ua !== 'string' || /[\x00-\x1f\x7f\u2028\u2029]/.test(ua)) throw new Error('invalid client')
+  if (/quantumult(?:%20|\s)*x/i.test(ua)) return 'quanx'
+  if (/\bsurge(?:mac|ios)?\b/i.test(ua)) return 'surge'
+  if (/\bflclash\b/i.test(ua)) return 'flclash'
+  if (/\b(?:mihomo|clash)\b/i.test(ua)) return 'mihomo'
+  throw new Error('unsupported client')
+}
+
+async function render({client: target, profile: p, sources, overrides: user = {},
+                       extensions = {}, codec, diagnostics = []}) {
   const repo = 'https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/'
   const root = repo + 'generated/'
   let stage = 'profile input'
@@ -13,27 +24,10 @@ async function render(input, {request, http, log, codec, loadNodes}) {
     check(line(s) === s.trim() && !/[,="\\#;]|:\/\//.test(s))
     return s
   }
-  function detect(ua) {
-    if (/quantumult(?:%20|\s)*x/i.test(ua)) return 'quanx'
-    if (/\bsurge(?:mac|ios)?\b/i.test(ua)) return 'surge'
-    if (/\bflclash\b/i.test(ua)) return 'flclash'
-    if (/\b(?:mihomo|clash)\b/i.test(ua)) return 'mihomo'
-    throw new Error('unsupported client')
-  }
   try {
-    const user = codec.yaml.safeLoad(input)
-    check(object(user) && line(user.profile) && Array.isArray(user.sources))
-    const req = request
-    let target = user.target === 'auto' || user.target === undefined ? 'flclash' : user.target
-    stage = 'client identification'
-    // Preview must be explicitly enabled.
-    if (req === undefined) check(user.preview === true)
-    if (req !== undefined) {
-      check(object(req?.headers))
-      const keys = Object.keys(req.headers).filter(k => k.toLowerCase() === 'user-agent')
-      check(keys.length === 1)
-      target = detect(line(req.headers[keys[0]]))
-    }
+    check(object(user) && Array.isArray(sources) && object(extensions))
+    check(Object.keys(user).every(k => ['revision','blocked','security','mitm','rewrite','info','general','features'].includes(k)))
+    check(Object.keys(extensions).every(k => ['routes', 'policies', 'defaults'].includes(k)))
     check(['surge', 'quanx', 'mihomo', 'flclash'].includes(target))
     const surge = target === 'surge', qx = target === 'quanx', yaml = !surge && !qx
     stage = 'public profile'
@@ -41,10 +35,6 @@ async function render(input, {request, http, log, codec, loadNodes}) {
     check(/^[0-9a-f]{40}$/.test(line(user.revision)))
     const pinned = repo.replace('refs/heads/master', user.revision)
     const pin = value => value.split(repo).join(pinned)
-    const response = await http.get({url: pinned + 'generated/' + target + '/profile.json'})
-    check((response.statusCode ?? response.status) === 200)
-    check(typeof response.body === 'string' || object(response.body))
-    const p = typeof response.body === 'string' ? JSON.parse(response.body) : response.body
     check(object(p))
     check(p.version === 1 && p.target === target && object(p.groups) && object(p.settings))
     const settings = p.settings
@@ -56,7 +46,7 @@ async function render(input, {request, http, log, codec, loadNodes}) {
       check(typeof flags[key] === 'boolean')
     }
     const general = {}
-    for (const key of ['ipv6', 'mode', 'log-level']) general[key] = user.general?.[key] ?? ({ipv6: false, mode: 'rule', 'log-level': 'warning'})[key]
+    for (const key of ['ipv6', 'mode', 'log-level']) general[key] = user.general?.[key] ?? settings.general[key]
     check(typeof general.ipv6 === 'boolean' && general.mode === 'rule')
     check(['silent', 'error', 'warning', 'info', 'debug'].includes(general['log-level']))
 
@@ -68,12 +58,20 @@ async function render(input, {request, http, log, codec, loadNodes}) {
       names.add(name)
       return name
     }
-    const entries = Object.entries(p.groups)
+    const defaults = extensions.defaults ?? {}
+    check(object(defaults) && Object.keys(defaults).every(k => Object.prototype.hasOwnProperty.call(p.groups, k)))
+    const entries = Object.entries(p.groups).map(([id, g]) => {
+      if (!Object.prototype.hasOwnProperty.call(defaults, id)) return [id, g]
+      const first = defaults[id]
+      check(first !== 'plan_b' && g.members.includes(first))
+      return [id, {...g, members: [first, ...g.members.filter(x => x !== first)]}]
+    })
     const policies = new Set(builtins)
     for (const [id, group] of entries) {
       check(!['plan_a', 'plan_b', ...builtins].includes(id) && group.type === 'select')
       check(Array.isArray(group.members) && group.members.length)
-      check(!(id === 'proxy' && group.members[0] === 'plan_b'))
+      if (group.members.includes('plan_b')) check(id === 'proxy' && p.groups[id].members[0] !== 'plan_b' && !group.filter)
+      if (id === 'nodes' || group.filter) check(group.members.length === 1 && group.members[0] === 'plan_a')
       policies.add(reserve(group.name))
     }
     const visited = new Set(), active = new Set()
@@ -141,31 +139,46 @@ async function render(input, {request, http, log, codec, loadNodes}) {
 
     stage = 'private routes'
     const privateRules = []
-    const route = qx ? 'reject' : 'REJECT'
+    const external = extensions.policies ?? []
+    check(Array.isArray(external) && (!qx || !external.length))
+    for (const name of external) {
+      check(/^[A-Za-z][A-Za-z0-9_-]{0,63}$/.test(line(name)) && !['DIRECT','REJECT','GLOBAL','PASS'].includes(name.toUpperCase()))
+      reserve(name)
+    }
     const notes = []
     function domain(s) {
-      check(/^(?:[a-z0-9-]+\.)+[a-z0-9-]+$/i.test(line(s)))
+      check(line(s).length <= 253 && s.includes('.') && s.split('.').every(part =>
+        /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(part)))
       return s.toLowerCase()
     }
-    for (const host of user.blocked?.domains ?? []) {
-      privateRules.push(`${qx ? 'HOST-SUFFIX' : 'DOMAIN-SUFFIX'},${domain(host)},${route}`)
+    function appendRoutes(spec, policy) {
+      check(object(spec) && Object.keys(spec).every(k => ['domains', 'ips'].includes(k)))
+      const {domains = [], ips = []} = spec
+      check(Array.isArray(domains) && Array.isArray(ips))
+      check(['DIRECT', 'REJECT'].includes(policy) || external.includes(policy))
+      const route = qx ? policy.toLowerCase() : policy
+      for (const host of domains) {
+        privateRules.push(`${qx ? 'HOST-SUFFIX' : 'DOMAIN-SUFFIX'},${domain(host)},${route}`)
+      }
+      for (const cidr of ips) {
+        const [ip, bits, ...extra] = line(cidr).split('/')
+        const v6 = ip.includes(':')
+        check(!extra.length && /^\d+$/.test(bits) && +bits > 0 && +bits <= (v6 ? 128 : 32))
+        if (v6) {
+          const sides = ip.split('::')
+          const chunks = sides.filter(Boolean).flatMap(s => s.split(':'))
+          check(sides.length === 1 ? chunks.length === 8 : sides.length === 2 && chunks.length < 8)
+          check(chunks.every(chunk => /^[a-f0-9]{1,4}$/i.test(chunk)))
+        } else check(ip.split('.').length === 4 && ip.split('.').every(n => /^(0|[1-9]\d{0,2})$/.test(n) && +n <= 255))
+        privateRules.push(`${v6 ? qx ? 'IP6-CIDR' : 'IP-CIDR6' : 'IP-CIDR'},${cidr},${route}${qx ? '' : ',no-resolve'}`)
+      }
     }
-    for (const cidr of user.blocked?.ips ?? []) {
-      const [ip, bits, ...extra] = line(cidr).split('/')
-      const v6 = ip.includes(':')
-      check(!extra.length && /^\d+$/.test(bits) && +bits > 0 && +bits <= (v6 ? 128 : 32))
-      if (v6) {
-        const sides = ip.split('::')
-        const chunks = sides.filter(Boolean).flatMap(s => s.split(':'))
-        check(sides.length === 1 ? chunks.length === 8 : sides.length === 2 && chunks.length < 8)
-        check(chunks.every(chunk => /^[a-f0-9]{1,4}$/i.test(chunk)))
-      } else check(ip.split('.').length === 4 && ip.split('.').every(n => /^(0|[1-9]\d{0,2})$/.test(n) && +n <= 255))
-      privateRules.push(`${v6 ? qx ? 'IP6-CIDR' : 'IP-CIDR6' : 'IP-CIDR'},${cidr},${route}${qx ? '' : ',no-resolve'}`)
-    }
-
+    if (user.blocked !== undefined) appendRoutes(user.blocked, 'REJECT')
+    check(Array.isArray(extensions.routes ?? []))
+    for (const {policy, ...spec} of extensions.routes ?? []) appendRoutes(spec, policy)
 
     stage = 'subscriptions'
-    const plans = user.sources
+    const plans = sources
     check(plans.length <= 2 && plans[0]?.enabled === true)
     const nodes = [], groups = [], info = []
     const infoName = reserve(user.info?.group ?? '📊 节点信息')
@@ -176,15 +189,14 @@ async function render(input, {request, http, log, codec, loadNodes}) {
       groups.push({name, type: 'select', proxies: proxies.length ? proxies : ['REJECT']})
     }
     function warn(note) {
-      try {
-        if (typeof log?.warn === 'function') log?.warn(note)
-        else if (typeof log?.info === 'function') log?.info(note)
-        else if (typeof console !== 'undefined') console.warn?.(note)
-      } catch (_) { /* Diagnostics must not break delivery. */ }
+      diagnostics.push(note)
     }
     async function produce(node) {
       if (typeof codec.produce === 'function') {
         const result = line((await codec.produce([node], surge ? 'Surge' : 'QX')).trim())
+        if (user.security?.allow_insecure_tls !== true) {
+          check(!/(?:^|,)\s*(?:skip-cert-verify\s*=\s*(?:true|1)|tls-verification\s*=\s*(?:false|0))\s*(?:,|$)/i.test(result))
+        }
         if (surge) check(result.split('=')[0].trim() === node.name)
         else {
           // Split only on commas outside quoted values (e.g. passwords).
@@ -248,6 +260,10 @@ async function render(input, {request, http, log, codec, loadNodes}) {
     function cleanNode(raw, name) {
       check(object(raw))
       check(protocols.has(raw.type))
+      if (raw['skip-cert-verify'] === true && user.security?.allow_insecure_tls !== true) {
+        skipReasons.add('TLS verification required')
+        check(false)
+      }
       check(/^[a-z0-9._:-]+$/i.test(line(raw.server)) && Number.isInteger(raw.port) && raw.port > 0 && raw.port <= 65535)
       if (raw.network) check(['tcp', 'ws', 'grpc'].includes(raw.network))
       const node = {name, type: raw.type}
@@ -300,7 +316,7 @@ async function render(input, {request, http, log, codec, loadNodes}) {
       skipReasons.clear()
       const pending = [], notices = []
       const group = reserve(plan.group), prefix = label(plan.prefix)
-      const raw = await loadNodes(label(plan.name))
+      const raw = await plan.nodes
       check(Array.isArray(raw))
       const pool = []
       for (const proxy of raw) {
@@ -356,8 +372,7 @@ async function render(input, {request, http, log, codec, loadNodes}) {
       const filter = template.filter ? new RegExp(template.filter) : null
       for (const ref of template.members) {
         if (ref === 'plan_b') {
-          check(id === 'proxy' || id === 'nodes' || Boolean(template.filter))
-          if (id === 'proxy' && pools[1]) members.push(plans[1].group)
+          if (pools[1]) members.push(plans[1].group)
         } else if (ref === 'plan_a') {
           if (id === 'proxy') members.push(plans[0].group)
           else members.push(...pools[0].filter(name => !filter || filter.test(name)))
@@ -369,7 +384,7 @@ async function render(input, {request, http, log, codec, loadNodes}) {
     stage = 'client rendering'
     const rules = [...privateRules, ...p.rules.map(pin)]
     if (yaml) {
-      const output = codec.yaml.safeDump({...general, proxies: nodes, 'proxy-groups': groups, 'rule-providers': providers, rules})
+      const output = codec.dump({...general, proxies: nodes, 'proxy-groups': groups, 'rule-providers': providers, rules})
       check(typeof output === 'string' && output.trim())
       for (const note of notes) warn(note)
       return output
@@ -423,3 +438,5 @@ async function render(input, {request, http, log, codec, loadNodes}) {
     throw new Error('Subscription generation failed: ' + stage)
   }
 }
+
+if (typeof module !== 'undefined' && module.exports) module.exports = {RENDER_API, identifyClient, render}
