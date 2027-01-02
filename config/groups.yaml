@@ -14,6 +14,7 @@
     "mainland_media": {"name": "Mainland Media", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
     "game": {"name": "Game", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
     "telegram": {"name": "Telegram", "type": "select", "members": ["proxy", "DIRECT", "nodes"]},
+    "github": {"name": "GitHub", "type": "select", "members": ["proxy", "DIRECT", "nodes"]},
     "microsoft": {"name": "Microsoft", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
     "apple": {"name": "Apple", "type": "select", "members": ["DIRECT", "proxy", "nodes"]},
     "google": {"name": "Google", "type": "select", "members": ["proxy", "DIRECT", "nodes", "hk", "us", "sg", "jp"]},

@@ -5,6 +5,7 @@
   "rules": [
     {"LAN": {"type": "builtin", "policy": "DIRECT", "extended": false}},
     {"MainlandCustom": {"policy": "DIRECT", "extended": false}},
+    {"DodoPayments": {"policy": "global", "extended": false}},
     {"Reject": "reject"},
     {"AISuite": "ai"},
     {"HK": {"policy": "hk", "extended": false}},
@@ -16,6 +17,7 @@
     {"Game": "game"},
     {"Apple": "apple"},
     {"Google": "google"},
+    {"GitHub": "github"},
     {"Microsoft": "microsoft"},
     {"OtherDirect": "DIRECT"},
     {"Other": "other"},

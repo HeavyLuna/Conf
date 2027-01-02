@@ -118,6 +118,15 @@
         "nodes"
       ]
     },
+    "github": {
+      "name": "GitHub",
+      "type": "select",
+      "members": [
+        "proxy",
+        "DIRECT",
+        "nodes"
+      ]
+    },
     "microsoft": {
       "name": "Microsoft",
       "type": "select",
@@ -175,6 +184,7 @@
   "rules": [
     "RULE-SET,LAN,DIRECT",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/MainlandCustom.list,DIRECT",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/DodoPayments.list,\"🌏 Global\"",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Reject.list,\"Reject\",extended-matching",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/AISuite.list,\"AI Suite\",extended-matching",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/HK.list,\"🇭🇰 HK\"",
@@ -185,6 +195,7 @@
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Game.list,\"Game\",extended-matching",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Apple.list,\"Apple\",extended-matching",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Google.list,\"Google\",extended-matching",
+    "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/GitHub.list,\"GitHub\",extended-matching",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Microsoft.list,\"Microsoft\",extended-matching",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/OtherDirect.list,DIRECT,extended-matching",
     "RULE-SET,https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/surge/rule/Other.list,\"Other\",extended-matching",

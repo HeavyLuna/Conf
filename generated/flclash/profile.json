@@ -118,6 +118,15 @@
         "nodes"
       ]
     },
+    "github": {
+      "name": "GitHub",
+      "type": "select",
+      "members": [
+        "proxy",
+        "DIRECT",
+        "nodes"
+      ]
+    },
     "microsoft": {
       "name": "Microsoft",
       "type": "select",
@@ -183,6 +192,7 @@
     "IP-CIDR6,fc00::/7,DIRECT,no-resolve",
     "IP-CIDR6,fe80::/10,DIRECT,no-resolve",
     "RULE-SET,MainlandCustom,DIRECT",
+    "RULE-SET,DodoPayments,🌏 Global",
     "RULE-SET,Reject,Reject",
     "RULE-SET,AISuite,AI Suite",
     "RULE-SET,HK,🇭🇰 HK",
@@ -193,6 +203,7 @@
     "RULE-SET,Game,Game",
     "RULE-SET,Apple,Apple",
     "RULE-SET,Google,Google",
+    "RULE-SET,GitHub,GitHub",
     "RULE-SET,Microsoft,Microsoft",
     "RULE-SET,OtherDirect,DIRECT",
     "RULE-SET,Other,Other",
@@ -282,6 +293,14 @@
       "path": "./rules/MainlandCustom.list",
       "interval": 86400
     },
+    "DodoPayments": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/flclash/rules/DodoPayments.list",
+      "path": "./rules/DodoPayments.list",
+      "interval": 86400
+    },
     "Reject": {
       "type": "http",
       "behavior": "classical",
@@ -360,6 +379,14 @@
       "format": "text",
       "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/flclash/rules/Google.list",
       "path": "./rules/Google.list",
+      "interval": 86400
+    },
+    "GitHub": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "url": "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/flclash/rules/GitHub.list",
+      "path": "./rules/GitHub.list",
       "interval": 86400
     },
     "Microsoft": {

@@ -1,46 +1,6 @@
-# Aggregated and deduplicated by HeavyLuna/Conf on 2026-12-05.
+# Aggregated and deduplicated by HeavyLuna/Conf.
 # Upstream: https://github.com/blackmatrix7/ios_rule_script.git at 0b6897dc17e0c513d25449c935a9694818e32f0c
 # Upstream-derived content: GPL-2.0, without warranty; see ../../LICENSE.blackmatrix7.
-
-# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/GitHub/GitHub.list
-# NAME: GitHub
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-12 02:06:19
-# DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 30
-# TOTAL: 31
-HOST-SUFFIX,atom.io,direct
-HOST-SUFFIX,dependabot.com,direct
-HOST-SUFFIX,ghcr.io,direct
-HOST-SUFFIX,git.io,direct
-HOST-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net,direct
-HOST-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com,direct
-HOST-SUFFIX,github-cloud.s3.amazonaws.com,direct
-HOST-SUFFIX,github.blog,direct
-HOST-SUFFIX,github.com,direct
-HOST-SUFFIX,github.community,direct
-HOST-SUFFIX,github.dev,direct
-HOST-SUFFIX,github.io,direct
-HOST-SUFFIX,githubapp.com,direct
-HOST-SUFFIX,githubassets.com,direct
-HOST-SUFFIX,githubcopilot.com,direct
-HOST-SUFFIX,githubhackathon.com,direct
-HOST-SUFFIX,githubnext.com,direct
-HOST-SUFFIX,githubpreview.dev,direct
-HOST-SUFFIX,githubstatus.com,direct
-HOST-SUFFIX,githubuniverse.com,direct
-HOST-SUFFIX,githubusercontent.com,direct
-HOST-SUFFIX,myoctocat.com,direct
-HOST-SUFFIX,npm.community,direct
-HOST-SUFFIX,npmjs.com,direct
-HOST-SUFFIX,npmjs.org,direct
-HOST-SUFFIX,opensource.guide,direct
-HOST-SUFFIX,rawgit.com,direct
-HOST-SUFFIX,rawgithub.com,direct
-HOST-SUFFIX,repo.new,direct
-HOST-SUFFIX,thegithubshop.com,direct
-HOST-KEYWORD,github,direct
 
 # Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/OneDrive/OneDrive.list
 # NAME: OneDrive

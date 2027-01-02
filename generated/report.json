@@ -274,6 +274,32 @@
         }
       }
     },
+    "DodoPayments.list": {
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      }
+    },
     "Game.list": {
       "DOMAIN": {
         "deduplicated": 75,
@@ -404,6 +430,56 @@
               "unsupported: USER-AGENT": 1
             },
             "skipped": 1
+          }
+        }
+      }
+    },
+    "GitHub.list": {
+      "DOMAIN-KEYWORD": {
+        "deduplicated": 1,
+        "raw": 1,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 1,
+            "reasons": {},
+            "skipped": 0
+          }
+        }
+      },
+      "DOMAIN-SUFFIX": {
+        "deduplicated": 30,
+        "raw": 30,
+        "targets": {
+          "flclash": {
+            "examples": [],
+            "output": 30,
+            "reasons": {},
+            "skipped": 0
+          },
+          "mihomo": {
+            "examples": [],
+            "output": 30,
+            "reasons": {},
+            "skipped": 0
+          },
+          "quanx": {
+            "examples": [],
+            "output": 30,
+            "reasons": {},
+            "skipped": 0
           }
         }
       }
@@ -1652,48 +1728,48 @@
         }
       },
       "DOMAIN-KEYWORD": {
-        "deduplicated": 6,
-        "raw": 9,
+        "deduplicated": 5,
+        "raw": 8,
         "targets": {
           "flclash": {
             "examples": [],
-            "output": 6,
+            "output": 5,
             "reasons": {},
             "skipped": 0
           },
           "mihomo": {
             "examples": [],
-            "output": 6,
+            "output": 5,
             "reasons": {},
             "skipped": 0
           },
           "quanx": {
             "examples": [],
-            "output": 6,
+            "output": 5,
             "reasons": {},
             "skipped": 0
           }
         }
       },
       "DOMAIN-SUFFIX": {
-        "deduplicated": 728,
-        "raw": 744,
+        "deduplicated": 698,
+        "raw": 714,
         "targets": {
           "flclash": {
             "examples": [],
-            "output": 728,
+            "output": 698,
             "reasons": {},
             "skipped": 0
           },
           "mihomo": {
             "examples": [],
-            "output": 728,
+            "output": 698,
             "reasons": {},
             "skipped": 0
           },
           "quanx": {
             "examples": [],
-            "output": 728,
+            "output": 698,
             "reasons": {},
             "skipped": 0
           }

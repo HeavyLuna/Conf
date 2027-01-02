@@ -118,6 +118,15 @@
         "nodes"
       ]
     },
+    "github": {
+      "name": "GitHub",
+      "type": "select",
+      "members": [
+        "proxy",
+        "DIRECT",
+        "nodes"
+      ]
+    },
     "microsoft": {
       "name": "Microsoft",
       "type": "select",
@@ -249,6 +258,7 @@
   "filter_remote": [
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/LAN.list, tag=LAN, force-policy=direct, update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/MainlandCustom.list, tag=MainlandCustom, force-policy=direct, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/DodoPayments.list, tag=DodoPayments, force-policy=🌏 Global, update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Reject.list, tag=Reject, force-policy=Reject (Group), update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/AISuite.list, tag=AISuite, force-policy=AI Suite, update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/HK.list, tag=HK, force-policy=🇭🇰 HK, update-interval=86400, enabled=true",
@@ -259,6 +269,7 @@
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Game.list, tag=Game, force-policy=Game, update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Apple.list, tag=Apple, force-policy=Apple, update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Google.list, tag=Google, force-policy=Google, update-interval=86400, enabled=true",
+    "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/GitHub.list, tag=GitHub, force-policy=GitHub, update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Microsoft.list, tag=Microsoft, force-policy=Microsoft, update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/OtherDirect.list, tag=OtherDirect, force-policy=direct, update-interval=86400, enabled=true",
     "https://raw.githubusercontent.com/HeavyLuna/Conf/refs/heads/master/generated/quanx/rules/Other.list, tag=Other, force-policy=Other, update-interval=86400, enabled=true",
